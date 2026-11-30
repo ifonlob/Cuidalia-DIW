@@ -3,14 +3,18 @@
   flex: 0 0 auto;
   width: 2rem;
   height: 2rem;
+
   background-color: currentColor;
 
   -webkit-mask-image: var(--icono-url);
   mask-image: var(--icono-url);
+
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
+
   -webkit-mask-position: center;
   mask-position: center;
+
   -webkit-mask-size: contain;
   mask-size: contain;
 
@@ -29,5 +33,13 @@
   &--incidencias,
   &--alerta {
     --icono-url: url("../icons/incidencias.svg");
+  }
+
+  &--candado {
+    --icono-url: url("../icons/candado.svg");
+  }
+
+  &--llave {
+    --icono-url: url("../icons/llave.svg");
   }
 }
