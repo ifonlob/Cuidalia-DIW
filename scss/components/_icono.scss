@@ -1,0 +1,33 @@
+.icono {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 2rem;
+  height: 2rem;
+  background-color: currentColor;
+
+  -webkit-mask-image: var(--icono-url);
+  mask-image: var(--icono-url);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+
+  &--usuarios {
+    --icono-url: url("../icons/usuarios.svg");
+  }
+
+  &--trabajadores {
+    --icono-url: url("../icons/trabajadores.svg");
+  }
+
+  &--turnos {
+    --icono-url: url("../icons/reloj.svg");
+  }
+
+  &--incidencias,
+  &--alerta {
+    --icono-url: url("../icons/incidencias.svg");
+  }
+}
