@@ -44,59 +44,52 @@
           <header class="login__tarjeta-cabecera">
             <h2 class="login__titulo-formulario">Iniciar sesión</h2>
 
-            <p class="login__texto-formulario">
-              Acceso Al Portal Clínico Y Gestión Asistencial
-            </p>
+            <p class="login__texto-formulario">Acceso Al Portal Clínico Y Gestión Asistencial</p>
           </header>
           <form class="formulario-acceso" id="formulario-login" method="post">
             <fieldset class="formulario-acceso__grupo">
-              <label class="campo-formulario__etiqueta">
-                Correo / Usuario
+              <label class="campo-formulario">
+                <span class="campo-formulario__etiqueta"> Correo / Usuario </span>
+
+                <span class="icono icono--usuarios campo-formulario__icono"></span>
+
                 <input
                   class="campo-formulario__control"
                   name="usuario"
                   type="text"
+                  placeholder="Correo / Usuario"
                   required
                 />
               </label>
-              <label class="campo-formulario__etiqueta">
-                Contraseña
+              <label class="campo-formulario">
+                <span class="campo-formulario__etiqueta"> Contraseña </span>
+
+                <span class="icono icono--candado campo-formulario__icono"></span>
+
                 <input
                   class="campo-formulario__control"
                   name="contrasena"
                   type="password"
-                  autocomplete="current-password"
+                  placeholder="Introduce tu contraseña"
                   required
                 />
               </label>
             </fieldset>
             <label class="opcion-checkbox">
-              <input
-                class="opcion-checkbox__control"
-                type="checkbox"
-                name="recordar"
-              />
+              <input class="opcion-checkbox__control" type="checkbox" name="recordar" />
 
               <span class="opcion-checkbox__texto"> Recuérdame </span>
             </label>
 
-            <button class="boton boton--primario" type="submit">
-              Iniciar sesión
-            </button>
+            <button class="boton boton--primario" type="submit">Iniciar sesión</button>
 
             <p class="formulario-acceso__separador">
               <span>o</span>
             </p>
 
             <button class="boton boton--secundario" type="button">
-              <img
-                class="boton__icono"
-                src="./icons/llave.svg"
-                alt=""
-                width="20"
-                height="20"
-              />
-              <span>Pedir generación de credenciales</span>
+              <span class="icono icono--llave"></span>
+              Pedir generación de credenciales
             </button>
           </form>
         </article>
