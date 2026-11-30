@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+
+    <meta
+      name="description"
+      content="Inicia sesión en CUIDALIA para acceder al portal clínico y de gestión asistencial."
+    />
+
+    <title>Iniciar sesión · CUIDALIA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+
+  <body class="pagina-login">
+    <main class="login">
+      <section class="login__contenido">
+        <header class="login__cabecera">
+          <a class="login__marca" href="index.html">
+            <img
+              class="login__logotipo"
+              src="./icons/logotipo-cuidalia.svg"
+              alt=""
+              width="78"
+              height="63"
+            />
+          </a>
+          <h1 class="login__nombre">CUIDALIA</h1>
+
+          <p class="login__eslogan">CUIDAMOS MEJOR CUANDO ESTAMOS CONECTADOS</p>
+        </header>
+        <article class="login__tarjeta">
+          <header class="login__tarjeta-cabecera">
+            <h2 class="login__titulo-formulario">Iniciar sesión</h2>
+
+            <p class="login__texto-formulario">
+              Acceso Al Portal Clínico Y Gestión Asistencial
+            </p>
+          </header>
+          <form class="formulario-acceso" id="formulario-login" method="post">
+            <fieldset class="formulario-acceso__grupo">
+              <label class="campo-formulario__etiqueta">
+                Correo / Usuario
+                <input
+                  class="campo-formulario__control"
+                  name="usuario"
+                  type="text"
+                  required
+                />
+              </label>
+              <label class="campo-formulario__etiqueta">
+                Contraseña
+                <input
+                  class="campo-formulario__control"
+                  name="contrasena"
+                  type="password"
+                  autocomplete="current-password"
+                  required
+                />
+              </label>
+            </fieldset>
+            <label class="opcion-checkbox">
+              <input
+                class="opcion-checkbox__control"
+                type="checkbox"
+                name="recordar"
+              />
+
+              <span class="opcion-checkbox__texto"> Recuérdame </span>
+            </label>
+
+            <button class="boton boton--primario" type="submit">
+              Iniciar sesión
+            </button>
+
+            <p class="formulario-acceso__separador">
+              <span>o</span>
+            </p>
+
+            <button class="boton boton--secundario" type="button">
+              <img
+                class="boton__icono"
+                src="./icons/llave.svg"
+                alt=""
+                width="20"
+                height="20"
+              />
+              <span>Pedir generación de credenciales</span>
+            </button>
+          </form>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
