@@ -1,0 +1,58 @@
+.boton {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap:2rem;
+
+  width: 100%;
+  min-height: 3.8rem;
+
+  padding: 1rem;
+
+  font-family: var(--font-primary);
+  font-size: 1.4rem;
+  font-weight: 600;
+
+  border: 1px solid var(--border-default);
+  border-radius: 1rem;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    opacity 0.2s ease;
+
+  &--primario {
+    color: var(--action-on-primary);
+    background-color: var(--action-primary);
+
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+
+  &--secundario {
+    color: var(--action-on-secondary);
+    background-color: var(--action-secondary);
+
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+
+  &__icono {
+    position: absolute;
+    left: 1rem;
+
+    width: 2.8rem;
+    height: 2.8rem;
+
+    color: var(--action-on-secondary);
+  }
+
+  &__indicador {
+    font-size: 1.5rem;
+    font-weight: 400;
+  }
+}
