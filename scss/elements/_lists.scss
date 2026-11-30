@@ -1,9 +1,7 @@
-ul,
-ol {
-  margin: 0;
-  padding-inline-start: 1.5rem;
+ul, ol{
+    list-style: none;
 }
 
-li {
-  line-height: 1.5;
+li{
+    line-height: 1.5;
 }
