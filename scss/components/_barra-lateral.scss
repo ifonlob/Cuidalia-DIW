@@ -132,11 +132,17 @@
     border-color: var(--border-accent);
   }
 
-  &__enlace{
+  &__enlace {
     display: flex;
     align-items: center;
-    width: 100%;
+    gap: 1rem;
+    color: var(--text-secondary);
 
+    > .icono {
+      width: 2rem;
+      height: 2rem;
+      color: inherit;
+    }
   }
 
   &__texto{
