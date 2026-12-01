@@ -19,7 +19,6 @@
   </head>
 
   <body class="aplicacion">
-    <!-- BARRA LATERAL: Identidad, perfil y navegación principal -->
     <aside class="barra-lateral">
       <div class="barra-lateral__contenido-superior">
         <header class="barra-lateral__cabecera">
@@ -67,15 +66,10 @@
             </svg>
           </button>
         </section>
+
         <form class="buscador" action="#" method="get">
           <label class="buscador-etiqueta">
-            <img
-              class="buscador__icono"
-              src="./icons/lupa.svg"
-              alt="Buscar"
-              width="18"
-              height="18"
-            />
+            <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
             <input class="buscador__campo" type="search" name="busqueda" placeholder="Buscar" />
           </label>
         </form>
@@ -84,92 +78,50 @@
       <nav class="menu-principal">
         <ul class="menu-principal__lista">
           <li class="menu-principal__elemento menu-principal__elemento--activo">
-            <img
-              src="./icons/inicio.svg"
-              alt="Icono de una casa"
-              width="24"
-              height="24"
-              aria-hidden="true"
-            />
             <a class="menu-principal__enlace" href="./index.html">
+              <span class="icono icono--inicio" aria-hidden="true"></span>
               <span class="menu-principal__texto">Inicio</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <img
-              src="./icons/cuadrantes.svg"
-              alt="Icono de un calendario"
-              width="30"
-              height="30"
-              aria-hidden="true"
-            />
             <a class="menu-principal__enlace" href="./cuadrantes.html">
+              <span class="icono icono--cuadrantes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Cuadrantes</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <img
-              src="./icons/usuarios.svg"
-              alt="Icono de una persona"
-              width="30"
-              height="30"
-              aria-hidden="true"
-            />
             <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--usuarios" aria-hidden="true"></span>
               <span class="menu-principal__texto">Usuarios</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <img
-              src="./icons/trabajadores.svg"
-              alt="Icono de agrupación"
-              width="30"
-              height="30"
-              aria-hidden="true"
-            />
             <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--trabajadores" aria-hidden="true"></span>
               <span class="menu-principal__texto">Trabajadores</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <img
-              src="./icons/incidencias.svg"
-              alt="Icono de advertencia"
-              width="30"
-              height="30"
-              aria-hidden="true"
-            />
             <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--incidencias" aria-hidden="true"></span>
               <span class="menu-principal__texto">Incidencias</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <img
-              src="./icons/mensajes.svg"
-              alt="Icono de bocadillo de mensaje"
-              width="30"
-              height="30"
-              aria-hidden="true"
-            />
             <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--mensajes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Mensajes</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <img
-              src="./icons/reportes.svg"
-              alt="Icono de gráfica"
-              width="30"
-              height="30"
-              aria-hidden="true"
-            />
             <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--reportes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Reportes</span>
             </a>
           </li>
@@ -177,27 +129,15 @@
 
         <ul class="menu-principal__lista--inferior">
           <li class="menu-principal__elemento">
-            <img
-              src="./icons/ajustes.svg"
-              alt="Icono de engranaje"
-              width="30"
-              height="30"
-              aria-hidden="true"
-            />
             <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--ajustes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Ajustes</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <img
-              src="./icons/cerrar_sesion.svg"
-              alt="Icono de puerta de salida"
-              width="30"
-              height="30"
-              aria-hidden="true"
-            />
             <button class="menu-principal__enlace menu-principal__enlace--salir" type="button">
+              <span class="icono icono--cerrar-sesion" aria-hidden="true"></span>
               <span class="menu-principal__texto">Cerrar sesión</span>
             </button>
           </li>
@@ -205,7 +145,6 @@
       </nav>
     </aside>
 
-    <!-- ZONA PRINCIPAL: Barra superior, contenido de la pantalla y pie de página -->
     <main class="zona-principal">
       <section class="contenido-principal">
         <header class="encabezado-pagina">
@@ -214,12 +153,13 @@
             <time datetime="2026-11-04">Miércoles, 4 de noviembre de 2026</time>
           </p>
         </header>
+
         <section class="indicadores">
           <ul class="indicadores__lista">
             <li class="indicadores__elemento">
               <article class="tarjeta-indicador tarjeta-indicador--usuarios">
                 <span class="tarjeta-indicador__icono" aria-hidden="true">
-                  <span class="icono"></span>
+                  <span class="icono icono--usuarios"></span>
                 </span>
                 <p class="tarjeta-indicador__valor">14</p>
                 <h2 class="tarjeta-indicador__titulo">Usuarios activos</h2>
@@ -229,7 +169,7 @@
             <li class="indicadores__elemento">
               <article class="tarjeta-indicador tarjeta-indicador--trabajadores">
                 <span class="tarjeta-indicador__icono" aria-hidden="true">
-                  <span class="icono"></span>
+                  <span class="icono icono--trabajadores"></span>
                 </span>
                 <p class="tarjeta-indicador__valor">7</p>
                 <h2 class="tarjeta-indicador__titulo">Trabajadores</h2>
@@ -239,7 +179,7 @@
             <li class="indicadores__elemento">
               <article class="tarjeta-indicador tarjeta-indicador--turnos">
                 <span class="tarjeta-indicador__icono" aria-hidden="true">
-                  <span class="icono"></span>
+                  <span class="icono icono--turnos"></span>
                 </span>
                 <p class="tarjeta-indicador__valor">10</p>
                 <h2 class="tarjeta-indicador__titulo">Turnos de hoy</h2>
@@ -249,7 +189,7 @@
             <li class="indicadores__elemento">
               <article class="tarjeta-indicador tarjeta-indicador--incidencias">
                 <span class="tarjeta-indicador__icono" aria-hidden="true">
-                  <span class="icono"></span>
+                  <span class="icono icono--incidencias"></span>
                 </span>
                 <p class="tarjeta-indicador__valor">7</p>
                 <h2 class="tarjeta-indicador__titulo">Incidencias</h2>
@@ -257,11 +197,12 @@
             </li>
           </ul>
         </section>
+
         <section class="paneles-resumen">
           <section class="panel-turnos">
             <header class="panel-turnos__cabecera">
               <h2 class="panel-turnos__titulo">Turnos de hoy</h2>
-              <a class="panel-turnos__enlace" href="#"> Ver todo &gt; </a>
+              <a class="panel-turnos__enlace" href="#">Ver todo &gt;</a>
             </header>
 
             <ul class="lista-turnos">
@@ -310,7 +251,7 @@
           <section class="panel-alertas">
             <header class="panel-alertas__cabecera">
               <h2 class="panel-alertas__titulo">Alertas</h2>
-              <a class="panel-alertas__enlace" href="#"> Ver todo &gt; </a>
+              <a class="panel-alertas__enlace" href="#">Ver todo &gt;</a>
             </header>
 
             <ul class="lista-alertas">
@@ -341,9 +282,7 @@
               <li class="lista-alertas__elemento">
                 <article class="alerta alerta--pendiente">
                   <div class="alerta__grupo">
-                    <span class="alerta__icono" aria-hidden="true">
-                      <span class="icono icono--alerta"></span>
-                    </span>
+                    <span class="icono icono--alerta" aria-hidden="true"></span>
                     <p class="alerta__titulo">Incidencia sin resolver</p>
                   </div>
                   <time class="alerta__tiempo" datetime="PT2H">Hace 2h</time>
@@ -361,6 +300,7 @@
                   <time class="alerta__tiempo" datetime="PT2H">Hace 2h</time>
                 </article>
               </li>
+
               <li class="lista-alertas__elemento">
                 <article class="alerta alerta--pendiente">
                   <div class="alerta__grupo">
