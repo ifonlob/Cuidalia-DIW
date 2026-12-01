@@ -25,97 +25,108 @@
 
   <body class="aplicacion">
     <aside class="barra-lateral">
-      <header class="barra-lateral__cabecera">
-        <a class="marca" href="index.html">
-          <img
-            class="marca__imagen"
-            src="./icons/logotipo-cuidalia.svg"
-            alt="Logotipo de CUIDALIA"
-            width="78"
-            height="63"
-          />
-          CUIDALIA
-        </a>
-      </header>
-
-      <article class="perfil-lateral">
-        <img
-          class="perfil-lateral__imagen"
-          src="./icons/coordinadoraImagen.png"
-          alt="Fotografía de Laura Martínez"
-          width="70"
-          height="70"
-        />
-
-        <header class="perfil-lateral__informacion">
-          <p class="perfil-lateral__nombre">Laura Martínez</p>
-          <p class="perfil-lateral__rol">Coordinadora</p>
+      <div class="barra-lateral__contenido-superior">
+        <header class="barra-lateral__cabecera">
+          <a class="marca" href="index.html">
+            <img
+              class="marca__imagen"
+              src="./icons/logotipo-cuidalia.svg"
+              alt="Logotipo de Cuidalia"
+              width="78"
+              height="63"
+            />
+            <span class="marca__nombre">CUIDALIA</span>
+          </a>
         </header>
 
-        <button class="perfil-lateral__boton" type="button" title="Mostrar opciones del perfil">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <polyline points="6 9 12 15 18 9"></polyline>
-          </svg>
-        </button>
-      </article>
+        <section class="perfil-lateral">
+          <img
+            class="perfil-lateral__imagen"
+            src="./icons/coordinadoraImagen.png"
+            alt="Fotografía de Laura Martínez"
+            width="70"
+            height="70"
+          />
+
+          <article class="perfil-lateral__informacion">
+            <h2 class="perfil-lateral__nombre">Laura Martínez</h2>
+            <p class="perfil-lateral__rol">Coordinadora</p>
+          </article>
+
+          <button class="perfil-lateral__boton" type="button">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+        </section>
+
+        <form class="buscador" action="#" method="get">
+          <label class="buscador-etiqueta">
+            <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
+            <input class="buscador__campo" type="search" name="busqueda" placeholder="Buscar" />
+          </label>
+        </form>
+      </div>
 
       <nav class="menu-principal">
         <ul class="menu-principal__lista">
-          <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="index.html">
-              <span class="icono icono--inicio"></span>
+          <li class="menu-principal__elemento menu-principal__elemento--activo">
+            <a class="menu-principal__enlace" href="./index.html">
+              <span class="icono icono--inicio" aria-hidden="true"></span>
               <span class="menu-principal__texto">Inicio</span>
             </a>
           </li>
 
-          <li class="menu-principal__elemento menu-principal__elemento--activo">
-            <a class="menu-principal__enlace" href="cuadrantes.html">
-              <span class="icono icono--cuadrantes"></span>
+          <li class="menu-principal__elemento">
+            <a class="menu-principal__enlace" href="./cuadrantes.html">
+              <span class="icono icono--cuadrantes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Cuadrantes</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="usuarios.html">
-              <span class="icono icono--usuarios"></span>
+            <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--usuarios" aria-hidden="true"></span>
               <span class="menu-principal__texto">Usuarios</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="trabajadores.html">
-              <span class="icono icono--trabajadores"></span>
+            <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--trabajadores" aria-hidden="true"></span>
               <span class="menu-principal__texto">Trabajadores</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="incidencias.html">
-              <span class="icono icono--incidencias"></span>
+            <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--incidencias" aria-hidden="true"></span>
               <span class="menu-principal__texto">Incidencias</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="mensajes.html">
-              <span class="icono icono--mensajes"></span>
+            <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--mensajes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Mensajes</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="reportes.html">
-              <span class="icono icono--reportes"></span>
+            <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--reportes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Reportes</span>
             </a>
           </li>
@@ -123,15 +134,15 @@
 
         <ul class="menu-principal__lista--inferior">
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="ajustes.html">
-              <span class="icono icono--ajustes"></span>
+            <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--ajustes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Ajustes</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
             <button class="menu-principal__enlace menu-principal__enlace--salir" type="button">
-              <span class="icono icono--cerrar-sesion"></span>
+              <span class="icono icono--cerrar-sesion" aria-hidden="true"></span>
               <span class="menu-principal__texto">Cerrar sesión</span>
             </button>
           </li>
