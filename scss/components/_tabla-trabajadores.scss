@@ -1,0 +1,77 @@
+.tabla-trabajadores {
+  width: 100%;
+  min-width: 42rem;
+  background-color: var(--surface-card);
+  border-radius: var(--radius-major);
+
+  font-family: var(--font-primary);
+  color: var(--text-primary);
+
+  &__encabezado {
+    padding: 0.8rem;
+
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-align: center;
+
+    &--distancia {
+      width: 22%;
+      text-align: center;
+    }
+
+    &--accion {
+      width: 28%;
+    }
+  }
+
+  &__trabajador,
+  &__distancia,
+  &__accion {
+    padding: 0.6rem;
+  }
+
+  &__trabajador {
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  &__identidad {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+
+  }
+
+  &__imagen {
+    display: block;
+
+    width: 4.4rem;
+    height: 4.4rem;
+
+
+    object-fit: cover;
+    object-position: center;
+
+    border: 1px solid var(--border-default);
+    border-radius: 50%;
+  }
+
+  &__nombre {
+
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  &__distancia {
+    font-family: var(--font-primary-monospace);
+    font-size: 1.3rem;
+    font-weight: 400;
+
+    text-align: center;
+    white-space: nowrap;
+  }
+  &__boton {
+    max-width: 14rem;
+  }
+}
