@@ -81,14 +81,14 @@
 
       <nav class="menu-principal">
         <ul class="menu-principal__lista">
-          <li class="menu-principal__elemento menu-principal__elemento--activo">
+          <li class="menu-principal__elemento">
             <a class="menu-principal__enlace" href="./index.html">
               <span class="icono icono--inicio" aria-hidden="true"></span>
               <span class="menu-principal__texto">Inicio</span>
             </a>
           </li>
 
-          <li class="menu-principal__elemento">
+          <li class="menu-principal__elemento menu-principal__elemento--activo">
             <a class="menu-principal__enlace" href="./cuadrantes.html">
               <span class="icono icono--cuadrantes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Cuadrantes</span>
@@ -149,22 +149,13 @@
       </nav>
     </aside>
 
-    <!-- ZONA PRINCIPAL: Barra superior y contenido de la pantalla -->
-    <main class="zona-principal">
-      <section class="contenido-principal contenido-principal--asignar-turno">
-        <!-- ENCABEZADO DE LA ASIGNACIÓN -->
-        <header class="encabezado-pagina encabezado-pagina--asignar-turno">
-          <img
-            class="encabezado-pagina__icono"
-            src="./icons/cuadrantes.svg"
-            alt=""
-            width="24"
-            height="24"
-          />
-          <h1 class="encabezado-pagina__titulo">Asignar Turno</h1>
-        </header>
+    <main class="zona-principal zona-principal__asignar-turno">
+      <header class="encabezado-pagina encabezado-pagina--asignar-turno">
+        <span class="icono icono--calendario encabezado-pagina__icono"></span>
+        <h1 class="encabezado-pagina__titulo">Asignar Turno</h1>
+      </header>
 
-        <!-- USUARIO AL QUE SE LE ASIGNARÁ EL TURNO -->
+      <section class="asignar-turno__contenido">
         <section class="usuario-seleccionado">
           <h2 class="usuario-seleccionado__titulo">Usuario/a seleccionado/a</h2>
 
@@ -173,8 +164,8 @@
               class="tarjeta-usuario__imagen"
               src="./icons/mariaLopezUsuario.png"
               alt="Fotografía de María López"
-              width="42"
-              height="42"
+              width="44"
+              height="44"
             />
 
             <header class="tarjeta-usuario__informacion">
@@ -182,153 +173,158 @@
               <address class="tarjeta-usuario__direccion">Calle Las Flores 14</address>
             </header>
 
-            <a class="tarjeta-usuario__enlace" href="./ficha-usuario.html">
-              Ver ficha de María López
-            </a>
+            <a class="boton boton--secundario tarjeta-usuario__enlace" href="./ficha-usuario.html"
+              ><span>Ver ficha de María López</span></a
+            >
           </article>
         </section>
 
-        <!-- INFORMACIÓN DEL TURNO QUE SE VA A ASIGNAR -->
-        <section class="turno-seleccionado">
-          <h2 class="turno-seleccionado__titulo">Turno</h2>
+        <section class="turno-seleccionado tarjeta-turno">
+          <h2 class="tarjeta-turno__titulo">Turno</h2>
 
-          <article class="tarjeta-turno">
-            <ul class="detalle-turno">
-              <li class="detalle-turno__elemento">
-                Fecha
-                <p class="detalle-turno__valor detalle-turno__valor--fecha">
-                  <img
-                    class="detalle-turno__icono"
-                    src="./icons/cuadrantes.svg"
-                    alt=""
-                    width="24"
-                    height="24"
-                  />
+          <ul class="detalle-turno">
+            <li class="detalle-turno__elemento">
+              <span>Fecha: </span>
+              <p class="detalle-turno__valor detalle-turno__valor--fecha">
+                <span class="icono icono--calendario detalle-turno__icono"></span>
+                <span class="detalle-turno__texto">
                   <time datetime="2026-04-21">Lunes 21 de abril de 2026</time>
-                </p>
-              </li>
+                </span>
+              </p>
+            </li>
 
-              <li class="detalle-turno__elemento">
-                Horario
-                <p class="detalle-turno__valor detalle-turno__valor--horario">
-                  <svg
-                    class="detalle-turno__icono"
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <circle cx="12" cy="12" r="9"></circle>
-                    <path d="M12 7v5l3 2"></path>
-                  </svg>
+            <li class="detalle-turno__elemento">
+              <span>Horario: </span>
+              <p class="detalle-turno__valor detalle-turno__valor--horario">
+                <span class="icono icono--reloj detalle-turno__icono"></span>
+                <span class="detalle-turno__texto">
                   <time datetime="2026-04-21T16:00">16:00</time> -
                   <time datetime="2026-04-21T17:30">17:30</time>
-                </p>
-              </li>
+                </span>
+              </p>
+            </li>
 
-              <li class="detalle-turno__elemento">
-                Tareas
-                <p class="detalle-turno__valor detalle-turno__valor--tareas">
-                  <img
-                    class="detalle-turno__icono"
-                    src="./icons/inicio.svg"
-                    alt=""
-                    width="24"
-                    height="24"
-                  />
-                  Limpieza del baño, higiene y cocina
-                </p>
-              </li>
-            </ul>
-          </article>
+            <li class="detalle-turno__elemento">
+              <span>Tareas: </span>
+              <p class="detalle-turno__valor detalle-turno__valor--tareas">
+                <span class="icono icono--domicilio detalle-turno__icono"></span>
+                <span class="detalle-turno__texto">Limpieza del baño, higiene y cocina</span>
+              </p>
+            </li>
+          </ul>
         </section>
 
-        <!-- TRABAJADORES QUE PUEDEN REALIZAR EL TURNO -->
-        <table class="tabla-trabajadores">
-          <caption class="tabla-trabajadores__titulo">
-            Trabajadores disponibles y distancia hasta el domicilio de María López
-          </caption>
+        <section class="asignar-turno__tabla">
+          <table class="tabla-trabajadores">
+            <caption class="tabla-trabajadores__titulo u-solo-lectores">
+              Trabajadores disponibles y distancia hasta el domicilio de María López
+            </caption>
 
-          <thead>
-            <tr>
-              <th class="tabla-trabajadores__encabezado" scope="col">Trabajadores disponibles</th>
-              <th class="tabla-trabajadores__encabezado" scope="col">Distancia</th>
-              <th class="tabla-trabajadores__encabezado" scope="col">Acción</th>
-            </tr>
-          </thead>
+            <thead>
+              <tr>
+                <th class="tabla-trabajadores__encabezado" scope="col">Trabajadores disponibles</th>
+                <th
+                  class="tabla-trabajadores__encabezado tabla-trabajadores__encabezado--distancia"
+                  scope="col"
+                >
+                  Distancia
+                </th>
+                <th
+                  class="tabla-trabajadores__encabezado tabla-trabajadores__encabezado--accion"
+                  scope="col"
+                >
+                  <span>Acción</span>
+                </th>
+              </tr>
+            </thead>
 
-          <tbody>
-            <tr class="tabla-trabajadores__fila">
-              <th class="tabla-trabajadores__trabajador" scope="row">
-                <img
-                  class="tabla-trabajadores__imagen"
-                  src="./icons/anaTorresTrabajador.png"
-                  alt="Fotografía de Ana Torres"
-                  width="30"
-                  height="30"
-                />
-                <p class="tabla-trabajadores__nombre">Ana Torres</p>
-              </th>
-              <td class="tabla-trabajadores__distancia">
-                <data value="800">800 m</data>
-              </td>
-              <td class="tabla-trabajadores__accion">
-                <button class="tabla-trabajadores__boton" type="button">
-                  Asignar turno a Ana Torres
-                </button>
-              </td>
-            </tr>
+            <tbody>
+              <tr class="tabla-trabajadores__fila">
+                <th class="tabla-trabajadores__trabajador" scope="row">
+                  <span class="tabla-trabajadores__identidad">
+                    <img
+                      class="tabla-trabajadores__imagen"
+                      src="./icons/anaTorresTrabajador.png"
+                      alt=""
+                      width="34"
+                      height="34"
+                    />
+                    <span class="tabla-trabajadores__nombre">Ana Torres</span>
+                  </span>
+                </th>
+                <td class="tabla-trabajadores__distancia">
+                  <data value="800">800 m</data>
+                </td>
+                <td class="tabla-trabajadores__accion">
+                  <button
+                    class="boton boton--primario boton--compacto tabla-trabajadores__boton"
+                    type="button"
+                  >
+                    ASIGNAR
+                  </button>
+                </td>
+              </tr>
 
-            <tr class="tabla-trabajadores__fila">
-              <th class="tabla-trabajadores__trabajador" scope="row">
-                <img
-                  class="tabla-trabajadores__imagen"
-                  src="./icons/luisPerezTrabajador.png"
-                  alt="Fotografía de Luis Pérez"
-                  width="30"
-                  height="30"
-                />
-                <p class="tabla-trabajadores__nombre">Luis Pérez</p>
-              </th>
-              <td class="tabla-trabajadores__distancia">
-                <data value="1200">1.2 km</data>
-              </td>
-              <td class="tabla-trabajadores__accion">
-                <button class="tabla-trabajadores__boton" type="button">
-                  Asignar turno a Luis Pérez
-                </button>
-              </td>
-            </tr>
+              <tr class="tabla-trabajadores__fila">
+                <th class="tabla-trabajadores__trabajador" scope="row">
+                  <span class="tabla-trabajadores__identidad">
+                    <img
+                      class="tabla-trabajadores__imagen"
+                      src="./icons/luisPerezTrabajador.png"
+                      alt=""
+                      width="34"
+                      height="34"
+                    />
+                    <span class="tabla-trabajadores__nombre">Luis Pérez</span>
+                  </span>
+                </th>
+                <td class="tabla-trabajadores__distancia">
+                  <data value="1200">1.2 km</data>
+                </td>
+                <td class="tabla-trabajadores__accion">
+                  <button
+                    class="boton boton--primario boton--compacto tabla-trabajadores__boton"
+                    type="button"
+                  >
+                    ASIGNAR
+                  </button>
+                </td>
+              </tr>
 
-            <tr class="tabla-trabajadores__fila">
-              <th class="tabla-trabajadores__trabajador" scope="row">
-                <img
-                  class="tabla-trabajadores__imagen"
-                  src="./icons/felipeGomezTrabajador.png"
-                  alt="Fotografía de Felipe Gómez"
-                  width="30"
-                  height="30"
-                />
-                <p class="tabla-trabajadores__nombre">Felipe Gómez</p>
-              </th>
-              <td class="tabla-trabajadores__distancia">
-                <data value="2300">2.3 km</data>
-              </td>
-              <td class="tabla-trabajadores__accion">
-                <button class="tabla-trabajadores__boton" type="button">
-                  Asignar turno a Felipe Gómez
-                </button>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-        <!-- ACCIÓN PARA CANCELAR LA ASIGNACIÓN -->
-        <a class="acciones-turno__cancelar" href="cuadrantes.html"> Cancelar </a>
+              <tr class="tabla-trabajadores__fila">
+                <th class="tabla-trabajadores__trabajador" scope="row">
+                  <span class="tabla-trabajadores__identidad">
+                    <img
+                      class="tabla-trabajadores__imagen"
+                      src="./icons/felipeGomezTrabajador.png"
+                      alt=""
+                      width="34"
+                      height="34"
+                    />
+                    <span class="tabla-trabajadores__nombre">Felipe Gómez</span>
+                  </span>
+                </th>
+                <td class="tabla-trabajadores__distancia">
+                  <data value="2300">2.3 km</data>
+                </td>
+                <td class="tabla-trabajadores__accion">
+                  <button
+                    class="boton boton--primario boton--compacto tabla-trabajadores__boton"
+                    type="button"
+                  >
+                    ASIGNAR
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <a
+            class="boton boton--secundario boton--compacto acciones-turno__cancelar"
+            href="./cuadrantes.html"
+          >
+            Cancelar
+          </a>
+        </section>
       </section>
     </main>
   </body>
