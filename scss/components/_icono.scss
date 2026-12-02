@@ -1,14 +1,13 @@
 .icono {
   display: inline-block;
   flex: 0 0 auto;
-
   width: 2rem;
   height: 2rem;
 
   background-color: currentColor;
 
-  -webkit-mask-image: var(--icono-url);
-  mask-image: var(--icono-url);
+  -webkit-mask-image: var(--icono-url, linear-gradient(transparent, transparent));
+  mask-image: var(--icono-url, linear-gradient(transparent, transparent));
 
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
@@ -19,20 +18,19 @@
   -webkit-mask-size: contain;
   mask-size: contain;
 
-  &--inicio {
+  &--inicio,
+  &--domicilio {
     --icono-url: url("../icons/inicio.svg");
   }
 
-  &--cuadrantes {
+  &--cuadrantes,
+  &--calendario {
     --icono-url: url("../icons/cuadrantes.svg");
   }
 
   &--usuarios {
     --icono-url: url("../icons/usuarios.svg");
   }
-  &--lupa {
-  --icono-url: url("../icons/lupa.svg");
-}
 
   &--trabajadores {
     --icono-url: url("../icons/trabajadores.svg");
@@ -59,7 +57,8 @@
     --icono-url: url("../icons/cerrar_sesion.svg");
   }
 
-  &--turnos {
+  &--turnos,
+  &--reloj {
     --icono-url: url("../icons/reloj.svg");
   }
 
@@ -69,5 +68,9 @@
 
   &--llave {
     --icono-url: url("../icons/llave.svg");
+  }
+
+  &--lupa {
+    --icono-url: url("../icons/lupa.svg");
   }
 }
