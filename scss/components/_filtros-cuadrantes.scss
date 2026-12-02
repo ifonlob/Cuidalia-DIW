@@ -15,6 +15,10 @@
     gap: 2rem;
     min-width: 10rem;
     font-size: 1.4rem;
+    background-color: var(--surface-card);
+    border-radius: 1rem;
+    padding:1rem;
+    border: 1px solid var(--border-default);
 
     font-family: var(--font-primary-monospace);
     color: var(--text-secondary);
@@ -88,13 +92,13 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-height: 3.2rem;
+    min-height: 5rem;
 
     margin-left: auto;
-    padding: 0.6rem 1.2rem;
+    padding: 1.2rem 2rem;
 
     font-family: var(--font-primary);
-    font-size: 1rem;
+    font-size: 1.2rem;
     font-weight: 600;
     text-align: center;
     text-transform: uppercase;
