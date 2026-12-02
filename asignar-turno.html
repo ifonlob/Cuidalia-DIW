@@ -24,103 +24,108 @@
   <body class="aplicacion">
     <!-- BARRA LATERAL: Identidad, perfil y navegación principal -->
     <aside class="barra-lateral">
-      <header class="barra-lateral__cabecera">
-        <a class="marca" href="index.html">
+      <div class="barra-lateral__contenido-superior">
+        <header class="barra-lateral__cabecera">
+          <a class="marca" href="index.html">
+            <img
+              class="marca__imagen"
+              src="./icons/logotipo-cuidalia.svg"
+              alt="Logotipo de Cuidalia"
+              width="78"
+              height="63"
+            />
+            <span class="marca__nombre">CUIDALIA</span>
+          </a>
+        </header>
+
+        <section class="perfil-lateral">
           <img
-            class="marca__imagen"
-            src="./icons/logotipo-cuidalia.svg"
-            alt="Logotipo de Cuidalia"
-            width="78"
-            height="63"
+            class="perfil-lateral__imagen"
+            src="./icons/coordinadoraImagen.png"
+            alt="Fotografía de Laura Martínez"
+            width="70"
+            height="70"
           />
-          <span class="marca__nombre">CUIDALIA</span>
-        </a>
-      </header>
 
-      <section class="perfil-lateral">
-        <img
-          class="perfil-lateral__imagen"
-          src="./icons/coordinadoraImagen.png"
-          alt="Fotografía de Laura Martínez"
-          width="70"
-          height="7"
-        />
+          <article class="perfil-lateral__informacion">
+            <h2 class="perfil-lateral__nombre">Laura Martínez</h2>
+            <p class="perfil-lateral__rol">Coordinadora</p>
+          </article>
 
-        <article class="perfil-lateral__informacion">
-          <p class="perfil-lateral__nombre">Laura Martínez</p>
-          <p class="perfil-lateral__rol">Coordinadora</p>
-        </article>
+          <button class="perfil-lateral__boton" type="button">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+        </section>
 
-        <button class="perfil-lateral__boton" type="button">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            focusable="false"
-          >
-            <polyline points="6 9 12 15 18 9"></polyline>
-          </svg>
-        </button>
-      </section>
+        <form class="buscador" action="#" method="get">
+          <label class="buscador-etiqueta">
+            <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
+            <input class="buscador__campo" type="search" name="busqueda" placeholder="Buscar" />
+          </label>
+        </form>
+      </div>
 
       <nav class="menu-principal">
         <ul class="menu-principal__lista">
-          <li class="menu-principal__elemento">
-            <img src="./icons/inicio.svg" alt="Icono de una casa" width="24" height="24" />
-            <a class="menu-principal__enlace" href="index.html">
+          <li class="menu-principal__elemento menu-principal__elemento--activo">
+            <a class="menu-principal__enlace" href="./index.html">
+              <span class="icono icono--inicio" aria-hidden="true"></span>
               <span class="menu-principal__texto">Inicio</span>
             </a>
           </li>
 
-          <li class="menu-principal__elemento menu-principal__elemento--activo">
-            <img src="./icons/cuadrantes.svg" alt="Icono de un calendario" width="30" height="30" />
-            <a class="menu-principal__enlace" href="cuadrantes.html">
+          <li class="menu-principal__elemento">
+            <a class="menu-principal__enlace" href="./cuadrantes.html">
+              <span class="icono icono--cuadrantes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Cuadrantes</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <img src="./icons/usuarios.svg" alt="Icono de una persona" width="30" height="30" />
             <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--usuarios" aria-hidden="true"></span>
               <span class="menu-principal__texto">Usuarios</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <img src="./icons/trabajadores.svg" alt="Icono de agrupación" width="30" height="30" />
             <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--trabajadores" aria-hidden="true"></span>
               <span class="menu-principal__texto">Trabajadores</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <img src="./icons/incidencias.svg" alt="Icono de advertencia" width="30" height="30" />
             <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--incidencias" aria-hidden="true"></span>
               <span class="menu-principal__texto">Incidencias</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <img
-              src="./icons/mensajes.svg"
-              alt="Icono de bocadillo de mensaje"
-              width="30"
-              height="30"
-            />
             <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--mensajes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Mensajes</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <img src="./icons/reportes.svg" alt="Icono de gráfica" width="30" height="30" />
             <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--reportes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Reportes</span>
             </a>
           </li>
@@ -128,20 +133,15 @@
 
         <ul class="menu-principal__lista--inferior">
           <li class="menu-principal__elemento">
-            <img src="./icons/ajustes.svg" alt="Icono de engranaje" width="30" height="30" />
             <a class="menu-principal__enlace" href="#">
+              <span class="icono icono--ajustes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Ajustes</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <img
-              src="./icons/cerrar_sesion.svg"
-              alt="Icono de puerta de salida"
-              width="30"
-              height="30"
-            />
             <button class="menu-principal__enlace menu-principal__enlace--salir" type="button">
+              <span class="icono icono--cerrar-sesion" aria-hidden="true"></span>
               <span class="menu-principal__texto">Cerrar sesión</span>
             </button>
           </li>
