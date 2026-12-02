@@ -7,12 +7,13 @@
 .zona-principal {
   display: flex;
   flex-direction: column;
+  gap: 3rem;
   flex: 1;
   padding: 2rem;
-  min-height: 0;
-  justify-content: flex-start;
 
   &__asignar-turno{
+    align-items: center;
+    gap:4rem;
     padding: 0rem;
   }
 }
@@ -22,7 +23,6 @@
   flex-direction: column;
   justify-content: space-between;
   flex: 1;
-  min-height: 0;
   padding: 2rem;
 }
 
