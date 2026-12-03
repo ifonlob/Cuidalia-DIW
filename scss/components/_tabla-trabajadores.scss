@@ -1,6 +1,7 @@
 .tabla-trabajadores {
   width: 100%;
   min-width: 42rem;
+  min-height: 40rem;
   background-color: var(--surface-card);
   border-radius: var(--radius-major);
 
@@ -25,9 +26,17 @@
   }
 
   &__trabajador,
-  &__distancia,
   &__accion {
     padding: 0.6rem;
+  }
+
+  &__distancia{
+    padding: 0.6rem;
+
+    &--valor{
+      font-size: 2rem;
+      font-family: var(--font-primary);
+    }
   }
 
   &__trabajador {
