@@ -1,4 +1,4 @@
-.encabezado-pagina {
+.encabezado-pagina{
   display: flex;
   align-items: center;
   justify-content: flex-start;
@@ -9,9 +9,6 @@
   color: var(--action-on-primary);
   background-color: var(--action-primary);
 
-  border: 0;
-  border-radius: 0;
-  
   &__icono {
     width: 2.6rem;
     height: 2.6rem;
@@ -25,4 +22,23 @@
     text-align: left;
     color: inherit;
   }
+
+  &--inicio{
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+  }
+
+  &--cuadrantes__titulo{
+    font-size: 3rem;
+  }
+
+  &--inicio__titulo{
+    font-size: 3rem;
+  }
+
+  &--inicio__fecha{
+    font-size: 1.35rem;
+  }
 }
+
