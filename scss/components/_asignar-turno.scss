@@ -1,0 +1,23 @@
+
+.usuario-seleccionado {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  &__titulo {
+    font-family: var(--font-primary);
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+}
+
+.asignar-turno {
+  &__contenido {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 4rem;
+    width: 84%;
+  }
+}
