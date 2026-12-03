@@ -1,0 +1,60 @@
+.tarjeta-usuario {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.6rem;
+
+  padding: 0.8rem 1.4rem;
+
+  background-color: var(--surface-card);
+
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-minor);
+
+  &__imagen {
+    display: block;
+
+    width: 4.4rem;
+    height: 4.4rem;
+
+    object-fit: cover;
+    object-position: center;
+
+    border: 1px solid var(--border-default);
+    border-radius: 50%;
+  }
+
+  &__informacion {
+    display: flex;
+    align-items: center;
+    gap:3rem;
+    width: 65%;
+  }
+
+  &__nombre {
+
+    font-family: var(--font-primary);
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.3;
+
+    color: var(--text-primary);
+
+    overflow-wrap: anywhere;
+  }
+
+  &__direccion {
+
+    font-family: var(--font-primary-monospace);
+    font-size: 1.1rem;
+    font-style: normal;
+    line-height: 1.4;
+
+    color: var(--text-secondary);
+
+    overflow-wrap: anywhere;
+  }
+
+  &__enlace {
+    width: 35%;
+  }
+}
