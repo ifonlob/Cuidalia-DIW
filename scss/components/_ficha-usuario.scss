@@ -1,0 +1,14 @@
+.contenido-principal__ficha-usuario{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+  width: 100%;
+  padding: 2rem;
+}
+
+.resumen-usuario__lista,.datos-usuario__lista,.paneles-usuario__lista{
+    display: flex;
+    justify-content: space-between;
+}
+
