@@ -3,18 +3,14 @@
   flex: 0 0 auto;
   width: 2rem;
   height: 2rem;
-
   background-color: currentColor;
 
   -webkit-mask-image: var(--icono-url, linear-gradient(transparent, transparent));
   mask-image: var(--icono-url, linear-gradient(transparent, transparent));
-
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
-
   -webkit-mask-position: center;
   mask-position: center;
-
   -webkit-mask-size: contain;
   mask-size: contain;
 
@@ -73,4 +69,37 @@
   &--lupa {
     --icono-url: url("../icons/lupa.svg");
   }
+
+  &--telefono {
+    --icono-url: url("../icons/telefono.svg");
+  }
+
+  &--ubicacion {
+    --icono-url: url("../icons/ubicacion.svg");
+  }
+
+  &--familia {
+    --icono-url: url("../icons/familia.svg");
+  }
+
+  &--movilidad {
+    --icono-url: url("../icons/anciano.svg");
+  }
+
+  &--medicacion {
+    --icono-url: url("../icons/medicacion.svg");
+  }
+
+  &--dieta {
+    --icono-url: url("../icons/dieta.svg");
+  }
+
+  &--editar {
+    --icono-url: url("../icons/editar.svg");
+  }
+
+  &--historial-medico {
+    --icono-url: url("../icons/historial-medico.svg");
+  }
+
 }
