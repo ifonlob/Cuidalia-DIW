@@ -1,0 +1,36 @@
+.proximos-turnos {
+  .tarjeta-turno {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.5rem 0.8rem;
+
+    color: var(--text-primary);
+    background-color: var(--accent-decorative);
+    border: 1px solid var(--border-default);
+    border-radius: 0.3rem;
+    box-shadow: 0 0.2rem 0.4rem rgb(0 0 0 / 12%);
+
+    &__informacion {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--font-primary-monospace);
+      font-size: 1.1rem;
+      font-weight: 400;
+      line-height: 1.4;
+    }
+
+    &__trabajador {
+
+      margin-inline-start: auto;
+      font-weight: 400;
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+  }
+}
