@@ -1,0 +1,56 @@
+.proximos-turnos {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  width: 50%;
+  padding: 1.4rem 1.6rem;
+  color: var(--text-primary);
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-minor);
+
+  &__titulo {
+
+    font-family: var(--font-primary);
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  &__lista {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+
+  &__enlace {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-end;
+    gap: 0.8rem;
+    max-width: 100%;
+    font-family: var(--font-primary-monospace);
+    font-size: 1.1rem;
+    line-height: 1.4;
+    text-align: right;
+    overflow-wrap: anywhere;
+
+    &:hover {
+      text-decoration: underline;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--border-accent);
+      outline-offset: 3px;
+    }
+  }
+
+  &__icono-enlace.icono {
+    display: block;
+    flex: 0 0 1.6rem;
+    width: 1.6rem;
+    height: 1.6rem;
+    color: inherit;
+  }
+}
