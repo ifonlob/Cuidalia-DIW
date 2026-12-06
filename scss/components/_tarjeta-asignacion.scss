@@ -7,7 +7,6 @@
 
   width: 100%;
   min-height: 9rem;
-  min-width: 0;
 
   padding: 0.8rem;
 
@@ -34,7 +33,6 @@
 
   &__nombre {
     width: 100%;
-    margin: 0;
 
     font-family: var(--font-primary);
     font-size: 1.2rem;
@@ -48,7 +46,6 @@
   &__direccion {
     display: block;
     width: 100%;
-    margin: 0;
 
     font-family: var(--font-primary-monospace);
     font-size: 0.9rem;
