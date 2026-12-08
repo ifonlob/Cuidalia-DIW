@@ -55,6 +55,7 @@
 
           <button class="perfil-lateral__boton" type="button" aria-label="Opciones del perfil de Laura Martínez">
             <svg
+              class="perfil-lateral__icono"
               xmlns="http://www.w3.org/2000/svg"
               width="24"
               height="24"
@@ -73,7 +74,7 @@
         </section>
 
         <form class="buscador" action="#" method="get" role="search">
-          <label class="buscador-etiqueta">
+          <label class="buscador__etiqueta">
             <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
             <input class="buscador__campo" type="search" name="busqueda" aria-label="Buscar" placeholder="Buscar" />
           </label>
@@ -82,7 +83,7 @@
 
       <nav class="menu-principal">
         <ul class="menu-principal__lista">
-          <li class="menu-principal__elemento menu-principal__elemento--activo">
+          <li class="menu-principal__elemento">
             <a class="menu-principal__enlace" href="./index.html">
               <span class="icono icono--inicio" aria-hidden="true"></span>
               <span class="menu-principal__texto">Inicio</span>
@@ -132,7 +133,7 @@
           </li>
         </ul>
 
-        <ul class="menu-principal__lista--inferior">
+        <ul class="menu-principal__lista menu-principal__lista--inferior">
           <li class="menu-principal__elemento">
             <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--ajustes" aria-hidden="true"></span>
@@ -141,7 +142,7 @@
           </li>
 
           <li class="menu-principal__elemento">
-            <button class="menu-principal__enlace menu-principal__enlace--salir" type="button">
+            <button class="menu-principal__enlace" type="button">
               <span class="icono icono--cerrar-sesion" aria-hidden="true"></span>
               <span class="menu-principal__texto">Cerrar sesión</span>
             </button>
@@ -152,8 +153,8 @@
 
     <main class="zona-principal">
       <section class="contenido-principal">
-        <header class="encabezado-pagina--cuadrantes">
-          <h1 class="encabezado-pagina--cuadrantes__titulo">Cuadrantes</h1>
+        <header class="encabezado-pagina">
+          <h1 class="encabezado-pagina__titulo">Cuadrantes</h1>
         </header>
 
         <form class="filtros-cuadrantes">
@@ -202,7 +203,7 @@
             </span>
           </label>
 
-          <a class="filtros-cuadrantes__boton" href="./asignar-turno.html"> Asignar turno </a>
+          <a class="boton boton--primario boton--accion filtros-cuadrantes__boton" href="./asignar-turno.html"> Asignar turno </a>
         </form>
 
         <table class="tabla-cuadrantes">

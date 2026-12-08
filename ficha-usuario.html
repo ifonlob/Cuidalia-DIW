@@ -65,7 +65,7 @@
         </section>
 
         <form class="buscador" action="#" method="get" role="search">
-          <label class="buscador-etiqueta">
+          <label class="buscador__etiqueta">
             <span
               class="icono icono--lupa buscador__icono"
               aria-hidden="true"
@@ -83,7 +83,7 @@
 
       <nav class="menu-principal">
         <ul class="menu-principal__lista">
-          <li class="menu-principal__elemento menu-principal__elemento--activo">
+          <li class="menu-principal__elemento">
             <a class="menu-principal__enlace" href="./index.html">
               <span class="icono icono--inicio" aria-hidden="true"></span>
               <span class="menu-principal__texto">Inicio</span>
@@ -133,7 +133,7 @@
           </li>
         </ul>
 
-        <ul class="menu-principal__lista--inferior">
+        <ul class="menu-principal__lista menu-principal__lista--inferior">
           <li class="menu-principal__elemento">
             <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--ajustes" aria-hidden="true"></span>
@@ -143,7 +143,7 @@
 
           <li class="menu-principal__elemento">
             <button
-              class="menu-principal__enlace menu-principal__enlace--salir"
+              class="menu-principal__enlace"
               type="button"
             >
               <span
@@ -156,9 +156,9 @@
         </ul>
       </nav>
     </aside>
-    <main class="zona-principal zona-principal__ficha-usuario">
+    <main class="zona-principal zona-principal--detalle">
       <!-- ENCABEZADO DE LA FICHA -->
-      <header class="encabezado-pagina encabezado-pagina--ficha-usuario">
+      <header class="encabezado-pagina encabezado-pagina--destacado">
         <span
           class="encabezado-pagina__icono icono icono--calendario"
           aria-hidden="true"
@@ -166,9 +166,9 @@
 
         <h1 class="encabezado-pagina__titulo">Ficha del usuario</h1>
       </header>
-      <section class="contenido-principal__ficha-usuario">
+      <div class="contenido-principal ficha-usuario">
         <!-- RESUMEN DEL USUARIO Y TRABAJADOR ASIGNADO -->
-        <section class="resumen-usuario__lista">
+        <div class="ficha-usuario__resumen">
           <article class="tarjeta-usuario-ficha">
             <img
               class="tarjeta-usuario-ficha__imagen"
@@ -206,10 +206,10 @@
               </p>
             </div>
           </article>
-        </section>
+        </div>
 
         <!-- INFORMACIÓN DE CONTACTO Y PLAN DE CUIDADOS -->
-        <section class="datos-usuario__lista">
+        <div class="ficha-usuario__datos">
           <article class="contacto-usuario">
             <h2 class="contacto-usuario__titulo">Contacto</h2>
 
@@ -282,16 +282,16 @@
               </li>
             </ul>
           </article>
-        </section>
+        </div>
 
         <!-- PRÓXIMOS TURNOS Y ACCIONES RÁPIDAS -->
-        <section class="paneles-usuario__lista">
+        <div class="ficha-usuario__paneles">
           <article class="proximos-turnos">
             <h2 class="proximos-turnos__titulo">Próximos turnos</h2>
 
             <ul class="proximos-turnos__lista">
               <li class="proximos-turnos__elemento">
-                <article class="tarjeta-turno">
+                <article class="tarjeta-turno tarjeta-turno--resumen">
                   <p class="tarjeta-turno__informacion">
                     <time datetime="2025-04-21">Lun, 21 abr</time>
                     <time datetime="2025-04-21T08:00">08:00</time>
@@ -305,7 +305,7 @@
               </li>
 
               <li class="proximos-turnos__elemento">
-                <article class="tarjeta-turno">
+                <article class="tarjeta-turno tarjeta-turno--resumen">
                   <p class="tarjeta-turno__informacion">
                     <time datetime="2025-04-23">Mié, 23 abr</time>
                     <time datetime="2025-04-23T14:00">14:00</time>
@@ -319,7 +319,7 @@
               </li>
 
               <li class="proximos-turnos__elemento">
-                <article class="tarjeta-turno">
+                <article class="tarjeta-turno tarjeta-turno--resumen">
                   <p class="tarjeta-turno__informacion">
                     <time datetime="2025-04-24">Jue, 24 abr</time>
                     <time datetime="2025-04-24T09:00">09:00</time>
@@ -383,8 +383,8 @@
               </li>
             </ul>
           </article>
-        </section>
-      </section>
+        </div>
+      </div>
     </main>
   </body>
 </html>

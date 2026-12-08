@@ -54,6 +54,7 @@
 
           <button class="perfil-lateral__boton" type="button" aria-label="Opciones del perfil de Laura Martínez">
             <svg
+              class="perfil-lateral__icono"
               xmlns="http://www.w3.org/2000/svg"
               width="24"
               height="24"
@@ -72,7 +73,7 @@
         </section>
 
         <form class="buscador" action="#" method="get" role="search">
-          <label class="buscador-etiqueta">
+          <label class="buscador__etiqueta">
             <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
             <input class="buscador__campo" type="search" name="busqueda" aria-label="Buscar" placeholder="Buscar" />
           </label>
@@ -88,7 +89,7 @@
             </a>
           </li>
 
-          <li class="menu-principal__elemento menu-principal__elemento--activo">
+          <li class="menu-principal__elemento">
             <a class="menu-principal__enlace" href="./cuadrantes.html">
               <span class="icono icono--cuadrantes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Cuadrantes</span>
@@ -131,7 +132,7 @@
           </li>
         </ul>
 
-        <ul class="menu-principal__lista--inferior">
+        <ul class="menu-principal__lista menu-principal__lista--inferior">
           <li class="menu-principal__elemento">
             <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--ajustes" aria-hidden="true"></span>
@@ -140,7 +141,7 @@
           </li>
 
           <li class="menu-principal__elemento">
-            <button class="menu-principal__enlace menu-principal__enlace--salir" type="button">
+            <button class="menu-principal__enlace" type="button">
               <span class="icono icono--cerrar-sesion" aria-hidden="true"></span>
               <span class="menu-principal__texto">Cerrar sesión</span>
             </button>
@@ -149,13 +150,13 @@
       </nav>
     </aside>
 
-    <main class="zona-principal zona-principal__asignar-turno">
-      <header class="encabezado-pagina encabezado-pagina--asignar-turno">
+    <main class="zona-principal zona-principal--detalle">
+      <header class="encabezado-pagina encabezado-pagina--destacado">
         <span class="icono icono--calendario encabezado-pagina__icono" aria-hidden="true"></span>
         <h1 class="encabezado-pagina__titulo">Asignar Turno</h1>
       </header>
 
-      <section class="asignar-turno__contenido">
+      <div class="asignar-turno">
         <section class="usuario-seleccionado">
           <h2 class="usuario-seleccionado__titulo">Usuario/a seleccionado/a</h2>
 
@@ -180,13 +181,13 @@
           </article>
         </section>
 
-        <section class="turno-seleccionado tarjeta-turno">
+        <section class="tarjeta-turno">
           <h2 class="tarjeta-turno__titulo">Turno</h2>
 
           <ul class="detalle-turno">
             <li class="detalle-turno__elemento">
-              <span class="detalle-turno__elemento--descripcion">Fecha: </span>
-              <p class="detalle-turno__valor detalle-turno__valor--fecha">
+              <span class="detalle-turno__descripcion">Fecha: </span>
+              <p class="detalle-turno__valor">
                 <span class="icono icono--calendario detalle-turno__icono" aria-hidden="true"></span>
                 <span class="detalle-turno__texto">
                   <time datetime="2026-04-21">Lunes 21 de abril</time>
@@ -195,8 +196,8 @@
             </li>
 
             <li class="detalle-turno__elemento">
-              <span class="detalle-turno__elemento--descripcion">Horario: </span>
-              <p class="detalle-turno__valor detalle-turno__valor--horario">
+              <span class="detalle-turno__descripcion">Horario: </span>
+              <p class="detalle-turno__valor">
                 <span class="icono icono--reloj detalle-turno__icono" aria-hidden="true"></span>
                 <span class="detalle-turno__texto">
                   <time datetime="2026-04-21T16:00">16:00</time> -
@@ -206,7 +207,7 @@
             </li>
 
             <li class="detalle-turno__elemento">
-              <span class="detalle-turno__elemento--descripcion">Tareas: </span>
+              <span class="detalle-turno__descripcion">Tareas: </span>
               <p class="detalle-turno__valor detalle-turno__valor--tareas">
                 <span class="icono icono--domicilio detalle-turno__icono" aria-hidden="true"></span>
                 <span class="detalle-turno__texto">Limpieza del baño</span>
@@ -215,7 +216,7 @@
           </ul>
         </section>
 
-        <section class="asignar-turno__tabla">
+        <div class="asignar-turno__tabla">
           <table class="tabla-trabajadores">
             <thead>
               <tr>
@@ -250,11 +251,11 @@
                   </span>
                 </th>
                 <td class="tabla-trabajadores__distancia">
-                  <data class="tabla-trabajadores__distancia--valor" value="800">800 m</data>
+                  <data class="tabla-trabajadores__valor-distancia" value="800">800 m</data>
                 </td>
                 <td class="tabla-trabajadores__accion">
                   <button
-                    class="boton boton--primario boton--compacto tabla-trabajadores__boton"
+                    class="boton boton--primario tabla-trabajadores__boton"
                     type="button"
                   >
                     ASIGNAR
@@ -276,11 +277,11 @@
                   </span>
                 </th>
                 <td class="tabla-trabajadores__distancia">
-                  <data class="tabla-trabajadores__distancia--valor" value="1200">1.2 km</data>
+                  <data class="tabla-trabajadores__valor-distancia" value="1200">1.2 km</data>
                 </td>
                 <td class="tabla-trabajadores__accion">
                   <button
-                    class="boton boton--primario boton--compacto tabla-trabajadores__boton"
+                    class="boton boton--primario tabla-trabajadores__boton"
                     type="button"
                   >
                     ASIGNAR
@@ -302,11 +303,11 @@
                   </span>
                 </th>
                 <td class="tabla-trabajadores__distancia">
-                  <data class="tabla-trabajadores__distancia--valor" value="2300">2.3 km</data>
+                  <data class="tabla-trabajadores__valor-distancia" value="2300">2.3 km</data>
                 </td>
                 <td class="tabla-trabajadores__accion">
                   <button
-                    class="boton boton--primario boton--compacto tabla-trabajadores__boton"
+                    class="boton boton--primario tabla-trabajadores__boton"
                     type="button"
                   >
                     ASIGNAR
@@ -315,14 +316,14 @@
               </tr>
             </tbody>
           </table>
-        </section>
+        </div>
         <a
-          class="boton boton--secundario boton--compacto acciones-turno__cancelar"
+          class="boton boton--secundario boton--compacto boton--accion asignar-turno__cancelar"
           href="./cuadrantes.html"
         >
           Cancelar
         </a>
-      </section>
+      </div>
     </main>
   </body>
 </html>
