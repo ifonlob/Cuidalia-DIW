@@ -1,5 +1,5 @@
 @use "../tools" as *;
 
 :focus-visible {
-  @include focus-ring;
+  @include anillo-de-foco;
 }
