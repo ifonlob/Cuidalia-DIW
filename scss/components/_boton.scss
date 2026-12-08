@@ -1,0 +1,75 @@
+.boton {
+  --boton-fondo: var(--surface-card);
+  --boton-texto: var(--surface-on-card);
+  --boton-ancho: 100%;
+  --boton-ancho-minimo: 0;
+  --boton-alto-minimo: 3.8rem;
+  --boton-radio: 1rem;
+  --boton-relleno: 1rem;
+  --boton-tamano-texto: 1.4rem;
+  --boton-peso: 600;
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap:2rem;
+
+  width: var(--boton-ancho);
+  min-width: var(--boton-ancho-minimo);
+  max-width: 100%;
+  min-height: var(--boton-alto-minimo);
+
+  padding: var(--boton-relleno);
+
+  font-family: var(--font-primary);
+  font-size: var(--boton-tamano-texto);
+  font-weight: var(--boton-peso);
+  text-align: center;
+
+  color: var(--boton-texto);
+  background-color: var(--boton-fondo);
+  border: 1px solid var(--border-default);
+  border-radius: var(--boton-radio);
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    opacity 0.2s ease;
+
+  &:hover:not(:disabled, [aria-disabled="true"]) {
+    opacity: 0.9;
+  }
+
+  &:is(:disabled, [aria-disabled="true"]) {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  &--primario {
+    --boton-fondo: var(--action-primary);
+    --boton-texto: var(--action-on-primary);
+  }
+
+  &--secundario {
+    --boton-fondo: var(--action-secondary);
+    --boton-texto: var(--action-on-secondary);
+  }
+
+  &--accion {
+    --boton-ancho: fit-content;
+    --boton-alto-minimo: 5rem;
+    --boton-radio: var(--radius-major);
+    --boton-relleno: 1.2rem 2rem;
+    --boton-tamano-texto: 1.2rem;
+  }
+
+  &--compacto {
+    --boton-ancho: fit-content;
+    --boton-ancho-minimo: 11rem;
+    --boton-relleno: 1rem;
+    --boton-tamano-texto: 1.5rem;
+    --boton-peso: 400;
+  }
+}

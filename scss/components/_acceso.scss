@@ -1,10 +1,4 @@
-
-.pagina-login {
-  min-height: 100vh;
-  background-color: var(--coral-50);
-}
-
-.login {
+.acceso {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -15,18 +9,18 @@
 
   background-color: var(--surface-page);
 
-&__contenido {
-  display: flex;
-  flex-direction: column;
+  &__contenido {
+    display: flex;
+    flex-direction: column;
 
-  width: min(100%, 55rem);
+    width: min(100%, 55rem);
 
-  padding: 2.5rem;
+    padding: 2.5rem;
 
-  background-color: var(--surface-card);
-  border: 1px solid var(--border-default);
-  border-radius: 1rem;
-}
+    background-color: var(--surface-card);
+    border: 1px solid var(--border-default);
+    border-radius: 1rem;
+  }
 
   &__cabecera {
     display: flex;
@@ -78,7 +72,7 @@
     width: 100%;
   }
 
-  &__tarjeta-cabecera {
+  &__cabecera-formulario {
     display: flex;
     flex-direction: column;
 

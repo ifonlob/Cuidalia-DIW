@@ -1,0 +1,14 @@
+.lista-turnos {
+  display: flex;
+  flex-direction: column;
+
+  &__elemento {
+    padding: 1.1rem 0.8rem;
+    border-bottom: 1px solid var(--border-default);
+
+    &:last-child {
+      border-bottom: 0;
+      padding-bottom: 0.2rem;
+    }
+  }
+}

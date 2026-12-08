@@ -7,17 +7,14 @@
   color: var(--text-primary);
 
   &__icono {
+    --icono-tamano: 2.5rem;
+
     display: flex;
     align-items: center;
     justify-content: center;
     width: 2.6rem;
     height: 2.6rem;
-    color: var(--alert-warning, var(--text-primary));
-
-    .icono {
-      width: 2.5rem;
-      height: 2.5rem;
-    }
+    color: var(--alerta-color-icono, var(--text-primary));
   }
 
   &__grupo{
@@ -43,14 +40,14 @@
   }
 
   &--pendiente {
-    --alert-warning: var(--status-warning, var(--text-primary));
+    --alerta-color-icono: var(--status-warning);
   }
 
   &--resuelta {
-    --alert-warning: var(--status-success, var(--text-primary));
+    --alerta-color-icono: var(--status-success);
   }
 
   &--informativa {
-    --alert-warning: var(--status-info, var(--text-primary));
+    --alerta-color-icono: var(--status-info);
   }
 }

@@ -1,14 +1,22 @@
 .tarjeta-turno {
+  --tarjeta-turno-ancho: auto;
+  --tarjeta-turno-alto-minimo: 0;
+  --tarjeta-turno-relleno: 1.2rem 2rem;
+  --tarjeta-turno-fondo: var(--surface-card);
+  --tarjeta-turno-radio: var(--radius-minor);
+  --tarjeta-turno-sombra: none;
+
   display: flex;
   flex-direction: column;
   gap: 1.6rem;
-
-  padding: 1.2rem 2rem;
-
-  background-color: var(--surface-card);
-
+  width: var(--tarjeta-turno-ancho);
+  min-height: var(--tarjeta-turno-alto-minimo);
+  padding: var(--tarjeta-turno-relleno);
+  color: var(--text-primary);
+  background-color: var(--tarjeta-turno-fondo);
   border: 1px solid var(--border-default);
-  border-radius: var(--radius-minor);
+  border-radius: var(--tarjeta-turno-radio);
+  box-shadow: var(--tarjeta-turno-sombra);
 
   &__titulo {
     font-family: var(--font-primary);
@@ -18,63 +26,29 @@
 
     color: var(--text-primary);
   }
-}
 
-
-.detalle-turno {
-  display: flex;
-  justify-content: space-between;
-  gap: 1.6rem;
-  padding:1rem; 
-
-  &__elemento{
-    display: flex;
-    flex-direction: column;
-    gap:1rem;
-    width: 33%;
-    background-color: var(--accent-decorative);
-    padding:1rem;
-    border-radius: 1rem;
-    border: 1px solid var(--border-accent);
-
-  }
-
-  &__elemento--descripcion{
-    font-family: var(--font-primary);
-    font-size: 1.7rem;
-  }
-
-  &__valor {
+  &__informacion {
     display: flex;
     align-items: center;
-    gap: 1.2rem;
-
+    gap: 0.4rem;
     font-family: var(--font-primary-monospace);
     font-size: 1.1rem;
+    font-weight: 400;
     line-height: 1.4;
-
-    color: var(--text-primary);
-
-    &--tareas {
-      .detalle-turno__texto {
-        max-width: 24rem;
-      }
-    }
   }
 
-  &__icono {
-    width: 2.6rem;
-    height: 2.6rem;
-    color: var(--accent-text);
+  &__trabajador {
+    margin-inline-start: auto;
+    font-weight: 400;
+    overflow-wrap: anywhere;
   }
 
-  &__texto {
-    display: block;
-
-    font-size: 1.4rem;
-    padding-left: 1.2rem;
-
-    border-inline-start: 1px solid var(--border-accent);
-
+  &--resumen {
+    --tarjeta-turno-ancho: 100%;
+    --tarjeta-turno-alto-minimo: 3rem;
+    --tarjeta-turno-relleno: 0.5rem 0.8rem;
+    --tarjeta-turno-fondo: var(--accent-decorative);
+    --tarjeta-turno-radio: 0.3rem;
+    --tarjeta-turno-sombra: 0 0.2rem 0.4rem rgb(0 0 0 / 12%);
   }
 }

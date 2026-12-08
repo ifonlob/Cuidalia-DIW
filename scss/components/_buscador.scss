@@ -1,6 +1,6 @@
 .buscador {
   margin-right: auto;
-  &-etiqueta {
+  &__etiqueta {
     position: relative;
 
     display: flex;
@@ -34,8 +34,6 @@
     border: 1px solid var(--border-default);
     border-radius: 0.8rem;
 
-    outline: none;
-
     transition: border-color 0.2s ease;
 
     &::placeholder {
@@ -63,7 +61,7 @@
     width: 100%;
     margin-right: 0;
 
-    &-etiqueta {
+    &__etiqueta {
       width: 100%;
     }
 

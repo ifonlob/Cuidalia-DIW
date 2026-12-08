@@ -1,0 +1,57 @@
+.perfil-lateral {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+
+  &__imagen {
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    object-fit: cover;
+
+    @media (min-width: 901px) and (max-height: 720px) {
+      width: 5.6rem;
+      height: 5.6rem;
+    }
+  }
+
+  &__informacion {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  &__nombre {
+    font-family: var(--font-primary);
+    color: var(--text-primary);
+    font-weight: 500;
+  }
+
+  &__rol {
+    font-family: var(--font-primary-monospace);
+    color: var(--text-primary);
+    font-weight: 500;
+  }
+
+  &__boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    padding: 0.8rem;
+    color: var(--text-primary);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+
+  &__icono {
+    width: 2rem;
+    height: 2rem;
+  }
+}

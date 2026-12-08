@@ -1,8 +1,8 @@
 .icono {
   display: inline-block;
   flex: 0 0 auto;
-  width: 2rem;
-  height: 2rem;
+  width: var(--icono-tamano, 2rem);
+  height: var(--icono-tamano, 2rem);
   background-color: currentColor;
 
   -webkit-mask-image: var(--icono-url, linear-gradient(transparent, transparent));
@@ -102,4 +102,11 @@
     --icono-url: url("../icons/historial-medico.svg");
   }
 
+  &--flecha-abajo {
+    --icono-url: url("../icons/flecha-abajo.svg");
+  }
+
+  &--flecha-derecha {
+    --icono-url: url("../icons/flecha-derecha.svg");
+  }
 }

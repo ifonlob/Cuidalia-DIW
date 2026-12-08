@@ -34,16 +34,6 @@
     width: 100%;
     min-width: 0;
 
-    > img {
-      position: absolute;
-      left: 0.7rem;
-
-      width: 1.4rem;
-      height: 1.4rem;
-
-      pointer-events: none;
-    }
-
     &::after {
       content: "";
 
@@ -89,30 +79,7 @@
   }
 
   &__boton {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 5rem;
-
     margin-left: auto;
-    padding: 1.2rem 2rem;
-
-    font-family: var(--font-primary);
-    font-size: 1.2rem;
-    font-weight: 600;
-    text-align: center;
     text-transform: uppercase;
-
-    color: var(--action-on-primary);
-    background-color: var(--action-primary);
-
-    border: 1px solid var(--border-default);
-    border-radius: var(--radius-major);
-
-    transition: opacity 0.2s ease;
-
-    &:hover {
-      opacity: 0.85;
-    }
   }
 }

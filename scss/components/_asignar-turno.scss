@@ -1,23 +1,11 @@
-
-.usuario-seleccionado {
+.asignar-turno {
   display: flex;
   flex-direction: column;
-  gap: 2.5rem;
+  justify-content: space-between;
+  gap: 4rem;
+  width: 84%;
 
-  &__titulo {
-    font-family: var(--font-primary);
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: var(--text-primary);
-  }
-}
-
-.asignar-turno {
-  &__contenido {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 4rem;
-    width: 84%;
+  &__cancelar {
+    align-self: flex-end;
   }
 }

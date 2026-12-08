@@ -12,6 +12,9 @@
   border-radius: 0.4rem;
 
   &__icono {
+    --icono-tamano: 2.4rem;
+    --icono-url: var(--tarjeta-indicador-icono);
+
     display: grid;
     place-items: center;
     width: 3.6rem;
@@ -22,11 +25,6 @@
     background-color: var(--accent-decorative);
     border: 1px solid var(--border-default);
     border-radius: 0.4rem;
-
-    .icono {
-      width: 2.4rem;
-      height: 2.4rem;
-    }
   }
 
   &__valor {
@@ -47,26 +45,18 @@
     color: var(--text-primary);
   }
   &--usuarios {
-    .icono {
-      --icono-url: url("../icons/usuarios.svg");
-    }
+    --tarjeta-indicador-icono: url("../icons/usuarios.svg");
   }
 
   &--trabajadores {
-    .icono {
-      --icono-url: url("../icons/trabajadores.svg");
-    }
+    --tarjeta-indicador-icono: url("../icons/trabajadores.svg");
   }
 
   &--turnos {
-    .icono {
-      --icono-url: url("../icons/reloj.svg");
-    }
+    --tarjeta-indicador-icono: url("../icons/reloj.svg");
   }
 
   &--incidencias {
-    .icono {
-      --icono-url: url("../icons/incidencias.svg");
-    }
+    --tarjeta-indicador-icono: url("../icons/incidencias.svg");
   }
 }

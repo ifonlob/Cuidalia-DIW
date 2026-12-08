@@ -9,6 +9,7 @@
   color: var(--text-primary);
 
   &__encabezado {
+    width: var(--tabla-trabajadores-ancho-columna, auto);
     padding: 0.8rem;
 
     font-size: 1.4rem;
@@ -16,27 +17,23 @@
     text-align: center;
 
     &--distancia {
-      width: 22%;
-      text-align: center;
+      --tabla-trabajadores-ancho-columna: 22%;
     }
 
     &--accion {
-      width: 28%;
+      --tabla-trabajadores-ancho-columna: 28%;
     }
   }
 
   &__trabajador,
-  &__accion {
+  &__accion,
+  &__distancia {
     padding: 0.6rem;
   }
 
-  &__distancia{
-    padding: 0.6rem;
-
-    &--valor{
-      font-size: 2rem;
-      font-family: var(--font-primary);
-    }
+  &__valor-distancia {
+    font-size: 2rem;
+    font-family: var(--font-primary);
   }
 
   &__trabajador {
