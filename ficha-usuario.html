@@ -55,7 +55,7 @@
           <button
             class="perfil-lateral__boton"
             type="button"
-            title="Mostrar opciones del perfil lateral"
+            aria-label="Opciones del perfil de Laura Martínez"
           >
             <span
               class="perfil-lateral__icono icono icono--flecha-abajo"
@@ -64,7 +64,7 @@
           </button>
         </section>
 
-        <form class="buscador" action="#" method="get">
+        <form class="buscador" action="#" method="get" role="search">
           <label class="buscador-etiqueta">
             <span
               class="icono icono--lupa buscador__icono"
@@ -74,6 +74,7 @@
               class="buscador__campo"
               type="search"
               name="busqueda"
+              aria-label="Buscar"
               placeholder="Buscar"
             />
           </label>
@@ -97,47 +98,47 @@
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <a class="menu-principal__enlace" href="./ficha-usuario.html" aria-current="page">
               <span class="icono icono--usuarios" aria-hidden="true"></span>
-              <span class="menu-principal__texto">Usuarios</span>
+              <span class="menu-principal__texto">Ficha de usuario</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--trabajadores" aria-hidden="true"></span>
               <span class="menu-principal__texto">Trabajadores</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--incidencias" aria-hidden="true"></span>
               <span class="menu-principal__texto">Incidencias</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--mensajes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Mensajes</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--reportes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Reportes</span>
-            </a>
+            </span>
           </li>
         </ul>
 
         <ul class="menu-principal__lista--inferior">
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--ajustes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Ajustes</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">

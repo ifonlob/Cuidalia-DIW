@@ -52,7 +52,7 @@
             <p class="perfil-lateral__rol">Coordinadora</p>
           </article>
 
-          <button class="perfil-lateral__boton" type="button">
+          <button class="perfil-lateral__boton" type="button" aria-label="Opciones del perfil de Laura Martínez">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="24"
@@ -71,10 +71,10 @@
           </button>
         </section>
 
-        <form class="buscador" action="#" method="get">
+        <form class="buscador" action="#" method="get" role="search">
           <label class="buscador-etiqueta">
             <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
-            <input class="buscador__campo" type="search" name="busqueda" placeholder="Buscar" />
+            <input class="buscador__campo" type="search" name="busqueda" aria-label="Buscar" placeholder="Buscar" />
           </label>
         </form>
       </div>
@@ -96,47 +96,47 @@
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <a class="menu-principal__enlace" href="./ficha-usuario.html">
               <span class="icono icono--usuarios" aria-hidden="true"></span>
-              <span class="menu-principal__texto">Usuarios</span>
+              <span class="menu-principal__texto">Ficha de usuario</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--trabajadores" aria-hidden="true"></span>
               <span class="menu-principal__texto">Trabajadores</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--incidencias" aria-hidden="true"></span>
               <span class="menu-principal__texto">Incidencias</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--mensajes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Mensajes</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--reportes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Reportes</span>
-            </a>
+            </span>
           </li>
         </ul>
 
         <ul class="menu-principal__lista--inferior">
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--ajustes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Ajustes</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
@@ -151,7 +151,7 @@
 
     <main class="zona-principal zona-principal__asignar-turno">
       <header class="encabezado-pagina encabezado-pagina--asignar-turno">
-        <span class="icono icono--calendario encabezado-pagina__icono"></span>
+        <span class="icono icono--calendario encabezado-pagina__icono" aria-hidden="true"></span>
         <h1 class="encabezado-pagina__titulo">Asignar Turno</h1>
       </header>
 
@@ -187,7 +187,7 @@
             <li class="detalle-turno__elemento">
               <span class="detalle-turno__elemento--descripcion">Fecha: </span>
               <p class="detalle-turno__valor detalle-turno__valor--fecha">
-                <span class="icono icono--calendario detalle-turno__icono"></span>
+                <span class="icono icono--calendario detalle-turno__icono" aria-hidden="true"></span>
                 <span class="detalle-turno__texto">
                   <time datetime="2026-04-21">Lunes 21 de abril</time>
                 </span>
@@ -197,7 +197,7 @@
             <li class="detalle-turno__elemento">
               <span class="detalle-turno__elemento--descripcion">Horario: </span>
               <p class="detalle-turno__valor detalle-turno__valor--horario">
-                <span class="icono icono--reloj detalle-turno__icono"></span>
+                <span class="icono icono--reloj detalle-turno__icono" aria-hidden="true"></span>
                 <span class="detalle-turno__texto">
                   <time datetime="2026-04-21T16:00">16:00</time> -
                   <time datetime="2026-04-21T17:30">17:30</time>
@@ -208,7 +208,7 @@
             <li class="detalle-turno__elemento">
               <span class="detalle-turno__elemento--descripcion">Tareas: </span>
               <p class="detalle-turno__valor detalle-turno__valor--tareas">
-                <span class="icono icono--domicilio detalle-turno__icono"></span>
+                <span class="icono icono--domicilio detalle-turno__icono" aria-hidden="true"></span>
                 <span class="detalle-turno__texto">Limpieza del baño</span>
               </p>
             </li>
@@ -242,7 +242,7 @@
                     <img
                       class="tabla-trabajadores__imagen"
                       src="./icons/anaTorresTrabajador.png"
-                      alt=""
+                      alt="Fotografía de Ana Torres"
                       width="34"
                       height="34"
                     />
@@ -268,7 +268,7 @@
                     <img
                       class="tabla-trabajadores__imagen"
                       src="./icons/luisPerezTrabajador.png"
-                      alt=""
+                      alt="Fotografía de Luis Pérez"
                       width="34"
                       height="34"
                     />
@@ -294,7 +294,7 @@
                     <img
                       class="tabla-trabajadores__imagen"
                       src="./icons/felipeGomezTrabajador.png"
-                      alt=""
+                      alt="Fotografía de Felipe Gómez"
                       width="34"
                       height="34"
                     />

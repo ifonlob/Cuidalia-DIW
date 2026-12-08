@@ -48,7 +48,7 @@
             <p class="perfil-lateral__rol">Coordinadora</p>
           </article>
 
-          <button class="perfil-lateral__boton" type="button">
+          <button class="perfil-lateral__boton" type="button" aria-label="Opciones del perfil de Laura Martínez">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="24"
@@ -67,10 +67,10 @@
           </button>
         </section>
 
-        <form class="buscador" action="#" method="get">
+        <form class="buscador" action="#" method="get" role="search">
           <label class="buscador-etiqueta">
             <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
-            <input class="buscador__campo" type="search" name="busqueda" placeholder="Buscar" />
+            <input class="buscador__campo" type="search" name="busqueda" aria-label="Buscar" placeholder="Buscar" />
           </label>
         </form>
       </div>
@@ -78,7 +78,7 @@
       <nav class="menu-principal">
         <ul class="menu-principal__lista">
           <li class="menu-principal__elemento menu-principal__elemento--activo">
-            <a class="menu-principal__enlace" href="./index.html">
+            <a class="menu-principal__enlace" href="./index.html" aria-current="page">
               <span class="icono icono--inicio" aria-hidden="true"></span>
               <span class="menu-principal__texto">Inicio</span>
             </a>
@@ -92,47 +92,47 @@
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <a class="menu-principal__enlace" href="./ficha-usuario.html">
               <span class="icono icono--usuarios" aria-hidden="true"></span>
-              <span class="menu-principal__texto">Usuarios</span>
+              <span class="menu-principal__texto">Ficha de usuario</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--trabajadores" aria-hidden="true"></span>
               <span class="menu-principal__texto">Trabajadores</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--incidencias" aria-hidden="true"></span>
               <span class="menu-principal__texto">Incidencias</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--mensajes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Mensajes</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--reportes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Reportes</span>
-            </a>
+            </span>
           </li>
         </ul>
 
         <ul class="menu-principal__lista--inferior">
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--ajustes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Ajustes</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
@@ -202,7 +202,7 @@
           <section class="panel-turnos">
             <header class="panel-turnos__cabecera">
               <h2 class="panel-turnos__titulo">Turnos de hoy</h2>
-              <a class="panel-turnos__enlace" href="#">Ver todo &gt;</a>
+              <a class="panel-turnos__enlace" href="./cuadrantes.html">Ver cuadrantes</a>
             </header>
 
             <ul class="lista-turnos">
@@ -251,7 +251,6 @@
           <section class="panel-alertas">
             <header class="panel-alertas__cabecera">
               <h2 class="panel-alertas__titulo">Alertas</h2>
-              <a class="panel-alertas__enlace" href="#">Ver todo &gt;</a>
             </header>
 
             <ul class="lista-alertas">

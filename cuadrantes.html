@@ -53,7 +53,7 @@
             <p class="perfil-lateral__rol">Coordinadora</p>
           </article>
 
-          <button class="perfil-lateral__boton" type="button">
+          <button class="perfil-lateral__boton" type="button" aria-label="Opciones del perfil de Laura Martínez">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="24"
@@ -72,10 +72,10 @@
           </button>
         </section>
 
-        <form class="buscador" action="#" method="get">
+        <form class="buscador" action="#" method="get" role="search">
           <label class="buscador-etiqueta">
             <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
-            <input class="buscador__campo" type="search" name="busqueda" placeholder="Buscar" />
+            <input class="buscador__campo" type="search" name="busqueda" aria-label="Buscar" placeholder="Buscar" />
           </label>
         </form>
       </div>
@@ -90,54 +90,54 @@
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="./cuadrantes.html">
+            <a class="menu-principal__enlace" href="./cuadrantes.html" aria-current="page">
               <span class="icono icono--cuadrantes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Cuadrantes</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <a class="menu-principal__enlace" href="./ficha-usuario.html">
               <span class="icono icono--usuarios" aria-hidden="true"></span>
-              <span class="menu-principal__texto">Usuarios</span>
+              <span class="menu-principal__texto">Ficha de usuario</span>
             </a>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--trabajadores" aria-hidden="true"></span>
               <span class="menu-principal__texto">Trabajadores</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--incidencias" aria-hidden="true"></span>
               <span class="menu-principal__texto">Incidencias</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--mensajes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Mensajes</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--reportes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Reportes</span>
-            </a>
+            </span>
           </li>
         </ul>
 
         <ul class="menu-principal__lista--inferior">
           <li class="menu-principal__elemento">
-            <a class="menu-principal__enlace" href="#">
+            <span class="menu-principal__enlace" role="link" aria-disabled="true">
               <span class="icono icono--ajustes" aria-hidden="true"></span>
               <span class="menu-principal__texto">Ajustes</span>
-            </a>
+            </span>
           </li>
 
           <li class="menu-principal__elemento">
@@ -161,7 +161,7 @@
             Semana:
 
             <span class="filtros-cuadrantes__control">
-              <span class="icono icono--cuadrantes"></span>
+              <span class="icono icono--cuadrantes" aria-hidden="true"></span>
 
               <select class="filtros-cuadrantes__selector" name="semana">
                 <option value="actual">Semana</option>
@@ -175,7 +175,7 @@
             Trabajador:
 
             <span class="filtros-cuadrantes__control">
-              <span class="icono icono--trabajadores"></span>
+              <span class="icono icono--trabajadores" aria-hidden="true"></span>
 
               <select class="filtros-cuadrantes__selector" name="trabajador">
                 <option value="todos">Todos</option>
@@ -191,7 +191,7 @@
             Usuario/s:
 
             <span class="filtros-cuadrantes__control">
-              <span class="icono icono--usuarios"></span>
+              <span class="icono icono--usuarios" aria-hidden="true"></span>
 
               <select class="filtros-cuadrantes__selector" name="usuario">
                 <option value="todos">Todos</option>
