@@ -27,7 +27,7 @@ No obstante, la selección de propuestas y las decisiones finales corresponden a
 
 ### 1. Organización de las entrevistas
 
-*+Herramienta**: ChatGPT.
+\*+Herramienta\*\*: ChatGPT.
 
 **Qué pedí**: Ayuda para estructurar la información de las entrevistas que ya había recopilado, manteniendo las preguntas y respuestas de los perfiles de coordinación, familiar y cuidador/a.
 
@@ -49,7 +49,6 @@ No obstante, la selección de propuestas y las decisiones finales corresponden a
 
 **Qué cambié**: Revisé las conclusiones para distinguir las características descritas en fuentes públicas de los problemas que todavía no he comprobado directamente.De la misma forma, evité presentar las hipótesis de usabilidad como defectos demostrados y relacioné los aprendizajes con las necesidades identificadas en mis entrevistas.
 
-
 ## 16/10/2026 — Definición del MVP
 
 ### 1. Organización y priorización de funcionalidades
@@ -62,7 +61,7 @@ No obstante, la selección de propuestas y las decisiones finales corresponden a
 
 **Qué conservé**: La organización del panel principal de coordinación, la gestión básica de ausencias, las fichas contextuales de los usuarios, las recomendaciones de sustitución mediante reglas y puntuaciones, y la confirmación manual por parte del coordinador. También conservé las funciones de consulta y registro previstas para trabajadores, la consulta de información por parte de los familiares y el acceso diferenciado según el perfil.
 
-**Qué cambié**: Delimité el alcance excluyendo funcionalidades que aumentarían la complejidad sin ser imprescindibles para validar el proceso principal, como la mensajería en tiempo real, las notificaciones push, la optimización automática de rutas, la gestión administrativa avanzada y los algoritmos predictivos o basados en modelos avanzados de inteligencia artificial. 
+**Qué cambié**: Delimité el alcance excluyendo funcionalidades que aumentarían la complejidad sin ser imprescindibles para validar el proceso principal, como la mensajería en tiempo real, las notificaciones push, la optimización automática de rutas, la gestión administrativa avanzada y los algoritmos predictivos o basados en modelos avanzados de inteligencia artificial.
 
 # CHANGELOG - Órbita 2
 
@@ -130,3 +129,17 @@ Además, he organizado la parte inferior en dos bloques diferenciados: por un la
 También he mantenido la barra superior con el buscador, el acceso a las notificaciones y la información del perfil, separando estas opciones de la navegación principal.
 
 Con esta distribución busco ofrecer a coordinación una visión general más clara de la actividad diaria, facilitando la localización de la información relevante y evitando que los distintos bloques de contenido compitan entre sí.
+
+# CHANGELOG - Órbita 3
+
+## Organización de Sass y ayuda con el CSS
+
+**Herramienta:** ChatGPT.
+
+**Cómo usé la IA:** La utilicé para organizar los parciales de Sass por capas y para resolver dudas y pequeños bloqueos durante el desarrollo del CSS.
+
+## Auditoría y primera corrección de accesibilidad
+
+**Herramienta:** ChatGPT.
+
+**Cómo usé la IA:** Le pedí que revisara el proyecto con la rúbrica y corrigiera problemas de accesibilidad y enlaces provisionales. Se completaron los textos alternativos de las imágenes, se ajustaron los nombres accesibles de varios controles y se enlazaron las pantallas que ya existían.
