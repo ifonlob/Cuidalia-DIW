@@ -143,3 +143,9 @@ Con esta distribución busco ofrecer a coordinación una visión general más cl
 **Herramienta:** ChatGPT.
 
 **Cómo usé la IA:** Le pedí que revisara el proyecto con la rúbrica y corrigiera problemas de accesibilidad y enlaces provisionales. Se completaron los textos alternativos de las imágenes, se ajustaron los nombres accesibles de varios controles y se enlazaron las pantallas que ya existían.
+
+## Revisión de la nomenclatura BEM
+
+**Herramienta:** ChatGPT.
+
+**Cómo usé la IA:** Me ayudó a detectar modificadores sin clase base y algunos que no aplicaban la metodología BEM correctamente. Asimismo, me sugirió usar `aria-current` para indicar la página activa en lugar de una clase de estado.
