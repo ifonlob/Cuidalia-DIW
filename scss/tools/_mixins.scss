@@ -1,14 +1,23 @@
+@use "sass:list";
 @use "sass:map";
 @use "../settings/breakpoints" as bp;
 
-// Anillo de foco
-@mixin focus-ring($color: var(--action-primary)) {
+@mixin anillo-de-foco($color: var(--action-primary)) {
   outline: 2px solid $color;
   outline-offset: 2px;
 }
 
-// Pantallas iguales o superiores al breakpoint
-@mixin from($name) {
+@mixin realce-al-pasar-el-puntero($transiciones...) {
+  transition: list.append($transiciones, transform var(--motion-hover) ease-in-out, $separator: comma);
+
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    &:hover:not(:disabled, [aria-disabled="true"]) {
+      transform: scale(1.015);
+    }
+  }
+}
+
+@mixin desde($name) {
   @if not map.has-key(bp.$breakpoints, $name) {
     @error "El breakpoint #{$name} no existe.";
   }
