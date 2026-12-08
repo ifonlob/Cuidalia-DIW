@@ -1,0 +1,9 @@
+@use "../settings/tokens" as t;
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    @each $name, $duration in t.$motion {
+      --#{$name}: 0s;
+    }
+  }
+}
