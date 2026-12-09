@@ -1,6 +1,6 @@
 .zona-principal {
-  --zona-principal-separacion: 3rem;
-  --zona-principal-relleno: 2rem;
+  --zona-principal-separacion: calc(var(--space-24) * 2);
+  --zona-principal-relleno: var(--space-32);
   --zona-principal-alineacion: stretch;
 
   display: flex;
@@ -11,7 +11,7 @@
   padding: var(--zona-principal-relleno);
 
   &--detalle {
-    --zona-principal-separacion: 4rem;
+    --zona-principal-separacion: calc(var(--space-32) * 2);
     --zona-principal-relleno: 0;
     --zona-principal-alineacion: center;
   }

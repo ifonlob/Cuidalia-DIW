@@ -2,5 +2,5 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: stretch;
-  gap: 5rem;
+  gap: calc(var(--space-32) * 2 + var(--space-16));
 }
