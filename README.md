@@ -12,6 +12,8 @@ El objetivo es reunir la información importante en un mismo lugar y ayudar a qu
 
 [Órbita 3: Maquetar para dar forma](./ORBITA3.md)
 
+[Catálogo de componentes](./componentes.html)
+
 ## Evidencias del proyecto — FigJam
 
 En el siguiente tablero se recoge la investigación y el trabajo realizado durante la Órbita 1.
