@@ -1,6 +1,7 @@
 .tabla-cuadrantes {
   width: 100%;
   min-width: 48.75rem;
+  min-height: 40rem;
 
   border-collapse: separate;
   border-spacing: var(--space-4);
@@ -19,12 +20,9 @@
     height: 1px;
 
     padding: 0;
-    margin: -1px;
 
     overflow: hidden;
     white-space: nowrap;
-
-    border: 0;
   }
 
   &__trabajador {
@@ -80,7 +78,7 @@
     padding: var(--space-8);
 
     font-family: var(--font-primary-monospace);
-    font-size: 0.5rem;
+    font-size: 0.875rem;
     line-height: 1.4;
 
     color: var(--text-secondary);
