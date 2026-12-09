@@ -1,13 +1,8 @@
 .barra-lateral {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  height: 100vh;
-  height: 100dvh;
+  gap: var(--space-32);
   padding: var(--space-16);
-  position: sticky;
-  top: 0;
-  overflow-y: auto;
   background-color: var(--surface-card);
   border-right: 1px solid var(--border-default);
 
