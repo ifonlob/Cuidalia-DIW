@@ -1,5 +1,7 @@
+@use "../tools/functions" as unidades;
+
 $breakpoints: (
-  "mobile": 360px,
-  "tablet": 768px,
-  "desktop":1024px
+  "mobile": unidades.rem(360px),
+  "tablet": unidades.rem(768px),
+  "desktop": unidades.rem(1024px)
 );
