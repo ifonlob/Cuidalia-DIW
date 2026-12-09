@@ -29,26 +29,29 @@
 
   &__informacion {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: var(--space-8);
     font-family: var(--font-primary-monospace);
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     font-weight: 400;
     line-height: 1.4;
+    overflow-wrap: anywhere;
   }
 
   &__trabajador {
     margin-inline-start: auto;
     font-weight: 400;
-    overflow-wrap: anywhere;
   }
 
   &--resumen {
     --tarjeta-turno-ancho: 100%;
-    --tarjeta-turno-alto-minimo: 1.875rem;
-    --tarjeta-turno-relleno: var(--space-8) var(--space-12);
+    --tarjeta-turno-alto-minimo: 2.5rem;
+    --tarjeta-turno-relleno: var(--space-12) var(--space-16);
     --tarjeta-turno-fondo: var(--accent-decorative);
     --tarjeta-turno-radio: var(--radius-minor);
     --tarjeta-turno-sombra: 0 0.125rem 0.25rem rgb(0 0 0 / 12%);
+
+    justify-content: center;
   }
 }
