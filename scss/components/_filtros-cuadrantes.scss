@@ -4,20 +4,20 @@
   align-items: flex-end;
   flex-wrap: wrap;
 
-  gap: 1.6rem 2.4rem;
+  gap: var(--space-24) calc(var(--space-32) + var(--space-8));
 
   width: 100%;
-  margin-bottom: 3rem;
+  margin-bottom: calc(var(--space-24) * 2);
 
   &__etiqueta {
     display: flex;
     flex-direction: column;
-    gap: 2rem;
+    gap: var(--space-32);
     min-width: 10rem;
     font-size: 1.4rem;
     background-color: var(--surface-card);
-    border-radius: 1rem;
-    padding:1rem;
+    border-radius: var(--radius-major);
+    padding: var(--space-16);
     border: 1px solid var(--border-default);
 
     font-family: var(--font-primary-monospace);
@@ -29,7 +29,7 @@
 
     display: flex;
     align-items: center;
-    gap:1rem;
+    gap: var(--space-16);
 
     width: 100%;
     min-width: 0;
@@ -38,7 +38,7 @@
       content: "";
 
       position: absolute;
-      right: 0.9rem;
+      right: var(--space-16);
 
       width: 0.5rem;
       height: 0.5rem;
@@ -59,7 +59,7 @@
     min-width: 0;
     height: 3.2rem;
 
-    padding: 0.5rem 2.6rem 0.5rem 2.5rem;
+    padding: var(--space-8) calc(var(--space-32) + var(--space-8));
 
     font-family: var(--font-primary);
     font-size: 1rem;

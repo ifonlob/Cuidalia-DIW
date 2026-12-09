@@ -10,7 +10,7 @@
 
   &__encabezado {
     width: var(--tabla-trabajadores-ancho-columna, auto);
-    padding: 0.8rem;
+    padding: var(--space-12);
 
     font-size: 1.4rem;
     font-weight: 700;
@@ -28,7 +28,7 @@
   &__trabajador,
   &__accion,
   &__distancia {
-    padding: 0.6rem;
+    padding: var(--space-8);
   }
 
   &__valor-distancia {
@@ -45,7 +45,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 0.8rem;
+    gap: var(--space-12);
 
   }
 
@@ -60,7 +60,7 @@
     object-position: center;
 
     border: 1px solid var(--border-default);
-    border-radius: 50%;
+    border-radius: var(--radius-circle);
   }
 
   &__nombre {

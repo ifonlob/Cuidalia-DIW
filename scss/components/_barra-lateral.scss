@@ -4,7 +4,7 @@
   justify-content: space-between;
   height: 100vh;
   height: 100dvh;
-  padding: 1.2rem;
+  padding: var(--space-16);
   position: sticky;
   top: 0;
   overflow-y: auto;
@@ -14,11 +14,6 @@
   &__contenido-superior {
     display: flex;
     flex-direction: column;
-    gap: 3.5rem;
-  }
-
-  @media (min-width: 901px) and (max-height: 720px) {
-    gap: 1.4rem;
-    padding: 1rem;
+    gap: calc(var(--space-32) + var(--space-24));
   }
 }

@@ -1,19 +1,14 @@
+@use "../tools" as tools;
+
 .menu-principal {
-  --menu-principal-separacion-lista: 1.75rem;
-  --menu-principal-relleno-lista: 3rem;
+  --menu-principal-separacion-lista: calc(var(--space-24) + var(--space-4));
+  --menu-principal-relleno-lista: calc(var(--space-24) * 2);
   --menu-principal-borde-lista: 1px solid var(--border-default);
-  --menu-principal-relleno-enlace: 1rem 1.4rem;
+  --menu-principal-relleno-enlace: var(--space-16) var(--space-24);
 
   display: flex;
   flex-direction: column;
-  gap: 3rem;
-
-  @media (min-width: 901px) and (max-height: 720px) {
-    --menu-principal-relleno-lista: 1.6rem;
-    --menu-principal-relleno-enlace: 0.7rem 1rem;
-
-    padding: 0.8rem 0;
-  }
+  gap: calc(var(--space-24) * 2);
 
   &__lista {
     display: flex;
@@ -24,7 +19,7 @@
   }
 
   &__lista--inferior {
-    --menu-principal-separacion-lista: 0.8rem;
+    --menu-principal-separacion-lista: var(--space-12);
     --menu-principal-relleno-lista: 0;
     --menu-principal-borde-lista: 0;
   }
@@ -35,15 +30,15 @@
 
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: var(--space-16);
     width: 100%;
     padding: var(--menu-principal-relleno-enlace);
     color: var(--text-secondary);
     background-color: var(--menu-principal-fondo-enlace);
     border: 1px solid var(--menu-principal-borde-enlace);
-    border-radius: 0.8rem;
+    border-radius: var(--radius-major);
     text-align: start;
-    transition: background-color 0.2s ease, border-color 0.2s ease;
+    @include tools.realce-al-pasar-el-puntero(background-color var(--motion-color) ease, border-color var(--motion-color) ease);
 
     &:hover:not([aria-disabled="true"]),
     &[aria-current="page"] {

@@ -2,14 +2,14 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 1.2rem;
+  gap: var(--space-16);
   min-height: 15rem;
-  padding: 2rem 2.4rem;
+  padding: var(--space-32) calc(var(--space-32) + var(--space-8));
 
   color: var(--text-primary);
   background-color: var(--surface-card);
   border: 1px solid var(--border-default);
-  border-radius: 0.4rem;
+  border-radius: var(--radius-minor);
 
   &__icono {
     --icono-tamano: 2.4rem;
@@ -19,12 +19,12 @@
     place-items: center;
     width: 3.6rem;
     height: 3.6rem;
-    margin-bottom: 0.4rem;
+    margin-bottom: var(--space-8);
 
     color: var(--text-primary);
     background-color: var(--accent-decorative);
     border: 1px solid var(--border-default);
-    border-radius: 0.4rem;
+    border-radius: var(--radius-minor);
   }
 
   &__valor {

@@ -1,14 +1,14 @@
 .tarjeta-turno {
   --tarjeta-turno-ancho: auto;
   --tarjeta-turno-alto-minimo: 0;
-  --tarjeta-turno-relleno: 1.2rem 2rem;
+  --tarjeta-turno-relleno: var(--space-16) var(--space-32);
   --tarjeta-turno-fondo: var(--surface-card);
   --tarjeta-turno-radio: var(--radius-minor);
   --tarjeta-turno-sombra: none;
 
   display: flex;
   flex-direction: column;
-  gap: 1.6rem;
+  gap: var(--space-24);
   width: var(--tarjeta-turno-ancho);
   min-height: var(--tarjeta-turno-alto-minimo);
   padding: var(--tarjeta-turno-relleno);
@@ -30,7 +30,7 @@
   &__informacion {
     display: flex;
     align-items: center;
-    gap: 0.4rem;
+    gap: var(--space-8);
     font-family: var(--font-primary-monospace);
     font-size: 1.1rem;
     font-weight: 400;
@@ -46,9 +46,9 @@
   &--resumen {
     --tarjeta-turno-ancho: 100%;
     --tarjeta-turno-alto-minimo: 3rem;
-    --tarjeta-turno-relleno: 0.5rem 0.8rem;
+    --tarjeta-turno-relleno: var(--space-8) var(--space-12);
     --tarjeta-turno-fondo: var(--accent-decorative);
-    --tarjeta-turno-radio: 0.3rem;
+    --tarjeta-turno-radio: var(--radius-minor);
     --tarjeta-turno-sombra: 0 0.2rem 0.4rem rgb(0 0 0 / 12%);
   }
 }

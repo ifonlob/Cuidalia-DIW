@@ -1,9 +1,9 @@
 .tarjeta-asignacion-ficha {
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem;
+    gap: var(--space-16);
     width: 30%;
-    padding: 0.8rem;
+    padding: var(--space-12);
     color: var(--text-primary);
     background-color: var(--surface-card);
     border: 1px solid var(--border-default);
@@ -23,7 +23,7 @@
       object-fit: cover;
       object-position: center;
       border: 1px solid var(--border-default);
-      border-radius: 50%;
+      border-radius: var(--radius-circle);
     }
 
     &__nombre {

@@ -1,20 +1,20 @@
 .panel-alertas {
   min-height: 38rem;
-  padding: 2.4rem;
+  padding: calc(var(--space-32) + var(--space-8));
   color: var(--text-primary);
-  background-color: var(--surface-card);
+  background-color: var(--surface-raised);
   border: 1px solid var(--border-default);
-  border-radius: 1.2rem;
+  border-radius: var(--radius-major);
   display: flex;
   flex-direction: column;
-  gap: 2rem;
+  gap: var(--space-32);
 
   &__cabecera {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1.2rem;
-    padding-bottom: 1.2rem;
+    gap: var(--space-16);
+    padding-bottom: var(--space-16);
     border-bottom: 1px solid var(--border-default);
   }
 

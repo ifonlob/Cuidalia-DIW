@@ -1,15 +1,11 @@
 .marca {
   display: flex;
   align-items: center;
-  gap: 0.8rem;
+  gap: var(--space-12);
 
   &__imagen {
     width: 7.8rem;
     height: auto;
-
-    @media (min-width: 901px) and (max-height: 720px) {
-      width: 6rem;
-    }
   }
 
   &__nombre {

@@ -1,10 +1,10 @@
 .plan-cuidados {
   display: flex;
   flex-direction: column;
-  gap: 1.2rem;
+  gap: var(--space-16);
 
   width: 40%;
-  padding: 1.2rem;
+  padding: var(--space-16);
 
   color: var(--text-primary);
   background-color: var(--surface-card);
@@ -23,7 +23,7 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 1.2rem;
+    gap: var(--space-16);
 
   }
 
@@ -37,12 +37,12 @@
   &__etiqueta {
     display: flex;
     align-items: center;
-    gap: 0.8rem;
+    gap: var(--space-12);
     width: 100%;
 
     min-height: 2.2rem;
 
-    padding: 0.3rem 0.6rem;
+    padding: var(--space-4) var(--space-8);
 
     font-family: var(--font-primary-monospace);
     font-size: 0.9rem;
@@ -52,7 +52,7 @@
     color: var(--text-primary);
     background-color: var(--accent-decorative);
     border: 1px solid var(--border-default);
-    border-radius: 0.3rem;
+    border-radius: var(--radius-minor);
     box-shadow: 0 0.2rem 0.4rem rgb(0 0 0 / 12%);
   }
 

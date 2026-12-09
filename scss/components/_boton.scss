@@ -1,11 +1,17 @@
+@use "../tools" as tools;
+
 .boton {
   --boton-fondo: var(--surface-card);
   --boton-texto: var(--surface-on-card);
+  --boton-borde: var(--border-default);
+  --boton-foco: var(--action-primary);
+  --boton-fondo-hover: color-mix(in srgb, var(--boton-fondo), var(--boton-texto) 8%);
+  --boton-duracion-fondo: var(--motion-color);
   --boton-ancho: 100%;
   --boton-ancho-minimo: 0;
   --boton-alto-minimo: 3.8rem;
-  --boton-radio: 1rem;
-  --boton-relleno: 1rem;
+  --boton-radio: var(--radius-major);
+  --boton-relleno: var(--space-16);
   --boton-tamano-texto: 1.4rem;
   --boton-peso: 600;
 
@@ -13,7 +19,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap:2rem;
+  gap: var(--space-32);
 
   width: var(--boton-ancho);
   min-width: var(--boton-ancho-minimo);
@@ -29,17 +35,26 @@
 
   color: var(--boton-texto);
   background-color: var(--boton-fondo);
-  border: 1px solid var(--border-default);
+  border: 1px solid var(--boton-borde);
   border-radius: var(--boton-radio);
 
   cursor: pointer;
 
-  transition:
-    background-color 0.2s ease,
-    opacity 0.2s ease;
+  @include tools.realce-al-pasar-el-puntero(
+    background-color var(--boton-duracion-fondo) ease,
+    opacity var(--motion-color) ease
+  );
 
   &:hover:not(:disabled, [aria-disabled="true"]) {
-    opacity: 0.9;
+    --boton-foco: var(--boton-foco-hover, var(--action-primary));
+
+    background-color: var(--boton-fondo-hover);
+    color: var(--boton-texto-hover, var(--boton-texto));
+    border-color: var(--boton-borde-hover, var(--boton-borde));
+  }
+
+  &:focus-visible {
+    @include tools.anillo-de-foco(var(--boton-foco));
   }
 
   &:is(:disabled, [aria-disabled="true"]) {
@@ -50,25 +65,35 @@
   &--primario {
     --boton-fondo: var(--action-primary);
     --boton-texto: var(--action-on-primary);
+    --boton-fondo-hover: var(--action-coral);
+    --boton-texto-hover: var(--action-on-coral);
+    --boton-borde-hover: var(--border-accent);
+    --boton-foco-hover: var(--border-accent);
+    // El fondo y el texto cambian a la vez para conservar el contraste.
+    --boton-duracion-fondo: 0s;
   }
 
   &--secundario {
     --boton-fondo: var(--action-secondary);
     --boton-texto: var(--action-on-secondary);
+    --boton-fondo-hover: var(--accent-decorative);
+    --boton-texto-hover: var(--accent-text);
+    --boton-borde-hover: var(--border-accent);
+    --boton-duracion-fondo: 0s;
   }
 
   &--accion {
     --boton-ancho: fit-content;
     --boton-alto-minimo: 5rem;
     --boton-radio: var(--radius-major);
-    --boton-relleno: 1.2rem 2rem;
+    --boton-relleno: var(--space-16) var(--space-32);
     --boton-tamano-texto: 1.2rem;
   }
 
   &--compacto {
     --boton-ancho: fit-content;
     --boton-ancho-minimo: 11rem;
-    --boton-relleno: 1rem;
+    --boton-relleno: var(--space-16);
     --boton-tamano-texto: 1.5rem;
     --boton-peso: 400;
   }

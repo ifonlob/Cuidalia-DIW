@@ -1,18 +1,18 @@
 .detalle-turno {
   display: flex;
   justify-content: space-between;
-  gap: 1.6rem;
-  padding: 1rem;
+  gap: var(--space-24);
+  padding: var(--space-16);
 
   &__elemento {
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: var(--space-16);
     width: 33%;
-    padding: 1rem;
+    padding: var(--space-16);
     background-color: var(--accent-decorative);
     border: 1px solid var(--border-accent);
-    border-radius: 1rem;
+    border-radius: var(--radius-major);
   }
 
   &__descripcion {
@@ -23,7 +23,7 @@
   &__valor {
     display: flex;
     align-items: center;
-    gap: 1.2rem;
+    gap: var(--space-16);
     font-family: var(--font-primary-monospace);
     font-size: 1.1rem;
     line-height: 1.4;
@@ -44,7 +44,7 @@
     display: block;
     max-width: var(--detalle-turno-ancho-texto, none);
     font-size: 1.4rem;
-    padding-left: 1.2rem;
+    padding-left: var(--space-16);
     border-inline-start: 1px solid var(--border-accent);
   }
 }

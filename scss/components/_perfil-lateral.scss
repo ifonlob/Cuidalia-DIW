@@ -1,18 +1,15 @@
+@use "../tools" as tools;
+
 .perfil-lateral {
   display: flex;
   align-items: center;
-  gap: 0.8rem;
+  gap: var(--space-12);
 
   &__imagen {
     width: 7rem;
     height: 7rem;
-    border-radius: 50%;
+    border-radius: var(--radius-circle);
     object-fit: cover;
-
-    @media (min-width: 901px) and (max-height: 720px) {
-      width: 5.6rem;
-      height: 5.6rem;
-    }
   }
 
   &__informacion {
@@ -38,12 +35,12 @@
     align-items: center;
     justify-content: center;
     margin-left: auto;
-    padding: 0.8rem;
+    padding: var(--space-12);
     color: var(--text-primary);
     background: transparent;
     border: none;
     cursor: pointer;
-    transition: opacity 0.2s ease;
+    @include tools.realce-al-pasar-el-puntero(opacity var(--motion-color) ease);
 
     &:hover {
       opacity: 0.7;

@@ -1,9 +1,9 @@
 .tarjeta-usuario {
   display: flex;
   justify-content: space-between;
-  gap: 1.6rem;
+  gap: var(--space-24);
 
-  padding: 0.8rem 1.4rem;
+  padding: var(--space-12) var(--space-24);
 
   background-color: var(--surface-card);
 
@@ -20,13 +20,13 @@
     object-position: center;
 
     border: 1px solid var(--border-default);
-    border-radius: 50%;
+    border-radius: var(--radius-circle);
   }
 
   &__informacion {
     display: flex;
     align-items: center;
-    gap:3rem;
+    gap: calc(var(--space-24) * 2);
     width: 65%;
   }
 

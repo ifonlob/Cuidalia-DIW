@@ -2,8 +2,8 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 1.2rem;
-  padding: 0.5rem;
+  gap: var(--space-16);
+  padding: var(--space-8);
   color: var(--text-primary);
 
   &__icono {
@@ -20,7 +20,7 @@
   &__grupo{
     display: flex;
     align-items: center;
-    gap:2rem;
+    gap: var(--space-32);
   }
 
   &__titulo {
