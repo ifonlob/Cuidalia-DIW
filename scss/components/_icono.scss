@@ -1,8 +1,8 @@
 .icono {
   display: inline-block;
   flex: 0 0 auto;
-  width: var(--icono-tamano, 2rem);
-  height: var(--icono-tamano, 2rem);
+  width: var(--icono-tamano, 1.25rem);
+  height: var(--icono-tamano, 1.25rem);
   background-color: currentColor;
 
   -webkit-mask-image: var(--icono-url, linear-gradient(transparent, transparent));
