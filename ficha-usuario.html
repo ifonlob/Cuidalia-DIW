@@ -57,19 +57,13 @@
             type="button"
             aria-label="Opciones del perfil de Laura Martínez"
           >
-            <span
-              class="perfil-lateral__icono icono icono--flecha-abajo"
-              aria-hidden="true"
-            ></span>
+            <span class="perfil-lateral__icono icono icono--flecha-abajo" aria-hidden="true"></span>
           </button>
         </section>
 
         <form class="buscador" action="#" method="get" role="search">
           <label class="buscador__etiqueta">
-            <span
-              class="icono icono--lupa buscador__icono"
-              aria-hidden="true"
-            ></span>
+            <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
             <input
               class="buscador__campo"
               type="search"
@@ -142,14 +136,8 @@
           </li>
 
           <li class="menu-principal__elemento">
-            <button
-              class="menu-principal__enlace"
-              type="button"
-            >
-              <span
-                class="icono icono--cerrar-sesion"
-                aria-hidden="true"
-              ></span>
+            <button class="menu-principal__enlace" type="button">
+              <span class="icono icono--cerrar-sesion" aria-hidden="true"></span>
               <span class="menu-principal__texto">Cerrar sesión</span>
             </button>
           </li>
@@ -159,14 +147,11 @@
     <main class="zona-principal zona-principal--detalle">
       <!-- ENCABEZADO DE LA FICHA -->
       <header class="encabezado-pagina encabezado-pagina--destacado">
-        <span
-          class="encabezado-pagina__icono icono icono--calendario"
-          aria-hidden="true"
-        ></span>
+        <span class="encabezado-pagina__icono icono icono--calendario" aria-hidden="true"></span>
 
         <h1 class="encabezado-pagina__titulo">Ficha del usuario</h1>
       </header>
-      <div class="contenido-principal ficha-usuario">
+      <div class="contenido-principal contenido-principal--ficha-usuario">
         <!-- RESUMEN DEL USUARIO Y TRABAJADOR ASIGNADO -->
         <div class="ficha-usuario__resumen">
           <article class="tarjeta-usuario-ficha">
@@ -180,9 +165,7 @@
 
             <header class="tarjeta-usuario-ficha__informacion">
               <h2 class="tarjeta-usuario-ficha__nombre">María López</h2>
-              <p class="tarjeta-usuario-ficha__descripcion">
-                78 años · Dependencia moderada
-              </p>
+              <p class="tarjeta-usuario-ficha__descripcion">78 años · Dependencia moderada</p>
             </header>
           </article>
           <article class="tarjeta-asignacion-ficha">
@@ -231,9 +214,7 @@
                   aria-hidden="true"
                 ></span>
 
-                <address class="contacto-usuario__dato">
-                  C/ Las Flores 12, San Fernando
-                </address>
+                <address class="contacto-usuario__dato">C/ Las Flores 12, San Fernando</address>
               </li>
 
               <li class="contacto-usuario__elemento">
@@ -273,10 +254,7 @@
 
               <li class="plan-cuidados__elemento">
                 <p class="plan-cuidados__etiqueta">
-                  <span
-                    class="plan-cuidados__icono icono icono--dieta"
-                    aria-hidden="true"
-                  ></span>
+                  <span class="plan-cuidados__icono icono icono--dieta" aria-hidden="true"></span>
                   Dieta baja en sal
                 </p>
               </li>
@@ -294,12 +272,12 @@
                 <article class="tarjeta-turno tarjeta-turno--resumen">
                   <p class="tarjeta-turno__informacion">
                     <time datetime="2025-04-21">Lun, 21 abr</time>
-                    <time datetime="2025-04-21T08:00">08:00</time>
-                    -
-                    <time datetime="2025-04-21T14:00">14:00</time>
-                    <strong class="tarjeta-turno__trabajador"
-                      >Ana Torres</strong
-                    >
+                    <span>
+                      <time datetime="2025-04-21T08:00">08:00</time>
+                      -
+                      <time datetime="2025-04-21T14:00">14:00</time>
+                    </span>
+                    <strong class="tarjeta-turno__trabajador">Ana Torres</strong>
                   </p>
                 </article>
               </li>
@@ -308,12 +286,12 @@
                 <article class="tarjeta-turno tarjeta-turno--resumen">
                   <p class="tarjeta-turno__informacion">
                     <time datetime="2025-04-23">Mié, 23 abr</time>
-                    <time datetime="2025-04-23T14:00">14:00</time>
-                    -
-                    <time datetime="2025-04-23T18:00">18:00</time>
-                    <strong class="tarjeta-turno__trabajador"
-                      >Ana Torres</strong
-                    >
+                    <span>
+                      <time datetime="2025-04-23T14:00">14:00</time>
+                      -
+                      <time datetime="2025-04-23T18:00">18:00</time>
+                    </span>
+                    <strong class="tarjeta-turno__trabajador">Ana Torres</strong>
                   </p>
                 </article>
               </li>
@@ -322,12 +300,12 @@
                 <article class="tarjeta-turno tarjeta-turno--resumen">
                   <p class="tarjeta-turno__informacion">
                     <time datetime="2025-04-24">Jue, 24 abr</time>
-                    <time datetime="2025-04-24T09:00">09:00</time>
-                    -
-                    <time datetime="2025-04-24T12:00">12:00</time>
-                    <strong class="tarjeta-turno__trabajador"
-                      >Luis Pérez</strong
-                    >
+                    <span>
+                      <time datetime="2025-04-24T09:00">09:00</time>
+                      -
+                      <time datetime="2025-04-24T12:00">12:00</time>
+                    </span>
+                    <strong class="tarjeta-turno__trabajador">Luis Pérez</strong>
                   </p>
                 </article>
               </li>
@@ -357,10 +335,7 @@
               </li>
 
               <li class="acciones-usuario__elemento">
-                <a
-                  class="acciones-usuario__enlace"
-                  href="historial-medico.html"
-                >
+                <a class="acciones-usuario__enlace" href="historial-medico.html">
                   <span
                     class="acciones-usuario__icono icono icono--historial-medico"
                     aria-hidden="true"
@@ -370,10 +345,7 @@
               </li>
 
               <li class="acciones-usuario__elemento">
-                <a
-                  class="acciones-usuario__enlace"
-                  href="nueva-incidencia.html"
-                >
+                <a class="acciones-usuario__enlace" href="nueva-incidencia.html">
                   <span
                     class="acciones-usuario__icono icono icono--alerta"
                     aria-hidden="true"
