@@ -155,3 +155,9 @@ Con esta distribución busco ofrecer a coordinación una visión general más cl
 **Herramienta:** ChatGPT.
 
 **Cómo usé la IA:** Le pedí que migrara el tema a `light-dark()` sin sustituir la paleta y que completara el movimiento reducido en los controles.
+
+## Carga de fuentes locales
+
+**Herramienta:** ChatGPT.
+
+**Cómo usé la IA:** Me ayudó a sustituir la carga desde Google Fonts por archivos WOFF2 locales de IBM Plex Sans y Mono, declarados con `@font-face` en el parcial `_tipografia.scss`.
