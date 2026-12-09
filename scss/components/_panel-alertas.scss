@@ -1,5 +1,5 @@
 .panel-alertas {
-  min-height: 38rem;
+  min-height: 23.75rem;
   padding: calc(var(--space-32) + var(--space-8));
   color: var(--text-primary);
   background-color: var(--surface-raised);
@@ -20,7 +20,7 @@
 
   &__titulo {
     font-family: var(--font-primary);
-    font-size: 1.8rem;
+    font-size: 1.125rem;
     font-weight: 700;
     line-height: 1.2;
     color: var(--text-primary);

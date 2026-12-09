@@ -4,7 +4,7 @@
   --encabezado-pagina-alineacion: center;
   --encabezado-pagina-altura-minima: 0;
   --encabezado-pagina-relleno: 0;
-  --encabezado-pagina-tamano-titulo: 3rem;
+  --encabezado-pagina-tamano-titulo: 1.875rem;
   --encabezado-pagina-fondo: transparent;
   --encabezado-pagina-texto: var(--text-primary);
 
@@ -19,8 +19,8 @@
   background-color: var(--encabezado-pagina-fondo);
 
   &__icono {
-    width: 2.6rem;
-    height: 2.6rem;
+    width: 1.625rem;
+    height: 1.625rem;
   }
 
   &__titulo {
@@ -33,7 +33,7 @@
   }
 
   &__fecha {
-    font-size: 1.35rem;
+    font-size: 0.84375rem;
   }
 
   &--inicio {
@@ -44,9 +44,9 @@
 
   &--destacado {
     --encabezado-pagina-disposicion: flex;
-    --encabezado-pagina-altura-minima: 4.4rem;
+    --encabezado-pagina-altura-minima: 2.75rem;
     --encabezado-pagina-relleno: var(--space-16) calc(var(--space-32) + var(--space-8));
-    --encabezado-pagina-tamano-titulo: 1.6rem;
+    --encabezado-pagina-tamano-titulo: 1rem;
     --encabezado-pagina-fondo: var(--action-primary);
     --encabezado-pagina-texto: var(--action-on-primary);
   }

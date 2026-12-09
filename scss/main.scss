@@ -1,7 +1,27 @@
-@use "settings";
-@use "tools";
-@use "generic";
-@use "elements";
-@use "objects";
-@use "components";
-@use "utilities";
+@use "sass:meta";
+
+@layer settings, generic, elements, objects, components, utilities;
+
+@layer settings {
+  @include meta.load-css("settings");
+}
+
+@layer generic {
+  @include meta.load-css("generic");
+}
+
+@layer elements {
+  @include meta.load-css("elements");
+}
+
+@layer objects {
+  @include meta.load-css("objects");
+}
+
+@layer components {
+  @include meta.load-css("components");
+}
+
+@layer utilities {
+  @include meta.load-css("utilities");
+}

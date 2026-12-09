@@ -1,30 +1,14 @@
 @use "sass:list";
-@use "sass:map";
 @use "tokens" as t;
 
 :root {
   color-scheme: light dark;
-  font-size: 10px;
 
   --font-primary: "IBM Plex Sans", sans-serif;
   --font-primary-monospace: "IBM Plex Mono", monospace;
 
-  @each $name, $value in t.$primitives-shared {
+  @each $name, $value in t.$primitives {
     --#{$name}: #{$value};
-  }
-
-  @each $name, $value in t.$primitives-light {
-    --#{$name}-light: #{$value};
-  }
-
-  @each $name, $value in t.$primitives-dark {
-    --#{$name}-dark: #{$value};
-  }
-
-  @each $name, $value in t.$primitives-light {
-    @if not map.has-key(t.$semantic, $name) {
-      --#{$name}: light-dark(var(--#{$name}-light), var(--#{$name}-dark));
-    }
   }
 
   @each $name, $pair in t.$semantic {

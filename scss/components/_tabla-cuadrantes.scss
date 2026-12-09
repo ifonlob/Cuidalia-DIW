@@ -1,6 +1,6 @@
 .tabla-cuadrantes {
   width: 100%;
-  min-width: 78rem;
+  min-width: 48.75rem;
 
   border-collapse: separate;
   border-spacing: var(--space-4);
@@ -29,7 +29,7 @@
 
   &__trabajador {
     width: 12%;
-    min-width: 9rem;
+    min-width: 5.625rem;
 
     padding: var(--space-16) var(--space-8);
 
@@ -46,8 +46,8 @@
     display: grid;
     place-items: center;
 
-    width: 5.2rem;
-    height: 5.2rem;
+    width: 3.25rem;
+    height: 3.25rem;
 
     margin: 0 auto var(--space-12);
 
@@ -62,7 +62,7 @@
     margin: 0;
 
     font-family: var(--font-primary);
-    font-size: 1.2rem;
+    font-size: 0.75rem;
     font-weight: 600;
     line-height: 1.35;
 
@@ -75,12 +75,12 @@
     align-items: center;
     justify-content: center;
 
-    min-height: 8rem;
+    min-height: 5rem;
 
     padding: var(--space-8);
 
     font-family: var(--font-primary-monospace);
-    font-size: 0.8rem;
+    font-size: 0.5rem;
     line-height: 1.4;
 
     color: var(--text-secondary);

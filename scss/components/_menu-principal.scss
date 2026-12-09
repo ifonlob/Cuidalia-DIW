@@ -40,7 +40,6 @@
     text-align: start;
     @include tools.realce-al-pasar-el-puntero(background-color var(--motion-color) ease, border-color var(--motion-color) ease);
 
-    &:hover:not([aria-disabled="true"]),
     &[aria-current="page"] {
       --menu-principal-fondo-enlace: var(--accent-decorative);
       --menu-principal-borde-enlace: var(--border-accent);
@@ -48,7 +47,7 @@
   }
 
   &__texto {
-    font-size: 2rem;
+    font-size: 1.25rem;
     font-family: var(--font-primary);
     font-weight: 500;
   }
