@@ -1,48 +1,49 @@
+@use "sass:list";
+@use "sass:map";
 @use "tokens" as t;
 
 :root {
   color-scheme: light dark;
   font-size: 10px;
 
-  // Tipografías
   --font-primary: "IBM Plex Sans", sans-serif;
   --font-primary-monospace: "IBM Plex Mono", monospace;
 
-  // Tokens primitivos
-  @each $name, $value in t.$primitives-light {
+  @each $name, $value in t.$primitives-shared {
     --#{$name}: #{$value};
   }
 
-  // Tokens semánticos
-  @each $name, $primitive in t.$semantic {
+  @each $name, $value in t.$primitives-light {
+    --#{$name}-light: #{$value};
+  }
+
+  @each $name, $value in t.$primitives-dark {
+    --#{$name}-dark: #{$value};
+  }
+
+  @each $name, $value in t.$primitives-light {
+    @if not map.has-key(t.$semantic, $name) {
+      --#{$name}: light-dark(var(--#{$name}-light), var(--#{$name}-dark));
+    }
+  }
+
+  @each $name, $pair in t.$semantic {
+    --#{$name}: light-dark(var(--#{list.nth($pair, 1)}), var(--#{list.nth($pair, 2)}));
+  }
+
+  @each $name, $primitive in t.$semantic-shared {
     --#{$name}: var(--#{$primitive});
   }
 
-  // Estados
-  @each $name, $value in t.$status-light {
+  @each $name, $value in t.$motion {
     --#{$name}: #{$value};
   }
 
-  // Espaciados
   @each $name, $value in t.$spacing {
     --#{$name}: #{$value};
   }
 
-  // Radios
   @each $name, $value in t.$radius {
     --#{$name}: #{$value};
-  }
-}
-
-// Modo oscuro
-@media (prefers-color-scheme: dark) {
-  :root {
-    @each $name, $value in t.$primitives-dark {
-      --#{$name}: #{$value};
-    }
-
-    @each $name, $value in t.$status-dark {
-      --#{$name}: #{$value};
-    }
   }
 }
