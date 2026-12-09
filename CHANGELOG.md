@@ -149,3 +149,9 @@ Con esta distribución busco ofrecer a coordinación una visión general más cl
 **Herramienta:** ChatGPT.
 
 **Cómo usé la IA:** Me ayudó a detectar modificadores sin clase base y algunos que no aplicaban la metodología BEM correctamente. Asimismo, me sugirió usar `aria-current` para indicar la página activa en lugar de una clase de estado.
+
+## Modo oscuro y movimiento reducido
+
+**Herramienta:** ChatGPT.
+
+**Cómo usé la IA:** Le pedí que migrara el tema a `light-dark()` sin sustituir la paleta y que completara el movimiento reducido en los controles.

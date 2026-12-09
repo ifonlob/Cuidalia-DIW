@@ -1,83 +1,73 @@
-$primitives-shared: (
-  "neutral-900": #141b1e
-);
+$primitives: (
+  "neutral-0": #ffffff,
+  "neutral-50": #eef4f3,
+  "neutral-700": #2e3d42,
+  "neutral-800": #202b2f,
+  "neutral-900": #141b1e,
+  "neutral-1000": #000000,
 
-$primitives-light: (
   "teal-50": #e8f7f6,
+  "teal-75": #d7e9e7,
   "teal-100": #cdedeb,
+  "teal-200": #abc8c8,
+  "teal-250": #68c0b8,
+  "teal-300": #78acad,
+  "teal-350": #609b9c,
   "teal-400": #4f9291,
   "teal-500": #087f8c,
   "teal-600": #066d76,
   "teal-700": #07565b,
   "teal-900": #123d40,
-  "teal-white": #ffffff,
-  "teal-black": #000000,
-
   "coral-50": #fff0ea,
   "coral-100": #ffd9ce,
+  "coral-200": #f6c2b3,
+  "coral-300": #ee9a88,
   "coral-500": #f0785e,
   "coral-800": #9c3f2c,
+  "coral-900": #483035,
+  "coral-950": #332527,
 
-  "status-success": #15803d,
-  "status-warning": #b45309,
-  "status-error": #b91c1c,
-  "status-info": #1d4ed8
+  "green-300": #78c99b,
+  "green-700": #15803d,
+  "amber-300": #e9c373,
+  "amber-700": #b45309,
+  "red-300": #ee9b99,
+  "red-700": #b91c1c,
+  "blue-300": #8dbbe8,
+  "blue-700": #1d4ed8
 );
-
-$primitives-dark: (
-  "teal-50": #202b2f,
-  "teal-100": #2e3d42,
-  "teal-400": #609b9c,
-  "teal-500": #78acad,
-  "teal-600": #68c0b8,
-  "teal-700": #abc8c8,
-  "teal-900": #d7e9e7,
-  "teal-white": #141b1e,
-  "teal-black": #eef4f3,
-
-  "coral-50": #332527,
-  "coral-100": #483035,
-  "coral-500": #ee9a88,
-  "coral-800": #f6c2b3,
-
-  "status-success": #78c99b,
-  "status-warning": #e9c373,
-  "status-error": #ee9b99,
-  "status-info": #8dbbe8
-);
-
 
 $semantic: (
-  "surface-page": ("teal-white-light", "teal-white-dark"),
-  "surface-card": ("teal-50-light", "teal-50-dark"),
-  "surface-raised": ("teal-50-light", "teal-100-dark"),
-  "surface-on-page": ("teal-black-light", "teal-black-dark"),
-  "surface-on-card": ("teal-900-light", "teal-900-dark"),
+  "surface-page": ("neutral-0", "neutral-900"),
+  "surface-card": ("teal-50", "neutral-800"),
+  "surface-raised": ("teal-50", "neutral-700"),
+  "surface-on-page": ("neutral-1000", "neutral-50"),
+  "surface-on-card": ("teal-900", "teal-75"),
 
-  "text-primary": ("teal-black-light", "teal-black-dark"),
-  "text-secondary": ("teal-700-light", "teal-700-dark"),
+  "text-primary": ("neutral-1000", "neutral-50"),
+  "text-secondary": ("teal-700", "teal-200"),
 
-  "border-default": ("teal-500-light", "teal-500-dark"),
-  "border-accent": ("coral-800-light", "coral-800-dark"),
+  "border-default": ("teal-500", "teal-300"),
+  "border-accent": ("coral-800", "coral-200"),
 
-  "accent-decorative": ("coral-100-light", "coral-100-dark"),
-  "accent-text": ("coral-800-light", "coral-800-dark"),
+  "accent-decorative": ("coral-100", "coral-900"),
+  "accent-text": ("coral-800", "coral-200"),
 
-  "action-primary": ("teal-600-light", "teal-600-dark"),
-  "action-on-primary": ("teal-white-light", "teal-white-dark"),
-  "action-secondary": ("teal-100-light", "teal-100-dark"),
-  "action-on-secondary": ("teal-900-light", "teal-900-dark"),
-  "action-coral": ("coral-500-light", "coral-500-dark"),
+  "action-primary": ("teal-600", "teal-250"),
+  "action-on-primary": ("neutral-0", "neutral-900"),
+  "action-secondary": ("teal-100", "neutral-700"),
+  "action-on-secondary": ("teal-900", "teal-75"),
+  "action-coral": ("coral-500", "coral-300"),
 
-  "field-surface": ("teal-100-light", "teal-100-dark"),
-  "field-text": ("teal-900-light", "teal-900-dark"),
-  "field-placeholder": ("teal-700-light", "teal-700-dark"),
+  "field-surface": ("teal-100", "neutral-700"),
+  "field-text": ("teal-900", "teal-75"),
+  "field-placeholder": ("teal-700", "teal-200"),
 
-  "status-success": ("status-success-light", "status-success-dark"),
-  "status-warning": ("status-warning-light", "status-warning-dark"),
-  "status-error": ("status-error-light", "status-error-dark"),
-  "status-info": ("status-info-light", "status-info-dark"),
-  "status-on-status": ("teal-white-light", "neutral-900")
+  "status-success": ("green-700", "green-300"),
+  "status-warning": ("amber-700", "amber-300"),
+  "status-error": ("red-700", "red-300"),
+  "status-info": ("blue-700", "blue-300"),
+  "status-on-status": ("neutral-0", "neutral-900")
 );
 
 $semantic-shared: (
@@ -92,16 +82,16 @@ $motion: (
 
 
 $spacing: (
-  "space-4": 0.25rem,
-  "space-8": 0.5rem,
-  "space-12": 0.75rem,
-  "space-16": 1rem,
-  "space-24": 1.5rem,
-  "space-32": 2rem
+  "space-4": 0.15625rem,
+  "space-8": 0.3125rem,
+  "space-12": 0.46875rem,
+  "space-16": 0.625rem,
+  "space-24": 0.9375rem,
+  "space-32": 1.25rem
 );
 
 $radius: (
-  "radius-minor": 0.3125rem,
-  "radius-major": 0.9375rem,
+  "radius-minor": 0.1953125rem,
+  "radius-major": 0.5859375rem,
   "radius-circle": 50%
 );

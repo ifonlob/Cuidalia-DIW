@@ -24,7 +24,7 @@
   &__titulo {
     margin: 0;
     font-family: var(--font-primary);
-    font-size: 1.8rem;
+    font-size: 1.125rem;
     font-weight: 700;
     line-height: 1.2;
     color: var(--text-primary);
@@ -32,7 +32,7 @@
 
   &__enlace {
     font-family: var(--font-primary-monospace);
-    font-size: 1.1rem;
+    font-size: 0.6875rem;
     color: var(--text-primary);
     text-decoration: none;
     @include tools.realce-al-pasar-el-puntero(opacity var(--motion-color) ease);
@@ -43,7 +43,7 @@
 
     &:focus-visible {
       outline: 2px solid var(--border-default);
-      outline-offset: 0.3rem;
+      outline-offset: 0.1875rem;
       border-radius: var(--radius-minor);
     }
   }

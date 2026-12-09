@@ -14,7 +14,7 @@
 
   &__titulo {
     font-family: var(--font-primary);
-    font-size: 1.6rem;
+    font-size: 1rem;
     font-weight: 700;
   }
 
@@ -33,11 +33,11 @@
     align-items: center;
     gap: var(--space-12);
     width: 100%;
-    min-height: 4.8rem;
+    min-height: 3rem;
     padding: var(--space-12) var(--space-16);
 
     font-family: var(--font-primary);
-    font-size: 1.4rem;
+    font-size: 0.875rem;
     font-weight: 400;
     line-height: 1.35;
     text-align: left;
@@ -47,7 +47,7 @@
     background-color: var(--accent-decorative);
     border: 1px solid var(--border-default);
     border-radius: var(--radius-major);
-    box-shadow: 0 0.2rem 0.4rem rgb(0 0 0 / 12%);
+    box-shadow: 0 0.125rem 0.25rem rgb(0 0 0 / 12%);
     @include tools.realce-al-pasar-el-puntero(opacity var(--motion-color) ease);
 
     &:hover {
@@ -62,8 +62,8 @@
 
   &__icono {
     display: block;
-    width: 2.8rem;
-    height: 2.8rem;
+    width: 1.75rem;
+    height: 1.75rem;
     color: var(--accent-text);
   }
 }

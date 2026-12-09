@@ -6,8 +6,8 @@
   gap: var(--space-12);
 
   &__imagen {
-    width: 7rem;
-    height: 7rem;
+    width: 4.375rem;
+    height: 4.375rem;
     border-radius: var(--radius-circle);
     object-fit: cover;
   }
@@ -48,7 +48,7 @@
   }
 
   &__icono {
-    width: 2rem;
-    height: 2rem;
+    width: 1.25rem;
+    height: 1.25rem;
   }
 }

@@ -9,10 +9,10 @@
   --boton-duracion-fondo: var(--motion-color);
   --boton-ancho: 100%;
   --boton-ancho-minimo: 0;
-  --boton-alto-minimo: 3.8rem;
+  --boton-alto-minimo: 2.375rem;
   --boton-radio: var(--radius-major);
   --boton-relleno: var(--space-16);
-  --boton-tamano-texto: 1.4rem;
+  --boton-tamano-texto: 0.875rem;
   --boton-peso: 600;
 
   position: relative;
@@ -45,7 +45,7 @@
     opacity var(--motion-color) ease
   );
 
-  &:hover:not(:disabled, [aria-disabled="true"]) {
+  &:hover:not(:disabled) {
     --boton-foco: var(--boton-foco-hover, var(--action-primary));
 
     background-color: var(--boton-fondo-hover);
@@ -69,7 +69,6 @@
     --boton-texto-hover: var(--action-on-coral);
     --boton-borde-hover: var(--border-accent);
     --boton-foco-hover: var(--border-accent);
-    // El fondo y el texto cambian a la vez para conservar el contraste.
     --boton-duracion-fondo: 0s;
   }
 
@@ -84,17 +83,17 @@
 
   &--accion {
     --boton-ancho: fit-content;
-    --boton-alto-minimo: 5rem;
+    --boton-alto-minimo: 3.125rem;
     --boton-radio: var(--radius-major);
     --boton-relleno: var(--space-16) var(--space-32);
-    --boton-tamano-texto: 1.2rem;
+    --boton-tamano-texto: 0.75rem;
   }
 
   &--compacto {
     --boton-ancho: fit-content;
-    --boton-ancho-minimo: 11rem;
+    --boton-ancho-minimo: 6.875rem;
     --boton-relleno: var(--space-16);
-    --boton-tamano-texto: 1.5rem;
+    --boton-tamano-texto: 0.9375rem;
     --boton-peso: 400;
   }
 }
