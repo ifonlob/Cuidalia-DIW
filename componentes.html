@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Componentes reutilizables y estados de la interfaz de Cuidalia."
+    />
+    <title>Componentes | CUIDALIA</title>
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <main class="zona-principal muestrario" id="contenido" tabindex="-1">
+      <header class="encabezado-pagina">
+        <h1 class="encabezado-pagina__titulo">Componentes de Cuidalia</h1>
+      </header>
+
+      <div class="paneles-resumen">
+        <section class="panel-turnos">
+          <h2 class="panel-turnos__titulo">Botones, navegación y búsqueda</h2>
+          <button type="button" class="boton">Botón base</button>
+          <button type="button" class="boton boton--primario">Primario</button>
+          <button type="button" class="boton boton--secundario">
+            <span class="icono icono--llave" aria-hidden="true"></span>
+            Pedir generación de credenciales
+          </button>
+          <button type="button" class="boton boton--primario boton--accion">Acción</button>
+          <button type="button" class="boton boton--secundario boton--compacto">Compacto</button>
+          <button type="button" class="boton boton--primario" disabled>Desactivado</button>
+          <nav class="menu-principal">
+            <ul class="menu-principal__lista">
+              <li>
+                <a class="menu-principal__enlace" href="#" aria-current="page">
+                  <span class="icono icono--reportes" aria-hidden="true"></span>
+                  <span class="menu-principal__texto">Reportes (Actual)</span>
+                </a>
+              </li>
+              <li>
+                <a class="menu-principal__enlace" href="./index.html">
+                  <span class="icono icono--inicio" aria-hidden="true"></span>
+                  <span class="menu-principal__texto">Inicio</span>
+                </a>
+              </li>
+              <li>
+                <span class="menu-principal__enlace" role="link" aria-disabled="true">
+                  <span class="icono icono--trabajadores" aria-hidden="true"></span>
+                  <span class="menu-principal__texto">Trabajadores (No disponible)</span>
+                </span>
+              </li>
+            </ul>
+            <ul class="menu-principal__lista menu-principal__lista--inferior">
+              <li>
+                <a class="menu-principal__enlace" href="./login.html">
+                  <span class="icono icono--cerrar-sesion" aria-hidden="true"></span>
+                  <span class="menu-principal__texto">Cerrar sesión</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+          <label class="buscador">
+            Búsqueda de ejemplo
+            <span class="buscador__etiqueta">
+              <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
+              <input class="buscador__campo" type="search" placeholder="Buscar" />
+            </span>
+          </label>
+        </section>
+
+        <section class="panel-turnos">
+          <h2 class="panel-turnos__titulo">Campos y casillas</h2>
+          <ul class="formulario-acceso">
+            <li>
+              <label class="campo-formulario">
+                <span class="campo-formulario__etiqueta">Correo o usuario</span>
+                <span
+                  class="icono icono--usuarios campo-formulario__icono"
+                  aria-hidden="true"
+                ></span>
+                <input
+                  class="campo-formulario__control"
+                  type="text"
+                  placeholder="Correo / Usuario"
+                />
+              </label>
+            </li>
+            <li>
+              <label class="campo-formulario">
+                <span class="campo-formulario__etiqueta">Correo electrónico (valor no válido)</span>
+                <span
+                  class="icono icono--usuarios campo-formulario__icono"
+                  aria-hidden="true"
+                ></span>
+                <input class="campo-formulario__control" type="email" value="correo" />
+              </label>
+            </li>
+            <li>
+              <label class="campo-formulario">
+                <span class="campo-formulario__etiqueta">Contraseña (campo desactivado)</span>
+                <span
+                  class="icono icono--candado campo-formulario__icono"
+                  aria-hidden="true"
+                ></span>
+                <input
+                  class="campo-formulario__control"
+                  type="password"
+                  placeholder="Introduce tu contraseña"
+                  disabled
+                />
+              </label>
+            </li>
+          </ul>
+          <fieldset>
+            <legend>Estados de las casillas</legend>
+            <ul class="estados-casilla">
+              <li>
+                <label class="opcion-casilla">
+                  <input class="opcion-casilla__control" type="checkbox" />
+                  <span class="opcion-casilla__texto">Sin marcar al inicio</span>
+                </label>
+              </li>
+              <li>
+                <label class="opcion-casilla">
+                  <input class="opcion-casilla__control" type="checkbox" checked />
+                  <span class="opcion-casilla__texto">Marcada al inicio</span>
+                </label>
+              </li>
+              <li>
+                <label class="opcion-casilla">
+                  <input class="opcion-casilla__control" type="checkbox" disabled />
+                  <span class="opcion-casilla__texto">Desactivada</span>
+                </label>
+              </li>
+            </ul>
+          </fieldset>
+        </section>
+      </div>
+
+      <section class="indicadores">
+        <h2>Indicadores</h2>
+        <ul class="indicadores__lista">
+          <li>
+            <article class="tarjeta-indicador tarjeta-indicador--usuarios">
+              <span class="tarjeta-indicador__icono" aria-hidden="true"
+                ><span class="icono"></span
+              ></span>
+              <h3 class="tarjeta-indicador__titulo">Usuarios</h3>
+              <p class="tarjeta-indicador__valor">14</p>
+            </article>
+          </li>
+          <li>
+            <article class="tarjeta-indicador tarjeta-indicador--trabajadores">
+              <span class="tarjeta-indicador__icono" aria-hidden="true"
+                ><span class="icono"></span
+              ></span>
+              <h3 class="tarjeta-indicador__titulo">Trabajadores</h3>
+              <p class="tarjeta-indicador__valor">7</p>
+            </article>
+          </li>
+          <li>
+            <article class="tarjeta-indicador tarjeta-indicador--turnos">
+              <span class="tarjeta-indicador__icono" aria-hidden="true"
+                ><span class="icono"></span
+              ></span>
+              <h3 class="tarjeta-indicador__titulo">Turnos</h3>
+              <p class="tarjeta-indicador__valor">10</p>
+            </article>
+          </li>
+          <li>
+            <article class="tarjeta-indicador tarjeta-indicador--incidencias">
+              <span class="tarjeta-indicador__icono" aria-hidden="true"
+                ><span class="icono"></span
+              ></span>
+              <h3 class="tarjeta-indicador__titulo">Incidencias</h3>
+              <p class="tarjeta-indicador__valor">2</p>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <div class="paneles-resumen">
+        <section class="panel-turnos">
+          <h2 class="panel-turnos__titulo">Tarjetas de turno</h2>
+          <ul class="lista-turnos">
+            <li class="lista-turnos__elemento">
+              <article class="turno">
+                <time class="turno__hora" datetime="08:00">08:00</time>
+                <header class="turno__informacion">
+                  <h3 class="turno__trabajador">María López</h3>
+                  <p class="turno__descripcion">Turno en domicilio</p>
+                </header>
+              </article>
+            </li>
+            <li class="lista-turnos__elemento">
+              <article class="tarjeta-turno">
+                <h3 class="tarjeta-turno__titulo">Turno detallado</h3>
+                <dl class="detalle-turno">
+                  <div class="detalle-turno__elemento">
+                    <dt class="detalle-turno__descripcion">Fecha</dt>
+                    <dd class="detalle-turno__valor">
+                      <span
+                        class="icono icono--calendario detalle-turno__icono"
+                        aria-hidden="true"
+                      ></span>
+                      <time class="detalle-turno__texto" datetime="2026-04-21">21 de abril</time>
+                    </dd>
+                  </div>
+                  <div class="detalle-turno__elemento">
+                    <dt class="detalle-turno__descripcion">Horario</dt>
+                    <dd class="detalle-turno__valor">
+                      <span
+                        class="icono icono--reloj detalle-turno__icono"
+                        aria-hidden="true"
+                      ></span>
+                      <span class="detalle-turno__texto">
+                        <time datetime="08:00">08:00</time> – <time datetime="09:00">09:00</time>
+                      </span>
+                    </dd>
+                  </div>
+                  <div class="detalle-turno__elemento">
+                    <dt class="detalle-turno__descripcion">Tareas</dt>
+                    <dd class="detalle-turno__valor detalle-turno__valor--tareas">
+                      <span
+                        class="icono icono--domicilio detalle-turno__icono"
+                        aria-hidden="true"
+                      ></span>
+                      <span class="detalle-turno__texto">Limpieza del baño</span>
+                    </dd>
+                  </div>
+                </dl>
+              </article>
+            </li>
+            <li class="lista-turnos__elemento">
+              <p class="tarjeta-turno tarjeta-turno--resumen">
+                <span class="tarjeta-turno__informacion">
+                  <time datetime="08:00">08:00</time>
+                  <strong class="tarjeta-turno__trabajador">Ana Torres</strong>
+                </span>
+              </p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="panel-alertas">
+          <h2 class="panel-alertas__titulo">Estados de una alerta</h2>
+          <ul class="lista-alertas">
+            <li class="lista-alertas__elemento">
+              <article class="alerta alerta--pendiente">
+                <header class="alerta__grupo">
+                  <span class="icono icono--alerta alerta__icono" aria-hidden="true"></span>
+                  <h3 class="alerta__titulo">Incidencia pendiente</h3>
+                </header>
+                <time class="alerta__tiempo" datetime="09:15">09:15</time>
+              </article>
+            </li>
+            <li class="lista-alertas__elemento">
+              <article class="alerta alerta--resuelta">
+                <header class="alerta__grupo">
+                  <span class="icono icono--alerta alerta__icono" aria-hidden="true"></span>
+                  <h3 class="alerta__titulo">Incidencia resuelta</h3>
+                </header>
+                <time class="alerta__tiempo" datetime="10:30">10:30</time>
+              </article>
+            </li>
+            <li class="lista-alertas__elemento">
+              <article class="alerta alerta--informativa">
+                <header class="alerta__grupo">
+                  <span class="icono icono--alerta alerta__icono" aria-hidden="true"></span>
+                  <h3 class="alerta__titulo">Aviso informativo</h3>
+                </header>
+                <time class="alerta__tiempo" datetime="11:00">11:00</time>
+              </article>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="contenido-principal contenido-principal--ficha-usuario">
+        <header class="encabezado-pagina encabezado-pagina--destacado">
+          <span class="icono icono--calendario encabezado-pagina__icono" aria-hidden="true"></span>
+          <h2 class="encabezado-pagina__titulo">Ficha de usuario</h2>
+        </header>
+        <div class="ficha-usuario__resumen">
+          <article class="tarjeta-usuario-ficha">
+            <img
+              class="tarjeta-usuario-ficha__imagen"
+              src="./icons/mariaLopezUsuario.png"
+              alt=""
+              width="50"
+              height="50"
+              loading="lazy"
+            />
+            <header class="tarjeta-usuario-ficha__informacion">
+              <h3 class="tarjeta-usuario-ficha__nombre">María López</h3>
+              <p class="tarjeta-usuario-ficha__descripcion">78 años · Dependencia moderada</p>
+            </header>
+          </article>
+          <article class="tarjeta-asignacion-ficha">
+            <h3 class="tarjeta-asignacion-ficha__titulo">Asignado a</h3>
+            <img
+              class="tarjeta-asignacion-ficha__imagen"
+              src="./icons/anaTorresTrabajador.png"
+              alt=""
+              width="44"
+              height="44"
+              loading="lazy"
+            />
+            <div class="tarjeta-asignacion-ficha__datos">
+              <p class="tarjeta-asignacion-ficha__nombre">Ana Torres</p>
+              <p class="tarjeta-asignacion-ficha__fecha">
+                Desde <time datetime="2026-05-12">12/05/2026</time>
+              </p>
+            </div>
+          </article>
+        </div>
+        <div class="ficha-usuario__datos">
+          <section class="contacto-usuario">
+            <h3 class="contacto-usuario__titulo">Contacto</h3>
+            <ul class="contacto-usuario__lista">
+              <li class="contacto-usuario__elemento">
+                <span
+                  class="contacto-usuario__icono icono icono--ubicacion"
+                  aria-hidden="true"
+                ></span>
+                <p class="contacto-usuario__dato">C/ Las Flores 12</p>
+              </li>
+            </ul>
+          </section>
+          <section class="plan-cuidados">
+            <h3 class="plan-cuidados__titulo">Plan de cuidados</h3>
+            <ul class="plan-cuidados__lista">
+              <li>
+                <p class="plan-cuidados__etiqueta">
+                  <span class="plan-cuidados__icono icono icono--dieta" aria-hidden="true"></span>
+                  Dieta baja en sal
+                </p>
+              </li>
+            </ul>
+          </section>
+        </div>
+        <div class="ficha-usuario__paneles">
+          <section class="proximos-turnos">
+            <h3 class="proximos-turnos__titulo">Próximos turnos</h3>
+            <ul class="proximos-turnos__lista">
+              <li class="proximos-turnos__elemento">
+                <p class="tarjeta-turno tarjeta-turno--resumen">
+                  <span class="tarjeta-turno__informacion">
+                    <time datetime="08:00">08:00</time>
+                    <strong class="tarjeta-turno__trabajador">Ana Torres</strong>
+                  </span>
+                </p>
+              </li>
+            </ul>
+            <a class="proximos-turnos__enlace" href="./cuadrantes.html">
+              Ver cuadrantes
+              <span
+                class="proximos-turnos__icono-enlace icono icono--flecha-derecha"
+                aria-hidden="true"
+              ></span>
+            </a>
+          </section>
+          <section class="acciones-usuario">
+            <h3 class="acciones-usuario__titulo">Acciones rápidas</h3>
+            <ul class="acciones-usuario__lista">
+              <li class="acciones-usuario__elemento">
+                <a class="acciones-usuario__enlace" href="./ficha-usuario.html">
+                  <span
+                    class="acciones-usuario__icono icono icono--usuarios"
+                    aria-hidden="true"
+                  ></span>
+                  Ver ficha de María López
+                </a>
+              </li>
+              <li class="acciones-usuario__elemento">
+                <span class="acciones-usuario__enlace" role="link" aria-disabled="true">
+                  <span
+                    class="acciones-usuario__icono icono icono--editar"
+                    aria-hidden="true"
+                  ></span>
+                  Edición no disponible
+                </span>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <section class="panel-turnos">
+        <h2 class="panel-turnos__titulo">Tablas y asignación</h2>
+        <div class="filtros-cuadrantes">
+          <label class="filtros-cuadrantes__etiqueta">
+            Semana
+            <span class="filtros-cuadrantes__control">
+              <select class="filtros-cuadrantes__selector">
+                <option value="actual">Actual</option>
+                <option value="siguiente">Siguiente</option>
+              </select>
+            </span>
+          </label>
+          <a
+            class="boton boton--primario boton--accion filtros-cuadrantes__boton"
+            href="./asignar-turno.html"
+            >Asignar turno</a
+          >
+        </div>
+        <div class="muestrario__tabla" role="region">
+          <table class="tabla-cuadrantes">
+            <caption class="solo-lectura">
+              Cuadrante de ejemplo
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Trabajador</th>
+                <th scope="col">Lunes</th>
+                <th scope="col">Martes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th class="tabla-cuadrantes__trabajador" scope="row">
+                  <img
+                    class="tabla-cuadrantes__avatar"
+                    src="./icons/anaTorresTrabajador.png"
+                    alt=""
+                    width="52"
+                    height="52"
+                    loading="lazy"
+                  />
+                  <p class="tabla-cuadrantes__nombre">Ana Torres</p>
+                </th>
+                <td>
+                  <article class="tarjeta-asignacion">
+                    <img
+                      class="tarjeta-asignacion__avatar"
+                      src="./icons/mariaLopezUsuario.png"
+                      alt=""
+                      width="44"
+                      height="44"
+                      loading="lazy"
+                    />
+                    <h3 class="tarjeta-asignacion__nombre">María López</h3>
+                    <p class="tarjeta-asignacion__horario">
+                      <time datetime="08:00">08:00</time> – <time datetime="09:00">09:00</time>
+                    </p>
+                    <p class="tarjeta-asignacion__direccion">C/ Las Flores 12</p>
+                  </article>
+                </td>
+                <td><p class="tabla-cuadrantes__vacio">Sin datos</p></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <section class="usuario-seleccionado">
+          <h3 class="usuario-seleccionado__titulo">Usuario seleccionado</h3>
+          <article class="tarjeta-usuario">
+            <header class="tarjeta-usuario__informacion">
+              <img
+                class="tarjeta-usuario__imagen"
+                src="./icons/mariaLopezUsuario.png"
+                alt=""
+                width="44"
+                height="44"
+                loading="lazy"
+              />
+              <hgroup>
+                <h4 class="tarjeta-usuario__nombre">María López</h4>
+                <p class="tarjeta-usuario__direccion">C/ Las Flores 12</p>
+              </hgroup>
+            </header>
+            <a class="boton boton--secundario tarjeta-usuario__enlace" href="./ficha-usuario.html"
+              >Ver ficha de María López</a
+            >
+          </article>
+        </section>
+        <div
+          class="muestrario__tabla"
+          role="region"
+          aria-label="Trabajadores disponibles de ejemplo"
+          tabindex="0"
+        >
+          <table class="tabla-trabajadores">
+            <caption class="solo-lectura">
+              Trabajadores disponibles de ejemplo
+            </caption>
+            <thead>
+              <tr>
+                <th class="tabla-trabajadores__encabezado" scope="col">Trabajador</th>
+                <th
+                  class="tabla-trabajadores__encabezado tabla-trabajadores__encabezado--distancia"
+                  scope="col"
+                >
+                  Distancia
+                </th>
+                <th
+                  class="tabla-trabajadores__encabezado tabla-trabajadores__encabezado--accion"
+                  scope="col"
+                >
+                  Acción
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th class="tabla-trabajadores__trabajador" scope="row">
+                  <span class="tabla-trabajadores__identidad">
+                    <img
+                      class="tabla-trabajadores__imagen"
+                      src="./icons/anaTorresTrabajador.png"
+                      alt=""
+                      width="44"
+                      height="44"
+                      loading="lazy"
+                    />
+                    <span class="tabla-trabajadores__nombre">Ana Torres</span>
+                  </span>
+                </th>
+                <td class="tabla-trabajadores__distancia">
+                  <data class="tabla-trabajadores__valor-distancia" value="800">800 m</data>
+                </td>
+                <td class="tabla-trabajadores__accion">
+                  <button
+                    class="boton boton--primario tabla-trabajadores__boton"
+                    type="button"
+                    disabled
+                  >
+                    Asignar a Ana Torres
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
