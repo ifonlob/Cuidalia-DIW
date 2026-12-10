@@ -1,0 +1,83 @@
+.muestrario {
+  &__tabla {
+    overflow-x: auto;
+  }
+
+  .tabla-cuadrantes th,
+  .tabla-cuadrantes__nombre {
+    font-size: var(--font-size-16);
+  }
+
+  .estados-casilla {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding:var(--space-16);
+  }
+
+  .paneles-resumen,
+  .indicadores__lista {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .paneles-resumen{
+    flex: 1 1 24rem;
+  }
+
+  .indicadores{
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-16)
+  }
+
+  .indicadores__lista > li {
+    flex: 1 1 12rem;
+    min-width: 0;
+  }
+
+  .buscador,
+  .buscador__campo {
+    max-inline-size: 100%;
+  }
+
+  .campo-formulario__control{
+    width: 40%;
+  }
+
+  .lista-alertas{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    flex: 1;
+  }
+  .detalle-turno {
+    flex-wrap: wrap;
+  }
+
+  .detalle-turno__elemento {
+    flex: 1 1 9rem;
+    overflow-wrap: anywhere;
+  }
+
+  @media (max-width: 56rem) {
+    --zona-principal-relleno: var(--space-16);
+
+    .ficha-usuario__resumen,
+    .ficha-usuario__datos,
+    .ficha-usuario__paneles,
+    .tarjeta-usuario {
+      flex-direction: column;
+      gap: var(--space-16);
+    }
+
+    .contenido-principal {
+      width: 100%;
+      padding: 0;
+    }
+
+    .alerta {
+      flex-wrap: wrap;
+    }
+  }
+}
