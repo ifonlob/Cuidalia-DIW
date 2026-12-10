@@ -23,6 +23,16 @@
 
     cursor: pointer;
 
+    &::after {
+      content: "";
+      width: 0.6875rem;
+      height: 0.375rem;
+      border-bottom: 0.125rem solid var(--action-on-primary);
+      border-left: 0.125rem solid var(--action-on-primary);
+      transform: rotate(-45deg) scale(0);
+      transition: transform var(--motion-check) ease;
+    }
+
     &:checked {
       background-color: var(--action-primary);
 
