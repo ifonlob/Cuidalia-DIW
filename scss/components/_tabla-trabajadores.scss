@@ -1,12 +1,18 @@
+$-ancho-minimo: 26.25rem;
+
 .tabla-trabajadores {
   width: 100%;
-  min-width: 26.25rem;
+  min-width: $-ancho-minimo;
   min-height: 25rem;
   background-color: var(--surface-card);
   border-radius: var(--radius-major);
 
   font-family: var(--font-primary);
   color: var(--text-primary);
+
+  &__region {
+    container: trabajadores / inline-size;
+  }
 
   &__encabezado {
     width: var(--tabla-trabajadores-ancho-columna, auto);
@@ -79,5 +85,38 @@
   }
   &__boton {
     max-width: 8.75rem;
+  }
+
+  @container trabajadores (width < #{$-ancho-minimo}) {
+    min-width: 0;
+    min-height: 0;
+    table-layout: fixed;
+    overflow-wrap: anywhere;
+
+    &__encabezado,
+    &__trabajador,
+    &__distancia,
+    &__accion {
+      padding: var(--space-8) var(--space-4);
+    }
+
+    &__identidad {
+      flex-direction: column;
+      gap: var(--space-8);
+      text-align: center;
+    }
+
+    &__distancia {
+      white-space: normal;
+    }
+
+    &__valor-distancia {
+      font-size: var(--font-size-16);
+    }
+
+    &__boton {
+      --boton-alto-minimo: 2.75rem;
+      --boton-relleno: var(--space-8);
+    }
   }
 }
