@@ -12,7 +12,7 @@
   --boton-alto-minimo: 2.375rem;
   --boton-radio: var(--radius-major);
   --boton-relleno: var(--space-16);
-  --boton-tamano-texto: 0.875rem;
+  --boton-tamano-texto: var(--font-size-14);
   --boton-peso: 600;
 
   position: relative;
@@ -86,14 +86,14 @@
     --boton-alto-minimo: 3.125rem;
     --boton-radio: var(--radius-major);
     --boton-relleno: var(--space-16) var(--space-32);
-    --boton-tamano-texto: 0.75rem;
+    --boton-tamano-texto: var(--font-size-12);
   }
 
   &--compacto {
     --boton-ancho: fit-content;
     --boton-ancho-minimo: 6.875rem;
     --boton-relleno: var(--space-16);
-    --boton-tamano-texto: 0.9375rem;
+    --boton-tamano-texto: var(--font-size-15);
     --boton-peso: 400;
   }
 }

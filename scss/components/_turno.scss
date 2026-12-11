@@ -9,7 +9,7 @@
 
   &__hora {
     font-family: var(--font-primary);
-    font-size: 1.125rem;
+    font-size: var(--font-size-18);
     font-weight: 700;
     line-height: 1.2;
     color: var(--text-primary);
@@ -24,7 +24,7 @@
 
   &__trabajador {
     font-family: var(--font-primary);
-    font-size: 1.0625rem;
+    font-size: var(--font-size-17);
     font-weight: 700;
     line-height: 1.2;
   }
@@ -32,7 +32,7 @@
   &__descripcion {
     max-width: 11.25rem;
     font-family: var(--font-primary-monospace);
-    font-size: 0.6875rem;
+    font-size: var(--font-size-11);
     font-weight: 400;
     line-height: 1.3;
     color: var(--text-primary);

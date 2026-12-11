@@ -21,8 +21,6 @@
   }
 
   .encabezado-pagina--inicio {
-    --encabezado-pagina-tamano-titulo: var(--font-size-24);
-
     gap: var(--space-8);
   }
 
@@ -84,8 +82,6 @@
     }
 
     .encabezado-pagina--inicio {
-      --encabezado-pagina-tamano-titulo: 1.875rem;
-
       gap: var(--space-32);
     }
 

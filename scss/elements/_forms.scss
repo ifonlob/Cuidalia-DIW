@@ -7,7 +7,7 @@ input,
 textarea,
 select {
   font-family: var(--font-primary);
-  font-size: 0.625rem;
+  font-size: var(--font-size-10);
 
   color: var(--text-primary);
 }

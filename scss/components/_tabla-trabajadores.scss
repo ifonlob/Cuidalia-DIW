@@ -18,7 +18,7 @@ $-ancho-minimo: 26.25rem;
     width: var(--tabla-trabajadores-ancho-columna, auto);
     padding: var(--space-12);
 
-    font-size: 0.875rem;
+    font-size: var(--font-size-14);
     font-weight: 700;
     text-align: center;
 
@@ -38,7 +38,7 @@ $-ancho-minimo: 26.25rem;
   }
 
   &__valor-distancia {
-    font-size: 1.25rem;
+    font-size: var(--font-size-20);
     font-family: var(--font-primary);
   }
 
@@ -71,13 +71,13 @@ $-ancho-minimo: 26.25rem;
 
   &__nombre {
 
-    font-size: 0.9375rem;
+    font-size: var(--font-size-15);
     font-weight: 700;
   }
 
   &__distancia {
     font-family: var(--font-primary-monospace);
-    font-size: 0.8125rem;
+    font-size: var(--font-size-13);
     font-weight: 400;
 
     text-align: center;

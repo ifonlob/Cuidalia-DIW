@@ -49,7 +49,7 @@
   }
 
   &__texto {
-    font-size: 1.25rem;
+    font-size: var(--font-size-20);
     font-family: var(--font-primary);
     font-weight: 500;
   }

@@ -4,7 +4,7 @@
   --encabezado-pagina-alineacion: center;
   --encabezado-pagina-altura-minima: 0;
   --encabezado-pagina-relleno: 0;
-  --encabezado-pagina-tamano-titulo: 1.875rem;
+  --encabezado-pagina-tamano-titulo: var(--font-size-title);
   --encabezado-pagina-fondo: transparent;
   --encabezado-pagina-texto: var(--text-primary);
 
@@ -33,7 +33,7 @@
   }
 
   &__fecha {
-    font-size: 0.84375rem;
+    font-size: var(--font-size-14);
   }
 
   &--inicio {
@@ -46,7 +46,7 @@
     --encabezado-pagina-disposicion: flex;
     --encabezado-pagina-altura-minima: 2.75rem;
     --encabezado-pagina-relleno: var(--space-16) calc(var(--space-32) + var(--space-8));
-    --encabezado-pagina-tamano-titulo: 1rem;
+    --encabezado-pagina-tamano-titulo: var(--font-size-title-compact);
     --encabezado-pagina-fondo: var(--action-primary);
     --encabezado-pagina-texto: var(--action-on-primary);
   }

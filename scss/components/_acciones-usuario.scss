@@ -15,7 +15,7 @@
 
   &__titulo {
     font-family: var(--font-primary);
-    font-size: 1rem;
+    font-size: var(--font-size-16);
     font-weight: 700;
   }
 
@@ -40,7 +40,7 @@
     padding: var(--space-12) var(--space-16);
 
     font-family: var(--font-primary);
-    font-size: 1rem;
+    font-size: var(--font-size-16);
     font-weight: 400;
     line-height: 1.35;
     text-align: left;
