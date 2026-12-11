@@ -8,25 +8,26 @@
 
     <title>Home - Coordinador | CUIDALIA</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
-
     <link rel="stylesheet" href="./css/main.css" />
   </head>
 
-  <body class="aplicacion">
-    <aside class="barra-lateral">
-      <div class="barra-lateral__contenido-superior">
+  <body class="aplicacion resumen">
+    <aside class="barra-lateral resumen__lateral">
+      <img
+        class="perfil-lateral__imagen resumen__avatar-lateral"
+        src="./icons/coordinadoraImagen.png"
+        alt="Laura Martínez, coordinadora"
+        width="70"
+        height="70"
+      />
+
+      <section class="barra-lateral__contenido-superior resumen__lateral-completa">
         <header class="barra-lateral__cabecera">
-          <a class="marca" href="index.html">
+          <a class="marca" href="./index.html">
             <img
               class="marca__imagen"
               src="./icons/logotipo-cuidalia.svg"
-              alt="Logotipo de Cuidalia"
+              alt=""
               width="78"
               height="63"
             />
@@ -34,49 +35,42 @@
           </a>
         </header>
 
-        <section class="perfil-lateral">
+        <article class="perfil-lateral">
           <img
             class="perfil-lateral__imagen"
             src="./icons/coordinadoraImagen.png"
-            alt="Fotografía de Laura Martínez"
+            alt=""
             width="70"
             height="70"
           />
-
-          <article class="perfil-lateral__informacion">
-            <h2 class="perfil-lateral__nombre">Laura Martínez</h2>
+          <div class="perfil-lateral__informacion">
+            <p class="perfil-lateral__nombre">Laura Martínez</p>
             <p class="perfil-lateral__rol">Coordinadora</p>
-          </article>
-
-          <button class="perfil-lateral__boton" type="button" aria-label="Opciones del perfil de Laura Martínez">
-            <svg
-              class="perfil-lateral__icono"
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
+          </div>
+          <button
+            class="perfil-lateral__boton"
+            type="button"
+            aria-label="Opciones del perfil de Laura Martínez"
+          >
+            <span class="icono icono--flecha-abajo perfil-lateral__icono" aria-hidden="true"></span>
           </button>
-        </section>
+        </article>
 
         <form class="buscador" action="#" method="get" role="search">
           <label class="buscador__etiqueta">
             <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
-            <input class="buscador__campo" type="search" name="busqueda" aria-label="Buscar" placeholder="Buscar" />
+            <input
+              class="buscador__campo"
+              type="search"
+              name="busqueda"
+              aria-label="Buscar"
+              placeholder="Buscar"
+            />
           </label>
         </form>
-      </div>
+      </section>
 
-      <nav class="menu-principal">
+      <nav class="menu-principal" aria-label="Navegación lateral">
         <ul class="menu-principal__lista">
           <li class="menu-principal__elemento">
             <a class="menu-principal__enlace" href="./index.html" aria-current="page">
@@ -146,178 +140,232 @@
       </nav>
     </aside>
 
-    <main class="zona-principal">
-      <section class="contenido-principal">
-        <header class="encabezado-pagina encabezado-pagina--inicio">
-          <h1 class="encabezado-pagina__titulo">Resumen general</h1>
-          <p class="encabezado-pagina__fecha">
-            <time datetime="2026-11-04">Miércoles, 4 de noviembre de 2026</time>
-          </p>
-        </header>
+    <section class="resumen__cuerpo">
+      <header class="resumen__barra-superior">
+        <a class="marca" href="./index.html">
+          <img
+            class="marca__imagen"
+            src="./icons/logotipo-cuidalia.svg"
+            alt=""
+            width="78"
+            height="63"
+          />
+          <span class="marca__nombre">CUIDALIA</span>
+        </a>
+        <form class="buscador" action="#" method="get" role="search">
+          <label class="buscador__etiqueta">
+            <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
+            <input
+              class="buscador__campo"
+              type="search"
+              name="busqueda"
+              aria-label="Buscar"
+              placeholder="Buscar"
+            />
+          </label>
+        </form>
+        <a class="resumen__notificaciones" href="#alertas" aria-label="Ver alertas">
+          <span class="icono icono--campana" aria-hidden="true"></span>
+        </a>
+      </header>
 
-        <section class="indicadores">
-          <ul class="indicadores__lista">
-            <li class="indicadores__elemento">
-              <article class="tarjeta-indicador tarjeta-indicador--usuarios">
-                <span class="tarjeta-indicador__icono" aria-hidden="true">
-                  <span class="icono"></span>
-                </span>
-                <p class="tarjeta-indicador__valor">14</p>
-                <h2 class="tarjeta-indicador__titulo">Usuarios activos</h2>
-              </article>
-            </li>
-
-            <li class="indicadores__elemento">
-              <article class="tarjeta-indicador tarjeta-indicador--trabajadores">
-                <span class="tarjeta-indicador__icono" aria-hidden="true">
-                  <span class="icono"></span>
-                </span>
-                <p class="tarjeta-indicador__valor">7</p>
-                <h2 class="tarjeta-indicador__titulo">Trabajadores</h2>
-              </article>
-            </li>
-
-            <li class="indicadores__elemento">
-              <article class="tarjeta-indicador tarjeta-indicador--turnos">
-                <span class="tarjeta-indicador__icono" aria-hidden="true">
-                  <span class="icono"></span>
-                </span>
-                <p class="tarjeta-indicador__valor">10</p>
-                <h2 class="tarjeta-indicador__titulo">Turnos de hoy</h2>
-              </article>
-            </li>
-
-            <li class="indicadores__elemento">
-              <article class="tarjeta-indicador tarjeta-indicador--incidencias">
-                <span class="tarjeta-indicador__icono" aria-hidden="true">
-                  <span class="icono"></span>
-                </span>
-                <p class="tarjeta-indicador__valor">7</p>
-                <h2 class="tarjeta-indicador__titulo">Incidencias</h2>
-              </article>
-            </li>
-          </ul>
-        </section>
-
-        <section class="paneles-resumen">
-          <section class="panel-turnos">
-            <header class="panel-turnos__cabecera">
-              <h2 class="panel-turnos__titulo">Turnos de hoy</h2>
-              <a class="panel-turnos__enlace" href="./cuadrantes.html">Ver cuadrantes</a>
+      <main class="zona-principal resumen__principal">
+        <section class="contenido-principal contenido-principal--inicio">
+          <article class="resumen__vista">
+            <header class="encabezado-pagina encabezado-pagina--inicio">
+              <h1 class="encabezado-pagina__titulo">Resumen general</h1>
+              <p class="encabezado-pagina__fecha">
+                <time datetime="2026-11-04">Miércoles, 4 de noviembre de 2026</time>
+              </p>
             </header>
 
-            <ul class="lista-turnos">
-              <li class="lista-turnos__elemento">
-                <article class="turno">
-                  <time class="turno__hora" datetime="08:00">08:00</time>
-                  <section class="turno__informacion">
-                    <h3 class="turno__trabajador">María López</h3>
-                    <p class="turno__descripcion">Cuidadora de Domingo García</p>
-                  </section>
-                </article>
-              </li>
-
-              <li class="lista-turnos__elemento">
-                <article class="turno">
-                  <time class="turno__hora" datetime="09:30">09:30</time>
-                  <section class="turno__informacion">
-                    <h3 class="turno__trabajador">José García</h3>
-                    <p class="turno__descripcion">Cuidador de Mario Pérez</p>
-                  </section>
-                </article>
-              </li>
-
-              <li class="lista-turnos__elemento">
-                <article class="turno">
-                  <time class="turno__hora" datetime="11:00">11:00</time>
-                  <section class="turno__informacion">
-                    <h3 class="turno__trabajador">Carmen Ruíz</h3>
-                    <p class="turno__descripcion">Cuidadora de Ángeles Muñoz</p>
-                  </section>
-                </article>
-              </li>
-
-              <li class="lista-turnos__elemento">
-                <article class="turno">
-                  <time class="turno__hora" datetime="12:30">12:30</time>
-                  <section class="turno__informacion">
-                    <h3 class="turno__trabajador">Antonio Fernández</h3>
-                    <p class="turno__descripcion">Cuidador de José Manuel de la Cruz</p>
-                  </section>
-                </article>
-              </li>
-            </ul>
-          </section>
-
-          <section class="panel-alertas">
-            <header class="panel-alertas__cabecera">
-              <h2 class="panel-alertas__titulo">Alertas</h2>
-            </header>
-
-            <ul class="lista-alertas">
-              <li class="lista-alertas__elemento">
-                <article class="alerta alerta--pendiente">
-                  <div class="alerta__grupo">
-                    <span class="alerta__icono" aria-hidden="true">
-                      <span class="icono icono--alerta"></span>
+            <section class="indicadores" aria-label="Indicadores del resumen general">
+              <ul class="indicadores__lista">
+                <li class="indicadores__elemento">
+                  <article class="tarjeta-indicador tarjeta-indicador--usuarios">
+                    <span class="tarjeta-indicador__icono" aria-hidden="true">
+                      <span class="icono"></span>
                     </span>
-                    <p class="alerta__titulo">Incidencia sin resolver</p>
-                  </div>
-                  <time class="alerta__tiempo" datetime="PT2H">Hace 2h</time>
-                </article>
-              </li>
+                    <p class="tarjeta-indicador__valor">14</p>
+                    <h2 class="tarjeta-indicador__titulo">Usuarios activos</h2>
+                  </article>
+                </li>
 
-              <li class="lista-alertas__elemento">
-                <article class="alerta alerta--pendiente">
-                  <div class="alerta__grupo">
-                    <span class="alerta__icono" aria-hidden="true">
-                      <span class="icono icono--alerta"></span>
+                <li class="indicadores__elemento">
+                  <article class="tarjeta-indicador tarjeta-indicador--trabajadores">
+                    <span class="tarjeta-indicador__icono" aria-hidden="true">
+                      <span class="icono"></span>
                     </span>
-                    <p class="alerta__titulo">Incidencia sin resolver</p>
-                  </div>
-                  <time class="alerta__tiempo" datetime="PT2H">Hace 2h</time>
-                </article>
-              </li>
+                    <p class="tarjeta-indicador__valor">7</p>
+                    <h2 class="tarjeta-indicador__titulo">Trabajadores</h2>
+                  </article>
+                </li>
 
-              <li class="lista-alertas__elemento">
-                <article class="alerta alerta--pendiente">
-                  <div class="alerta__grupo">
-                    <span class="alerta__icono" aria-hidden="true">
-                      <span class="icono icono--alerta"></span>
+                <li class="indicadores__elemento">
+                  <article class="tarjeta-indicador tarjeta-indicador--turnos">
+                    <span class="tarjeta-indicador__icono" aria-hidden="true">
+                      <span class="icono"></span>
                     </span>
-                    <p class="alerta__titulo">Incidencia sin resolver</p>
-                  </div>
-                  <time class="alerta__tiempo" datetime="PT2H">Hace 2h</time>
-                </article>
-              </li>
+                    <p class="tarjeta-indicador__valor">10</p>
+                    <h2 class="tarjeta-indicador__titulo">Turnos de hoy</h2>
+                  </article>
+                </li>
 
-              <li class="lista-alertas__elemento">
-                <article class="alerta alerta--pendiente">
-                  <div class="alerta__grupo">
-                    <span class="alerta__icono" aria-hidden="true">
-                      <span class="icono icono--alerta"></span>
+                <li class="indicadores__elemento">
+                  <article class="tarjeta-indicador tarjeta-indicador--incidencias">
+                    <span class="tarjeta-indicador__icono" aria-hidden="true">
+                      <span class="icono"></span>
                     </span>
-                    <p class="alerta__titulo">Incidencia sin resolver</p>
-                  </div>
-                  <time class="alerta__tiempo" datetime="PT2H">Hace 2h</time>
-                </article>
-              </li>
+                    <p class="tarjeta-indicador__valor">7</p>
+                    <h2 class="tarjeta-indicador__titulo">Incidencias</h2>
+                  </article>
+                </li>
+              </ul>
+            </section>
+          </article>
 
-              <li class="lista-alertas__elemento">
-                <article class="alerta alerta--pendiente">
-                  <div class="alerta__grupo">
-                    <span class="alerta__icono" aria-hidden="true">
-                      <span class="icono icono--alerta"></span>
-                    </span>
-                    <p class="alerta__titulo">Incidencia sin resolver</p>
-                  </div>
-                  <time class="alerta__tiempo" datetime="PT2H">Hace 2h</time>
-                </article>
-              </li>
-            </ul>
-          </section>
+          <article class="paneles-resumen">
+            <article class="panel-turnos">
+              <header class="panel-turnos__cabecera">
+                <h2 class="panel-turnos__titulo">Turnos de hoy</h2>
+                <a class="panel-turnos__enlace" href="./cuadrantes.html">Ver cuadrantes</a>
+              </header>
+
+              <ul class="lista-turnos">
+                <li class="lista-turnos__elemento">
+                  <article class="turno">
+                    <time class="turno__hora" datetime="08:00">08:00</time>
+                    <header class="turno__informacion">
+                      <h3 class="turno__trabajador">María López</h3>
+                      <p class="turno__descripcion">Cuidadora de Domingo García</p>
+                    </header>
+                  </article>
+                </li>
+
+                <li class="lista-turnos__elemento">
+                  <article class="turno">
+                    <time class="turno__hora" datetime="09:30">09:30</time>
+                    <header class="turno__informacion">
+                      <h3 class="turno__trabajador">José García</h3>
+                      <p class="turno__descripcion">Cuidador de Mario Pérez</p>
+                    </header>
+                  </article>
+                </li>
+
+                <li class="lista-turnos__elemento">
+                  <article class="turno">
+                    <time class="turno__hora" datetime="11:00">11:00</time>
+                    <header class="turno__informacion">
+                      <h3 class="turno__trabajador">Carmen Ruíz</h3>
+                      <p class="turno__descripcion">Cuidadora de Ángeles Muñoz</p>
+                    </header>
+                  </article>
+                </li>
+
+                <li class="lista-turnos__elemento">
+                  <article class="turno">
+                    <time class="turno__hora" datetime="12:30">12:30</time>
+                    <header class="turno__informacion">
+                      <h3 class="turno__trabajador">Antonio Fernández</h3>
+                      <p class="turno__descripcion">Cuidador de José Manuel de la Cruz</p>
+                    </header>
+                  </article>
+                </li>
+              </ul>
+            </article>
+
+            <article class="panel-alertas" id="alertas">
+              <header class="panel-alertas__cabecera">
+                <h2 class="panel-alertas__titulo">Alertas</h2>
+              </header>
+
+              <ul class="lista-alertas">
+                <li class="lista-alertas__elemento">
+                  <article class="alerta alerta--pendiente">
+                    <div class="alerta__grupo">
+                      <span class="alerta__icono" aria-hidden="true">
+                        <span class="icono icono--alerta"></span>
+                      </span>
+                      <h3 class="alerta__titulo">Incidencia sin resolver</h3>
+                    </div>
+                    <time class="alerta__tiempo" datetime="PT2H">Hace 2h</time>
+                  </article>
+                </li>
+                <li class="lista-alertas__elemento">
+                  <article class="alerta alerta--pendiente">
+                    <div class="alerta__grupo">
+                      <span class="alerta__icono" aria-hidden="true">
+                        <span class="icono icono--alerta"></span>
+                      </span>
+                      <h3 class="alerta__titulo">Incidencia sin resolver</h3>
+                    </div>
+                    <time class="alerta__tiempo" datetime="PT2H">Hace 2h</time>
+                  </article>
+                </li>
+
+                <li class="lista-alertas__elemento">
+                  <article class="alerta alerta--pendiente">
+                    <div class="alerta__grupo">
+                      <span class="alerta__icono" aria-hidden="true">
+                        <span class="icono icono--alerta"></span>
+                      </span>
+                      <h3 class="alerta__titulo">Incidencia sin resolver</h3>
+                    </div>
+                    <time class="alerta__tiempo" datetime="PT2H">Hace 2h</time>
+                  </article>
+                </li>
+
+                <li class="lista-alertas__elemento">
+                  <article class="alerta alerta--pendiente">
+                    <div class="alerta__grupo">
+                      <span class="alerta__icono" aria-hidden="true">
+                        <span class="icono icono--alerta"></span>
+                      </span>
+                      <h3 class="alerta__titulo">Incidencia sin resolver</h3>
+                    </div>
+                    <time class="alerta__tiempo" datetime="PT2H">Hace 2h</time>
+                  </article>
+                </li>
+              </ul>
+            </article>
+          </article>
         </section>
-      </section>
-    </main>
+      </main>
+
+      <nav class="resumen__navegacion-inferior" aria-label="Navegación inferior">
+        <ul class="resumen__atajos">
+          <li>
+            <a class="resumen__atajo" href="./index.html" aria-current="page">
+              <span class="icono icono--inicio" aria-hidden="true"></span>
+              Inicio
+            </a>
+          </li>
+          <li>
+            <a class="resumen__atajo" href="./cuadrantes.html">
+              <span class="icono icono--cuadrantes" aria-hidden="true"></span>
+              Cuadrantes
+            </a>
+          </li>
+          <li>
+            <a class="resumen__atajo" href="./ficha-usuario.html">
+              <span class="icono icono--usuarios" aria-hidden="true"></span>
+              Usuarios
+            </a>
+          </li>
+          <li>
+            <details class="resumen__mas">
+              <summary class="resumen__atajo">
+                <span class="icono icono--ajustes" aria-hidden="true"></span>
+                Más
+              </summary>
+              <ul class="resumen__opciones">
+                <li><a href="#alertas">Ver alertas</a></li>
+                <li><a href="./login.html">Ir a la pantalla de acceso</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </nav>
+    </section>
   </body>
 </html>
