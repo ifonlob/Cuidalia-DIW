@@ -1,6 +1,8 @@
+$ancho-minimo: 48.75rem;
+
 .tabla-cuadrantes {
   width: 100%;
-  min-width: 48.75rem;
+  min-width: $ancho-minimo;
   min-height: 40rem;
 
   border-collapse: separate;
@@ -12,6 +14,31 @@
   border-radius: var(--radius-major);
 
   font-family: var(--font-primary);
+
+  &__region {
+    container: cuadrantes / inline-size;
+  }
+
+  &__aviso {
+    display: none;
+  }
+
+  @container cuadrantes (width < #{$ancho-minimo}) {
+    &__aviso {
+      position: sticky;
+      inset-inline-start: 0;
+      display: block;
+      color: var(--text-secondary);
+      font-size: var(--font-size-14);
+    }
+
+    thead th:first-child,
+    &__trabajador {
+      position: sticky;
+      inset-inline-start: 0;
+      z-index: 1;
+    }
+  }
 
   &__titulo {
     position: absolute;
