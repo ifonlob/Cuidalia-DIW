@@ -2,6 +2,36 @@
 @use "../settings/breakpoints" as bp;
 @use "../tools" as tools;
 
+@mixin -menu-lateral-compacto {
+  .menu-principal {
+    gap: var(--space-24);
+  }
+
+  .menu-principal__lista {
+    --menu-principal-separacion-lista: var(--space-4);
+    --menu-principal-relleno-lista: var(--space-16);
+  }
+
+  .menu-principal__lista--inferior {
+    --menu-principal-relleno-lista: 0;
+  }
+
+  .menu-principal__enlace {
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: var(--space-8);
+  }
+
+  .menu-principal__texto {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
 .resumen,
 .pagina-adaptable {
   --resumen-margen: 1rem;
@@ -21,6 +51,16 @@
 .resumen__lateral,
 .resumen__lateral-completa {
   display: none;
+}
+
+.resumen__lateral--compacta {
+  @include -menu-lateral-compacto;
+}
+
+.resumen__avatar-lateral {
+  align-self: center;
+  width: 3rem;
+  height: 3rem;
 }
 
 .resumen__cuerpo {
@@ -147,12 +187,6 @@
     padding: var(--space-16);
   }
 
-  .resumen__avatar-lateral {
-    align-self: center;
-    width: 3rem;
-    height: 3rem;
-  }
-
   .resumen__barra-superior,
   .resumen__navegacion-inferior {
     display: none;
@@ -161,33 +195,7 @@
 
 @media (#{map.get(bp.$breakpoints, "lateral-compacta")} <= width <= #{map.get(bp.$breakpoints, "resumen-escritorio")}) {
   .resumen__lateral {
-    .menu-principal {
-      gap: var(--space-24);
-    }
-
-    .menu-principal__lista {
-      --menu-principal-separacion-lista: var(--space-4);
-      --menu-principal-relleno-lista: var(--space-16);
-    }
-
-    .menu-principal__lista--inferior {
-      --menu-principal-relleno-lista: 0;
-    }
-
-    .menu-principal__enlace {
-      justify-content: center;
-      min-height: 2.75rem;
-      padding: var(--space-8);
-    }
-
-    .menu-principal__texto {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-      clip-path: inset(50%);
-      white-space: nowrap;
-    }
+    @include -menu-lateral-compacto;
   }
 }
 

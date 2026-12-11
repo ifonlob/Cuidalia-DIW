@@ -1,6 +1,40 @@
 .muestrario {
+  --resumen-margen: var(--space-16);
+  --resumen-separacion: var(--space-16);
+
   &__tabla {
     overflow-x: auto;
+  }
+
+  &__variante {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-12);
+    width: min(100%, 24rem);
+  }
+
+  .resumen__barra-superior {
+    display: flex;
+  }
+
+  .resumen__lateral--compacta {
+    position: static;
+    display: flex;
+    flex: none;
+    gap: var(--space-16);
+    width: 6rem;
+    height: auto;
+    overflow: visible;
+  }
+
+  .resumen__avatar-lateral,
+  .resumen__navegacion-inferior {
+    display: block;
+  }
+
+  .resumen__navegacion-inferior {
+    position: relative;
+    bottom: auto;
   }
 
   .tabla-cuadrantes th,
@@ -21,8 +55,9 @@
     flex-wrap: wrap;
   }
 
-  .paneles-resumen{
+  .paneles-resumen > * {
     flex: 1 1 24rem;
+    min-width: 0;
   }
 
   .indicadores{
