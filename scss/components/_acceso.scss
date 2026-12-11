@@ -10,12 +10,15 @@
   background-color: var(--surface-page);
 
   &__contenido {
+    --acceso-relleno: var(--space-24);
+
+    container: acceso / inline-size;
     display: flex;
     flex-direction: column;
 
     width: min(100%, 34.375rem);
-
-    padding: calc(var(--space-32) + var(--space-8));
+    min-width: 0;
+    overflow-wrap: anywhere;
 
     background-color: var(--surface-raised);
     border: 1px solid var(--border-default);
@@ -30,7 +33,7 @@
     gap: var(--space-8);
 
     width: 100%;
-    padding-bottom: calc(var(--space-24) * 2);
+    padding: var(--acceso-relleno) var(--acceso-relleno) var(--space-24);
 
     text-align: center;
   }
@@ -44,14 +47,15 @@
   &__logotipo {
     display: block;
 
-    width: 4.375rem;
+    width: 3.75rem;
+    max-width: 100%;
     height: auto;
   }
 
   &__nombre {
 
     font-family: var(--font-primary);
-    font-size: var(--font-size-title);
+    font-size: var(--font-size-title-compact);
     font-weight: 700;
     line-height: 1.2;
 
@@ -70,6 +74,7 @@
 
   &__tarjeta {
     width: 100%;
+    padding: 0 var(--acceso-relleno) var(--acceso-relleno);
   }
 
   &__cabecera-formulario {
@@ -100,5 +105,24 @@
     line-height: 1.5;
 
     color: var(--text-primary);
+  }
+
+  @container acceso (min-width: 24rem) {
+    &__cabecera,
+    &__tarjeta {
+      --acceso-relleno: calc(var(--space-32) + var(--space-8));
+    }
+
+    &__cabecera {
+      padding-bottom: calc(var(--space-24) * 2);
+    }
+
+    &__logotipo {
+      width: 4.375rem;
+    }
+
+    &__nombre {
+      font-size: var(--font-size-title);
+    }
   }
 }
