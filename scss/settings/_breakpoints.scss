@@ -1,9 +1,8 @@
 @use "../tools/functions" as unidades;
 
 $breakpoints: (
-  "mobile": unidades.rem(360px),
-  "lateral-compacta": unidades.rem(380px),
-  "tablet": unidades.rem(728px),
+  "mobile": unidades.rem(425px),
+  "lateral-compacta": unidades.rem(425px),
   "resumen-escritorio": unidades.rem(768px),
   "desktop": unidades.rem(1024px)
 );
