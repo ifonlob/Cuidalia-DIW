@@ -1,10 +1,9 @@
 .lista-alertas {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: space-around;
   gap: var(--space-32);
-  list-style: none;
-  overflow-y: auto;
+  flex: 1;
 
   &__elemento {
     padding-bottom: var(--space-16);
