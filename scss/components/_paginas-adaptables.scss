@@ -1,0 +1,306 @@
+@use "sass:map";
+@use "../settings/breakpoints" as bp;
+@use "../tools" as tools;
+
+.resumen,
+.pagina-adaptable {
+  --resumen-margen: 1rem;
+  --resumen-separacion: 1rem;
+
+  @include tools.desde("lateral-compacta") {
+    --resumen-margen: clamp(1rem, 3.125vw, 1.5rem);
+    --resumen-separacion: clamp(1rem, 4.167vw, 2rem);
+  }
+
+  @media (width > #{map.get(bp.$breakpoints, "resumen-escritorio")}) {
+    --resumen-margen: var(--space-32);
+    --resumen-separacion: calc(var(--space-32) + var(--space-8));
+  }
+}
+
+.resumen__lateral,
+.resumen__lateral-completa {
+  display: none;
+}
+
+.resumen__cuerpo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.resumen__barra-superior {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--resumen-separacion);
+  padding: var(--resumen-margen);
+  background-color: var(--surface-card);
+  border-bottom: 1px solid var(--border-default);
+
+  .marca__imagen {
+    width: 3.75rem;
+  }
+
+  .marca__nombre {
+    font-size: var(--font-size-20);
+    font-weight: var(--font-weight-bold);
+  }
+
+  .buscador {
+    order: 1;
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+
+  .buscador__campo {
+    width: 100%;
+    min-height: 2.75rem;
+    background-color: var(--field-surface);
+  }
+}
+
+.resumen__notificaciones {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  color: var(--text-primary);
+}
+
+.resumen__navegacion-inferior {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  padding: var(--space-8) var(--resumen-margen);
+  background-color: var(--surface-card);
+  border-top: 1px solid var(--border-default);
+}
+
+.resumen__atajos {
+  display: flex;
+  align-items: stretch;
+  gap: var(--space-4);
+
+  > li {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+
+.resumen__atajo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  min-height: 4.75rem;
+  padding: var(--space-8) var(--space-4);
+  border-radius: var(--radius-minor);
+  color: var(--text-primary);
+  font-size: var(--font-size-12);
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+
+  &[aria-current="page"] {
+    color: var(--surface-on-card);
+    background-color: var(--action-secondary);
+    font-weight: var(--font-weight-semibold);
+  }
+}
+
+.resumen__opciones {
+  position: absolute;
+  right: var(--resumen-margen);
+  bottom: 100%;
+  left: var(--resumen-margen);
+  max-height: 50dvh;
+  overflow: auto;
+  padding: var(--space-8) var(--space-16);
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-minor);
+
+  a {
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+  }
+}
+
+@include tools.desde("lateral-compacta") {
+  .resumen__lateral {
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-self: flex-start;
+    flex: 0 0 6rem;
+    height: 100vh;
+    height: 100dvh;
+    overflow: auto;
+    gap: 3.5rem;
+    padding: var(--space-16);
+  }
+
+  .resumen__avatar-lateral {
+    align-self: center;
+    width: 3rem;
+    height: 3rem;
+  }
+
+  .resumen__barra-superior,
+  .resumen__navegacion-inferior {
+    display: none;
+  }
+}
+
+@media (#{map.get(bp.$breakpoints, "lateral-compacta")} <= width <= #{map.get(bp.$breakpoints, "resumen-escritorio")}) {
+  .resumen__lateral {
+    .menu-principal {
+      gap: var(--space-24);
+    }
+
+    .menu-principal__lista {
+      --menu-principal-separacion-lista: var(--space-4);
+      --menu-principal-relleno-lista: var(--space-16);
+    }
+
+    .menu-principal__lista--inferior {
+      --menu-principal-relleno-lista: 0;
+    }
+
+    .menu-principal__enlace {
+      justify-content: center;
+      min-height: 2.75rem;
+      padding: var(--space-8);
+    }
+
+    .menu-principal__texto {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+}
+
+@media (width > #{map.get(bp.$breakpoints, "resumen-escritorio")}) {
+  .resumen__lateral {
+    position: static;
+    align-self: stretch;
+    flex-basis: auto;
+    height: auto;
+    overflow: visible;
+    gap: var(--space-32);
+  }
+
+  .resumen__lateral-completa {
+    display: flex;
+  }
+
+  .resumen__avatar-lateral {
+    display: none;
+  }
+}
+
+.pagina-adaptable {
+  &__principal {
+    --zona-principal-separacion: var(--resumen-separacion);
+
+    container: pagina / inline-size;
+    min-width: 0;
+    padding: 0;
+  }
+
+  .contenido-principal,
+  .asignar-turno {
+    gap: var(--resumen-separacion);
+    padding: var(--resumen-margen);
+  }
+
+  .contenido-principal--ficha-usuario,
+  .asignar-turno {
+    width: 100%;
+  }
+
+  &__tabla {
+    max-width: 100%;
+    overflow-x: auto;
+
+    &:focus-visible {
+      @include tools.anillo-de-foco;
+    }
+  }
+
+  .ficha-usuario__resumen,
+  .ficha-usuario__datos,
+  .ficha-usuario__paneles {
+    gap: var(--resumen-separacion);
+  }
+
+  @container pagina (width < 38rem) {
+    .filtros-cuadrantes {
+      gap: var(--resumen-separacion);
+    }
+
+    .filtros-cuadrantes__etiqueta {
+      flex: 1 1 12rem;
+      min-width: 0;
+    }
+
+    .filtros-cuadrantes__boton {
+      width: 100%;
+    }
+
+    .encabezado-pagina--destacado {
+      --encabezado-pagina-relleno: var(--resumen-margen);
+
+      gap: var(--resumen-separacion);
+    }
+
+    .ficha-usuario__resumen,
+    .ficha-usuario__datos,
+    .ficha-usuario__paneles,
+    .tarjeta-usuario {
+      flex-direction: column;
+
+      > * {
+        width: 100%;
+      }
+    }
+
+    .detalle-turno {
+      flex-direction: column;
+
+      &__elemento {
+        width: 100%;
+        overflow-wrap: anywhere;
+      }
+    }
+  }
+
+  @media (width > #{map.get(bp.$breakpoints, "resumen-escritorio")}) {
+    &__principal:not(.zona-principal--detalle) {
+      padding: var(--zona-principal-relleno);
+    }
+  }
+
+  @container pagina (min-width: 48rem) {
+    .contenido-principal--ficha-usuario {
+      width: 95%;
+    }
+
+    .asignar-turno {
+      gap: calc(var(--space-32) * 2);
+      width: 84%;
+      padding: 0;
+    }
+  }
+}
