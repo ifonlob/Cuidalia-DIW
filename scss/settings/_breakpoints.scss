@@ -2,6 +2,8 @@
 
 $breakpoints: (
   "mobile": unidades.rem(360px),
-  "tablet": unidades.rem(768px),
+  "lateral-compacta": unidades.rem(380px),
+  "tablet": unidades.rem(728px),
+  "resumen-escritorio": unidades.rem(768px),
   "desktop": unidades.rem(1024px)
 );
