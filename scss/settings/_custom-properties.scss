@@ -4,9 +4,6 @@
 :root {
   color-scheme: light dark;
 
-  --font-primary: "IBM Plex Sans", sans-serif;
-  --font-primary-monospace: "IBM Plex Mono", monospace;
-
   @each $name, $value in t.$primitives {
     --#{$name}: #{$value};
   }
