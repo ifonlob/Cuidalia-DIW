@@ -161,3 +161,9 @@ Con esta distribución busco ofrecer a coordinación una visión general más cl
 **Herramienta:** ChatGPT.
 
 **Cómo usé la IA:** Me ayudó a sustituir la carga desde Google Fonts por archivos WOFF2 locales de IBM Plex Sans y Mono, declarados con `@font-face` en el parcial `_tipografia.scss`.
+
+## Diseño adaptable de Cuadrantes, Asignar turno y Ficha del usuario
+
+**Herramienta:** OpenCode (asistente de IA).
+
+**Cómo usé la IA:** Le pedí ayuda para implementar el diseño responsive en mi aplicación y como aplicar correctamente los @media container y usar los mixins
