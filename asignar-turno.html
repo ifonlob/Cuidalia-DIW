@@ -21,10 +21,17 @@
     <link rel="stylesheet" href="./css/main.css" />
   </head>
 
-  <body class="aplicacion">
+  <body class="aplicacion pagina-adaptable">
     <!-- BARRA LATERAL: Identidad, perfil y navegación principal -->
-    <aside class="barra-lateral">
-      <div class="barra-lateral__contenido-superior">
+    <aside class="barra-lateral resumen__lateral">
+      <img
+        class="perfil-lateral__imagen resumen__avatar-lateral"
+        src="./icons/coordinadoraImagen.png"
+        alt="Laura Martínez, coordinadora"
+        width="70"
+        height="70"
+      />
+      <section class="barra-lateral__contenido-superior resumen__lateral-completa">
         <header class="barra-lateral__cabecera">
           <a class="marca" href="index.html">
             <img
@@ -52,7 +59,11 @@
             <p class="perfil-lateral__rol">Coordinadora</p>
           </article>
 
-          <button class="perfil-lateral__boton" type="button" aria-label="Opciones del perfil de Laura Martínez">
+          <button
+            class="perfil-lateral__boton"
+            type="button"
+            aria-label="Opciones del perfil de Laura Martínez"
+          >
             <svg
               class="perfil-lateral__icono"
               xmlns="http://www.w3.org/2000/svg"
@@ -75,12 +86,18 @@
         <form class="buscador" action="#" method="get" role="search">
           <label class="buscador__etiqueta">
             <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
-            <input class="buscador__campo" type="search" name="busqueda" aria-label="Buscar" placeholder="Buscar" />
+            <input
+              class="buscador__campo"
+              type="search"
+              name="busqueda"
+              aria-label="Buscar"
+              placeholder="Buscar"
+            />
           </label>
         </form>
-      </div>
+      </section>
 
-      <nav class="menu-principal">
+      <nav class="menu-principal" aria-label="Navegación lateral">
         <ul class="menu-principal__lista">
           <li class="menu-principal__elemento">
             <a class="menu-principal__enlace" href="./index.html">
@@ -150,180 +167,247 @@
       </nav>
     </aside>
 
-    <main class="zona-principal zona-principal--detalle">
-      <header class="encabezado-pagina encabezado-pagina--destacado">
-        <span class="icono icono--calendario encabezado-pagina__icono" aria-hidden="true"></span>
-        <h1 class="encabezado-pagina__titulo">Asignar Turno</h1>
+    <section class="resumen__cuerpo">
+      <header class="resumen__barra-superior">
+        <a class="marca" href="./index.html">
+          <img
+            class="marca__imagen"
+            src="./icons/logotipo-cuidalia.svg"
+            alt=""
+            width="78"
+            height="63"
+          />
+          <span class="marca__nombre">CUIDALIA</span>
+        </a>
+        <form class="buscador" action="#" method="get" role="search">
+          <label class="buscador__etiqueta">
+            <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
+            <input
+              class="buscador__campo"
+              type="search"
+              name="busqueda"
+              aria-label="Buscar"
+              placeholder="Buscar"
+            />
+          </label>
+        </form>
+        <a class="resumen__notificaciones" href="./index.html#alertas" aria-label="Ver alertas">
+          <span class="icono icono--campana" aria-hidden="true"></span>
+        </a>
       </header>
 
-      <div class="asignar-turno">
-        <section class="usuario-seleccionado">
-          <h2 class="usuario-seleccionado__titulo">Usuario/a seleccionado/a</h2>
+      <main class="zona-principal zona-principal--detalle pagina-adaptable__principal">
+        <header class="encabezado-pagina encabezado-pagina--destacado">
+          <span class="icono icono--calendario encabezado-pagina__icono" aria-hidden="true"></span>
+          <h1 class="encabezado-pagina__titulo">Asignar Turno</h1>
+        </header>
 
-          <article class="tarjeta-usuario">
-            <header class="tarjeta-usuario__informacion">
-              <img
-                class="tarjeta-usuario__imagen"
-                src="./icons/mariaLopezUsuario.png"
-                alt="Fotografía de María López"
-                width="44"
-                height="44"
-              />
-              <div>
-                <h3 class="tarjeta-usuario__nombre">María López</h3>
-                <address class="tarjeta-usuario__direccion">Calle Las Flores 14</address>
-              </div>
-            </header>
+        <section class="asignar-turno">
+          <article class="usuario-seleccionado">
+            <h2 class="usuario-seleccionado__titulo">Usuario/a seleccionado/a</h2>
 
-            <a class="boton boton--secundario tarjeta-usuario__enlace" href="./ficha-usuario.html"
-              ><span>Ver ficha de María López</span></a
-            >
+            <article class="tarjeta-usuario">
+              <header class="tarjeta-usuario__informacion">
+                <img
+                  class="tarjeta-usuario__imagen"
+                  src="./icons/mariaLopezUsuario.png"
+                  alt="Fotografía de María López"
+                  width="44"
+                  height="44"
+                />
+                <div>
+                  <h3 class="tarjeta-usuario__nombre">María López</h3>
+                  <address class="tarjeta-usuario__direccion">Calle Las Flores 14</address>
+                </div>
+              </header>
+
+              <a class="boton boton--secundario tarjeta-usuario__enlace" href="./ficha-usuario.html"
+                ><span>Ver ficha de María López</span></a
+              >
+            </article>
           </article>
+
+          <article class="tarjeta-turno">
+            <h2 class="tarjeta-turno__titulo">Turno</h2>
+
+            <ul class="detalle-turno">
+              <li class="detalle-turno__elemento">
+                <span class="detalle-turno__descripcion">Fecha: </span>
+                <p class="detalle-turno__valor">
+                  <span
+                    class="icono icono--calendario detalle-turno__icono"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="detalle-turno__texto">
+                    <time datetime="2026-04-21">Lunes 21 de abril</time>
+                  </span>
+                </p>
+              </li>
+
+              <li class="detalle-turno__elemento">
+                <span class="detalle-turno__descripcion">Horario: </span>
+                <p class="detalle-turno__valor">
+                  <span class="icono icono--reloj detalle-turno__icono" aria-hidden="true"></span>
+                  <span class="detalle-turno__texto">
+                    <time datetime="2026-04-21T16:00">16:00</time> -
+                    <time datetime="2026-04-21T17:30">17:30</time>
+                  </span>
+                </p>
+              </li>
+
+              <li class="detalle-turno__elemento">
+                <span class="detalle-turno__descripcion">Tareas: </span>
+                <p class="detalle-turno__valor detalle-turno__valor--tareas">
+                  <span
+                    class="icono icono--domicilio detalle-turno__icono"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="detalle-turno__texto">Limpieza del baño</span>
+                </p>
+              </li>
+            </ul>
+          </article>
+
+          <section
+            class="asignar-turno__tabla pagina-adaptable__tabla"
+            aria-label="Trabajadores disponibles"
+          >
+            <table class="tabla-trabajadores">
+              <thead>
+                <tr>
+                  <th class="tabla-trabajadores__encabezado" scope="col">
+                    Trabajadores disponibles
+                  </th>
+                  <th
+                    class="tabla-trabajadores__encabezado tabla-trabajadores__encabezado--distancia"
+                    scope="col"
+                  >
+                    Distancia
+                  </th>
+                  <th
+                    class="tabla-trabajadores__encabezado tabla-trabajadores__encabezado--accion"
+                    scope="col"
+                  >
+                    <span>Acción</span>
+                  </th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr class="tabla-trabajadores__fila">
+                  <th class="tabla-trabajadores__trabajador" scope="row">
+                    <span class="tabla-trabajadores__identidad">
+                      <img
+                        class="tabla-trabajadores__imagen"
+                        src="./icons/anaTorresTrabajador.png"
+                        alt="Fotografía de Ana Torres"
+                        width="34"
+                        height="34"
+                      />
+                      <span class="tabla-trabajadores__nombre">Ana Torres</span>
+                    </span>
+                  </th>
+                  <td class="tabla-trabajadores__distancia">
+                    <data class="tabla-trabajadores__valor-distancia" value="800">800 m</data>
+                  </td>
+                  <td class="tabla-trabajadores__accion">
+                    <button class="boton boton--primario tabla-trabajadores__boton" type="button">
+                      ASIGNAR
+                    </button>
+                  </td>
+                </tr>
+
+                <tr class="tabla-trabajadores__fila">
+                  <th class="tabla-trabajadores__trabajador" scope="row">
+                    <span class="tabla-trabajadores__identidad">
+                      <img
+                        class="tabla-trabajadores__imagen"
+                        src="./icons/luisPerezTrabajador.png"
+                        alt="Fotografía de Luis Pérez"
+                        width="34"
+                        height="34"
+                      />
+                      <span class="tabla-trabajadores__nombre">Luis Pérez</span>
+                    </span>
+                  </th>
+                  <td class="tabla-trabajadores__distancia">
+                    <data class="tabla-trabajadores__valor-distancia" value="1200">1.2 km</data>
+                  </td>
+                  <td class="tabla-trabajadores__accion">
+                    <button class="boton boton--primario tabla-trabajadores__boton" type="button">
+                      ASIGNAR
+                    </button>
+                  </td>
+                </tr>
+
+                <tr class="tabla-trabajadores__fila">
+                  <th class="tabla-trabajadores__trabajador" scope="row">
+                    <span class="tabla-trabajadores__identidad">
+                      <img
+                        class="tabla-trabajadores__imagen"
+                        src="./icons/felipeGomezTrabajador.png"
+                        alt="Fotografía de Felipe Gómez"
+                        width="34"
+                        height="34"
+                      />
+                      <span class="tabla-trabajadores__nombre">Felipe Gómez</span>
+                    </span>
+                  </th>
+                  <td class="tabla-trabajadores__distancia">
+                    <data class="tabla-trabajadores__valor-distancia" value="2300">2.3 km</data>
+                  </td>
+                  <td class="tabla-trabajadores__accion">
+                    <button class="boton boton--primario tabla-trabajadores__boton" type="button">
+                      ASIGNAR
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+          <a
+            class="boton boton--secundario boton--compacto boton--accion asignar-turno__cancelar"
+            href="./cuadrantes.html"
+          >
+            Cancelar
+          </a>
         </section>
+      </main>
 
-        <section class="tarjeta-turno">
-          <h2 class="tarjeta-turno__titulo">Turno</h2>
-
-          <ul class="detalle-turno">
-            <li class="detalle-turno__elemento">
-              <span class="detalle-turno__descripcion">Fecha: </span>
-              <p class="detalle-turno__valor">
-                <span class="icono icono--calendario detalle-turno__icono" aria-hidden="true"></span>
-                <span class="detalle-turno__texto">
-                  <time datetime="2026-04-21">Lunes 21 de abril</time>
-                </span>
-              </p>
-            </li>
-
-            <li class="detalle-turno__elemento">
-              <span class="detalle-turno__descripcion">Horario: </span>
-              <p class="detalle-turno__valor">
-                <span class="icono icono--reloj detalle-turno__icono" aria-hidden="true"></span>
-                <span class="detalle-turno__texto">
-                  <time datetime="2026-04-21T16:00">16:00</time> -
-                  <time datetime="2026-04-21T17:30">17:30</time>
-                </span>
-              </p>
-            </li>
-
-            <li class="detalle-turno__elemento">
-              <span class="detalle-turno__descripcion">Tareas: </span>
-              <p class="detalle-turno__valor detalle-turno__valor--tareas">
-                <span class="icono icono--domicilio detalle-turno__icono" aria-hidden="true"></span>
-                <span class="detalle-turno__texto">Limpieza del baño</span>
-              </p>
-            </li>
-          </ul>
-        </section>
-
-        <div class="asignar-turno__tabla">
-          <table class="tabla-trabajadores">
-            <thead>
-              <tr>
-                <th class="tabla-trabajadores__encabezado" scope="col">Trabajadores disponibles</th>
-                <th
-                  class="tabla-trabajadores__encabezado tabla-trabajadores__encabezado--distancia"
-                  scope="col"
-                >
-                  Distancia
-                </th>
-                <th
-                  class="tabla-trabajadores__encabezado tabla-trabajadores__encabezado--accion"
-                  scope="col"
-                >
-                  <span>Acción</span>
-                </th>
-              </tr>
-            </thead>
-
-            <tbody>
-              <tr class="tabla-trabajadores__fila">
-                <th class="tabla-trabajadores__trabajador" scope="row">
-                  <span class="tabla-trabajadores__identidad">
-                    <img
-                      class="tabla-trabajadores__imagen"
-                      src="./icons/anaTorresTrabajador.png"
-                      alt="Fotografía de Ana Torres"
-                      width="34"
-                      height="34"
-                    />
-                    <span class="tabla-trabajadores__nombre">Ana Torres</span>
-                  </span>
-                </th>
-                <td class="tabla-trabajadores__distancia">
-                  <data class="tabla-trabajadores__valor-distancia" value="800">800 m</data>
-                </td>
-                <td class="tabla-trabajadores__accion">
-                  <button
-                    class="boton boton--primario tabla-trabajadores__boton"
-                    type="button"
-                  >
-                    ASIGNAR
-                  </button>
-                </td>
-              </tr>
-
-              <tr class="tabla-trabajadores__fila">
-                <th class="tabla-trabajadores__trabajador" scope="row">
-                  <span class="tabla-trabajadores__identidad">
-                    <img
-                      class="tabla-trabajadores__imagen"
-                      src="./icons/luisPerezTrabajador.png"
-                      alt="Fotografía de Luis Pérez"
-                      width="34"
-                      height="34"
-                    />
-                    <span class="tabla-trabajadores__nombre">Luis Pérez</span>
-                  </span>
-                </th>
-                <td class="tabla-trabajadores__distancia">
-                  <data class="tabla-trabajadores__valor-distancia" value="1200">1.2 km</data>
-                </td>
-                <td class="tabla-trabajadores__accion">
-                  <button
-                    class="boton boton--primario tabla-trabajadores__boton"
-                    type="button"
-                  >
-                    ASIGNAR
-                  </button>
-                </td>
-              </tr>
-
-              <tr class="tabla-trabajadores__fila">
-                <th class="tabla-trabajadores__trabajador" scope="row">
-                  <span class="tabla-trabajadores__identidad">
-                    <img
-                      class="tabla-trabajadores__imagen"
-                      src="./icons/felipeGomezTrabajador.png"
-                      alt="Fotografía de Felipe Gómez"
-                      width="34"
-                      height="34"
-                    />
-                    <span class="tabla-trabajadores__nombre">Felipe Gómez</span>
-                  </span>
-                </th>
-                <td class="tabla-trabajadores__distancia">
-                  <data class="tabla-trabajadores__valor-distancia" value="2300">2.3 km</data>
-                </td>
-                <td class="tabla-trabajadores__accion">
-                  <button
-                    class="boton boton--primario tabla-trabajadores__boton"
-                    type="button"
-                  >
-                    ASIGNAR
-                  </button>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <a
-          class="boton boton--secundario boton--compacto boton--accion asignar-turno__cancelar"
-          href="./cuadrantes.html"
-        >
-          Cancelar
-        </a>
-      </div>
-    </main>
+      <nav class="resumen__navegacion-inferior" aria-label="Navegación inferior">
+        <ul class="resumen__atajos">
+          <li>
+            <a class="resumen__atajo" href="./index.html">
+              <span class="icono icono--inicio" aria-hidden="true"></span>
+              Inicio
+            </a>
+          </li>
+          <li>
+            <a class="resumen__atajo" href="./cuadrantes.html">
+              <span class="icono icono--cuadrantes" aria-hidden="true"></span>
+              Cuadrantes
+            </a>
+          </li>
+          <li>
+            <a class="resumen__atajo" href="./ficha-usuario.html">
+              <span class="icono icono--usuarios" aria-hidden="true"></span>
+              Usuarios
+            </a>
+          </li>
+          <li>
+            <details class="resumen__mas">
+              <summary class="resumen__atajo">
+                <span class="icono icono--ajustes" aria-hidden="true"></span>
+                Más
+              </summary>
+              <ul class="resumen__opciones">
+                <li><a href="./index.html#alertas">Ver alertas</a></li>
+                <li><a href="./login.html">Ir a la pantalla de acceso</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </nav>
+    </section>
   </body>
 </html>
