@@ -32,9 +32,9 @@
           <nav class="menu-principal">
             <ul class="menu-principal__lista">
               <li>
-                <a class="menu-principal__enlace" href="#" aria-current="page">
+                <a class="menu-principal__enlace" href="./componentes.html" aria-current="page">
                   <span class="icono icono--reportes" aria-hidden="true"></span>
-                  <span class="menu-principal__texto">Reportes (Actual)</span>
+                  <span class="menu-principal__texto">Componentes</span>
                 </a>
               </li>
               <li>
@@ -136,6 +136,115 @@
           </fieldset>
         </section>
       </div>
+
+      <section class="panel-turnos">
+        <h2 class="panel-turnos__titulo">Navegación adaptable</h2>
+        <section class="muestrario__variante">
+          <h3>Cabecera móvil</h3>
+          <header class="resumen__barra-superior">
+            <a class="marca" href="./index.html">
+              <img
+                class="marca__imagen"
+                src="./icons/logotipo-cuidalia.svg"
+                alt=""
+                width="78"
+                height="63"
+              />
+              <span class="marca__nombre">CUIDALIA</span>
+            </a>
+            <label class="buscador">
+              <span class="buscador__etiqueta">
+                <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
+                <input
+                  class="buscador__campo"
+                  type="search"
+                  aria-label="Buscar en la muestra de cabecera"
+                  placeholder="Buscar"
+                />
+              </span>
+            </label>
+            <a class="resumen__notificaciones" href="./index.html#alertas" aria-label="Ver alertas">
+              <span class="icono icono--campana" aria-hidden="true"></span>
+            </a>
+          </header>
+        </section>
+
+        <section class="muestrario__variante">
+          <h3>Barra lateral compacta</h3>
+          <aside class="barra-lateral resumen__lateral resumen__lateral--compacta">
+            <img
+              class="perfil-lateral__imagen resumen__avatar-lateral"
+              src="./icons/coordinadoraImagen.png"
+              alt="Laura Martínez, coordinadora"
+              width="70"
+              height="70"
+              loading="lazy"
+            />
+            <nav class="menu-principal" aria-label="Muestra de navegación lateral compacta">
+              <ul class="menu-principal__lista">
+                <li>
+                  <a class="menu-principal__enlace" href="./componentes.html" aria-current="page">
+                    <span class="icono icono--reportes" aria-hidden="true"></span>
+                    <span class="menu-principal__texto">Componentes</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="menu-principal__enlace" href="./cuadrantes.html">
+                    <span class="icono icono--cuadrantes" aria-hidden="true"></span>
+                    <span class="menu-principal__texto">Cuadrantes</span>
+                  </a>
+                </li>
+              </ul>
+              <ul class="menu-principal__lista menu-principal__lista--inferior">
+                <li>
+                  <span class="menu-principal__enlace" role="link" aria-disabled="true">
+                    <span class="icono icono--ajustes" aria-hidden="true"></span>
+                    <span class="menu-principal__texto">Ajustes</span>
+                  </span>
+                </li>
+              </ul>
+            </nav>
+          </aside>
+        </section>
+
+        <section class="muestrario__variante">
+          <h3>Navegación inferior</h3>
+          <nav class="resumen__navegacion-inferior" aria-label="Muestra de navegación inferior">
+            <ul class="resumen__atajos">
+              <li>
+                <a class="resumen__atajo" href="./componentes.html" aria-current="page">
+                  <span class="icono icono--inicio" aria-hidden="true"></span>
+                  Catálogo
+                </a>
+              </li>
+              <li>
+                <a class="resumen__atajo" href="./cuadrantes.html">
+                  <span class="icono icono--cuadrantes" aria-hidden="true"></span>
+                  Cuadrantes
+                </a>
+              </li>
+              <li>
+                <a class="resumen__atajo" href="./ficha-usuario.html">
+                  <span class="icono icono--usuarios" aria-hidden="true"></span>
+                  Usuarios
+                </a>
+              </li>
+              <li>
+                <details class="resumen__mas">
+                  <summary class="resumen__atajo">
+                    <span class="icono icono--ajustes" aria-hidden="true"></span>
+                    Más
+                  </summary>
+                  <ul class="resumen__opciones">
+                    <li><a href="./index.html#alertas">Ver alertas</a></li>
+                    <li><a href="./login.html">Ir a la pantalla de acceso</a></li>
+                  </ul>
+                </details>
+              </li>
+            </ul>
+          </nav>
+        </section>
+      </section>
 
       <section class="indicadores">
         <h2>Indicadores</h2>
