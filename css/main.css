@@ -1064,6 +1064,13 @@
     box-shadow: none;
     cursor: not-allowed;
   }
+  .campo-formulario__error {
+    color: var(--status-error);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-12);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.4;
+  }
   .boton {
     --boton-fondo: var(--surface-card);
     --boton-texto: var(--surface-on-card);
