@@ -80,6 +80,18 @@ $motion: (
   "motion-check": 150ms
 );
 
+$interaction: (
+  "focus-width": 0.125rem,
+  "focus-offset": 0.125rem,
+  "focus-offset-tight": 0.0625rem,
+  "focus-offset-loose": 0.1875rem,
+  "opacity-disabled": 0.6,
+  "opacity-hover": 0.7,
+  "opacity-hover-subtle": 0.9,
+  "hover-tint": 8%,
+  "hover-scale": 1.015,
+  "disabled-border-strength": 50%
+);
 
 $spacing: (
   "space-4": 0.15625rem,
