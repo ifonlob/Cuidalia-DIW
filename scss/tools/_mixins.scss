@@ -2,17 +2,17 @@
 @use "sass:map";
 @use "../settings/breakpoints" as bp;
 
-@mixin anillo-de-foco($color: var(--action-primary)) {
-  outline: 2px solid $color;
-  outline-offset: 2px;
+@mixin anillo-de-foco($color: var(--action-primary), $offset: var(--focus-offset)) {
+  outline: var(--focus-width) solid $color;
+  outline-offset: $offset;
 }
 
 @mixin realce-al-pasar-el-puntero($transiciones...) {
   transition: list.append($transiciones, transform var(--motion-hover) ease-in-out, $separator: comma);
 
   @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-    &:hover:not(:disabled) {
-      transform: scale(1.015);
+    &:hover:not(:disabled, [aria-disabled="true"]) {
+      transform: scale(var(--hover-scale));
     }
   }
 }
