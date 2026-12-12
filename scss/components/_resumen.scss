@@ -101,34 +101,34 @@
         padding: calc(var(--space-32) + var(--space-8));
       }
     }
-  }
 
-  @container resumen (min-width: 40rem) {
-    .paneles-resumen > * {
-      flex-basis: calc((100% - var(--resumen-separacion)) / 2);
-    }
-  }
-
-  @container resumen (40rem <= width < 54rem) {
-    .paneles-resumen > * {
-      gap: var(--space-16);
+    @container resumen (min-width: 40rem) {
+      .paneles-resumen > * {
+        flex-basis: calc((100% - var(--resumen-separacion)) / 2);
+      }
     }
 
-    .lista-alertas {
-      gap: var(--space-8);
-    }
+    @container resumen (40rem <= width < 54rem) {
+      .paneles-resumen > * {
+        gap: var(--space-16);
+      }
 
-    .lista-alertas__elemento,
-    .lista-turnos__elemento {
-      padding-block: var(--space-8);
-    }
+      .lista-alertas {
+        gap: var(--space-8);
+      }
 
-    .alerta__grupo {
-      gap: var(--space-12);
-    }
+      .lista-alertas__elemento,
+      .lista-turnos__elemento {
+        padding-block: var(--space-8);
+      }
 
-    .panel-alertas {
-      min-height: 0;
+      .alerta__grupo {
+        gap: var(--space-12);
+      }
+
+      .panel-alertas {
+        min-height: 0;
+      }
     }
   }
 

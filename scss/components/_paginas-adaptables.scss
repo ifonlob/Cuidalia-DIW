@@ -295,6 +295,18 @@
     }
   }
 
+  @media (width <= #{map.get(bp.$breakpoints, "resumen-escritorio")}) {
+    .ficha-usuario__resumen,
+    .ficha-usuario__datos,
+    .ficha-usuario__paneles {
+      flex-direction: column;
+
+      > * {
+        width: 100%;
+      }
+    }
+  }
+
   @media (width > #{map.get(bp.$breakpoints, "resumen-escritorio")}) {
     &__principal:not(.zona-principal--detalle) {
       padding: var(--zona-principal-relleno);
