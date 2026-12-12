@@ -167,3 +167,15 @@ Con esta distribución busco ofrecer a coordinación una visión general más cl
 **Herramienta:** OpenCode (asistente de IA).
 
 **Cómo usé la IA:** Le pedí ayuda para implementar el diseño responsive en mi aplicación y como aplicar correctamente los @media container y usar los mixins
+
+## Escala tipográfica
+
+**Herramienta:** OpenCode (asistente de IA).
+
+**Cómo usé la IA:** Se aplicó la escala de `_tipografia.scss` a los tamaños de texto, incluidos los títulos fluidos, y se retiraron las referencias a Google Fonts. El catálogo reutiliza los componentes de cabecera móvil, barra lateral compacta y navegación inferior.
+
+## Estados de interacción
+
+**Herramienta:** OpenCode (asistente de IA).
+
+**Cómo usé la IA:** Añadí un estado visual para las casillas deshabilitadas y centralicé en tokens el grosor y la separación del anillo de foco, las opacidades y el realce al pasar el puntero, creando también el mapa $interaction para valores visuales de los estados de interacción.

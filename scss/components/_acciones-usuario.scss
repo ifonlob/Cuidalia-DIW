@@ -32,6 +32,9 @@
   }
 
   &__enlace {
+    --acciones-enlace-opacidad-hover: var(--opacity-hover-subtle);
+    --acciones-enlace-opacidad-desactivado: var(--opacity-disabled);
+
     display: flex;
     align-items: center;
     gap: var(--space-12);
@@ -53,13 +56,17 @@
     box-shadow: 0 0.125rem 0.25rem rgb(0 0 0 / 12%);
     @include tools.realce-al-pasar-el-puntero(opacity var(--motion-color) ease);
 
-    &:hover {
-      opacity: 0.9;
+    &:hover:not([aria-disabled="true"]) {
+      opacity: var(--acciones-enlace-opacidad-hover);
     }
 
     &:focus-visible {
-      outline: 2px solid var(--border-accent);
-      outline-offset: 3px;
+      @include tools.anillo-de-foco(var(--border-accent), var(--focus-offset-loose));
+    }
+
+    &[aria-disabled="true"] {
+      opacity: var(--acciones-enlace-opacidad-desactivado);
+      cursor: not-allowed;
     }
   }
 
