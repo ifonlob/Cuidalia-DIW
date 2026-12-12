@@ -37,9 +37,17 @@
   --resumen-margen: 1rem;
   --resumen-separacion: 1rem;
 
+  flex-direction: column;
+
+  > main {
+    min-width: 0;
+  }
+
   @include tools.desde("lateral-compacta") {
     --resumen-margen: clamp(1rem, 3.125vw, 1.5rem);
     --resumen-separacion: clamp(1rem, 4.167vw, 2rem);
+
+    flex-direction: row;
   }
 
   @media (width > #{map.get(bp.$breakpoints, "resumen-escritorio")}) {
@@ -61,13 +69,6 @@
   align-self: center;
   width: 3rem;
   height: 3rem;
-}
-
-.resumen__cuerpo {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  min-width: 0;
 }
 
 .resumen__barra-superior {
@@ -108,7 +109,7 @@
   justify-content: center;
   min-width: 2.75rem;
   min-height: 2.75rem;
-  color: var(--text-primary);
+  color: var(--status-warning);
 }
 
 .resumen__navegacion-inferior {
