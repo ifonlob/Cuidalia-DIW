@@ -21,10 +21,16 @@
     color: var(--text-primary);
   }
 
+  &__entrada {
+    position: relative;
+    display: block;
+  }
+
   &__icono {
     position: absolute;
-    bottom: var(--space-12);
+    top: 50%;
     left: var(--space-12);
+    transform: translateY(-50%);
 
     z-index: 1;
 
