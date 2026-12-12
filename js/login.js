@@ -31,15 +31,17 @@
 
     campoUsuario.setCustomValidity(mensaje);
     mostrarError(errorUsuario, mensaje);
+    return !mensaje;
   };
 
   const comprobarContrasena = () => {
-    if (!campoContrasena) return;
+    if (!campoContrasena) return true;
 
     const mensaje = campoContrasena.value.trim() ? "" : "Completa la contraseña.";
 
     campoContrasena.setCustomValidity(mensaje);
     mostrarError(errorContrasena, mensaje);
+    return !mensaje;
   };
 
   campoUsuario.addEventListener("input", comprobarUsuario);
@@ -49,10 +51,18 @@
 
   formulario.addEventListener("submit", (evento) => {
     evento.preventDefault();
-    comprobarUsuario();
-    comprobarContrasena();
 
-    if (!formulario.reportValidity()) return;
+    const usuarioValido = comprobarUsuario();
+    const contrasenaValida = comprobarContrasena();
+
+    if (!usuarioValido) {
+      campoUsuario.focus();
+      return;
+    }
+    if (!contrasenaValida) {
+      campoContrasena?.focus();
+      return;
+    }
 
     window.location.href = "./index.html";
   });
