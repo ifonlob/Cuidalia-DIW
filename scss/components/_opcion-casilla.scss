@@ -1,11 +1,19 @@
+@use "../tools" as tools;
 
 .opcion-casilla {
+  --casilla-opacidad-desactivada: var(--opacity-disabled);
+  --casilla-fondo-desactivado: var(--surface-page);
+
   display: inline-flex;
   align-items: center;
 
   gap: var(--space-12);
 
   cursor: pointer;
+
+  &:has(> .opcion-casilla__control:disabled) {
+    cursor: not-allowed;
+  }
 
   &__control {
     appearance: none;
@@ -42,8 +50,16 @@
     }
 
     &:focus-visible {
-      outline: 2px solid var(--action-primary);
-      outline-offset: 2px;
+      @include tools.anillo-de-foco;
+    }
+
+    &:disabled {
+      opacity: var(--casilla-opacidad-desactivada);
+      cursor: not-allowed;
+    }
+
+    &:disabled:not(:checked) {
+      background-color: var(--casilla-fondo-desactivado);
     }
   }
 

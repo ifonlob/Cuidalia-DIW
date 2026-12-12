@@ -33,6 +33,8 @@
   }
 
   &__boton {
+    --perfil-lateral-boton-opacidad-hover: var(--opacity-hover);
+
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -44,8 +46,8 @@
     cursor: pointer;
     @include tools.realce-al-pasar-el-puntero(opacity var(--motion-color) ease);
 
-    &:hover {
-      opacity: 0.7;
+    &:hover:not(:disabled, [aria-disabled="true"]) {
+      opacity: var(--perfil-lateral-boton-opacidad-hover);
     }
   }
 

@@ -29,6 +29,7 @@
   &__enlace {
     --menu-principal-fondo-enlace: transparent;
     --menu-principal-borde-enlace: transparent;
+    --menu-principal-opacidad-desactivado: var(--opacity-disabled);
 
     display: flex;
     align-items: center;
@@ -45,6 +46,11 @@
     &[aria-current="page"] {
       --menu-principal-fondo-enlace: var(--accent-decorative);
       --menu-principal-borde-enlace: var(--border-accent);
+    }
+
+    &[aria-disabled="true"] {
+      opacity: var(--menu-principal-opacidad-desactivado);
+      cursor: not-allowed;
     }
   }
 

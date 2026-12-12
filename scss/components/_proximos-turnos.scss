@@ -51,8 +51,7 @@
     }
 
     &:focus-visible {
-      outline: 2px solid var(--border-accent);
-      outline-offset: 3px;
+      @include tools.anillo-de-foco(var(--border-accent), var(--focus-offset-loose));
     }
   }
 

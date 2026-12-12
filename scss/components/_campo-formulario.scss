@@ -1,3 +1,5 @@
+@use "../tools" as tools;
+
 .campo-formulario {
   position: relative;
 
@@ -35,6 +37,15 @@
   }
 
   &__control {
+    --campo-foco: var(--action-primary);
+    --campo-error: var(--status-error);
+    --campo-fondo-desactivado: var(--surface-page);
+    --campo-borde-desactivado: color-mix(
+      in srgb,
+      var(--border-default) var(--disabled-border-strength),
+      transparent
+    );
+
     width: 100%;
     height: 1.875rem;
 
@@ -59,19 +70,18 @@
     }
 
     &:focus {
-      border-color: var(--action-primary);
-      outline: 2px solid var(--action-primary);
-      outline-offset: 1px;
+      border-color: var(--campo-foco);
+      @include tools.anillo-de-foco(var(--campo-foco), var(--focus-offset-tight));
     }
 
     &:invalid:not(:placeholder-shown) {
-      border-color: var(--status-error);
-      outline-color: var(--status-error);
+      border-color: var(--campo-error);
+      outline-color: var(--campo-error);
     }
 
     &:disabled {
-      background-color: var(--surface-page);
-      border-color: color-mix(in srgb, var(--border-default) 50%, transparent);
+      background-color: var(--campo-fondo-desactivado);
+      border-color: var(--campo-borde-desactivado);
       box-shadow: none;
       cursor: not-allowed;
     }
