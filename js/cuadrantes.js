@@ -1,7 +1,5 @@
 import { inicializarBuscadores, normalizarTexto } from "./comun.js";
 
-const CLAVE_ASIGNACION = "cuidalia-asignacion-simulada";
-
 const convertirEnIdentificador = (texto) =>
   normalizarTexto(texto)
     .replace(/[^a-z0-9]+/g, "-")
@@ -12,22 +10,6 @@ export const inicializarCuadrantes = () => {
   const selectorTrabajador = document.querySelector('[name="trabajador"]');
   const selectorUsuaria = document.querySelector('[name="usuario"]');
   const mensaje = document.querySelector("[data-mensaje-cuadrantes]");
-  const avisoAsignacion = document.querySelector("[data-asignacion-simulada]");
-
-  try {
-    const asignacion = JSON.parse(sessionStorage.getItem(CLAVE_ASIGNACION));
-
-    if (asignacion?.trabajador && asignacion?.usuaria && avisoAsignacion) {
-      avisoAsignacion.textContent =
-        `Asignación simulada registrada: ${asignacion.trabajador} atenderá a ${asignacion.usuaria}` +
-        (asignacion.fecha ? ` el ${asignacion.fecha}` : "") +
-        ". El cuadrante no se ha actualizado.";
-      avisoAsignacion.hidden = false;
-    }
-    sessionStorage.removeItem(CLAVE_ASIGNACION);
-  } catch {
-    sessionStorage.removeItem(CLAVE_ASIGNACION);
-  }
 
   const filas = [...document.querySelectorAll(".tabla-cuadrantes tbody tr")].map(
     (fila) => {
