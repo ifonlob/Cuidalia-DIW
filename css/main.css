@@ -1358,8 +1358,9 @@
     width: 84%;
   }
   .asignar-turno__acciones {
-    display: flex;
+    display: inline-flex;
     flex-wrap: wrap;
+    align-self: flex-end;
     justify-content: flex-end;
     gap: var(--space-16);
   }
