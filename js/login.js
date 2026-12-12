@@ -1,4 +1,5 @@
-export const inicializarAcceso = () => {
+(() => {
+  const inicializarAcceso = () => {
   const formulario = document.querySelector("#formulario-login");
   const campoUsuario = formulario?.querySelector('[name="usuario"]');
   const campoContrasena = formulario?.querySelector('[name="contrasena"]');
@@ -51,8 +52,11 @@ export const inicializarAcceso = () => {
 
     clearTimeout(temporizadorAviso);
     avisoCredenciales.hidden = false;
-    temporizadorAviso = setTimeout(() => {
-      avisoCredenciales.hidden = true;
-    }, 3000);
-  });
-};
+      temporizadorAviso = setTimeout(() => {
+        avisoCredenciales.hidden = true;
+      }, 3000);
+    });
+  };
+
+  inicializarAcceso();
+})();
