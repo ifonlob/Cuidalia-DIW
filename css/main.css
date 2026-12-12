@@ -1287,6 +1287,11 @@
   }
   .tabla-cuadrantes__vacio {
     display: flex;
+  }
+  .tabla-cuadrantes__vacio[hidden] {
+    display: none;
+  }
+  .tabla-cuadrantes__vacio {
     align-items: center;
     justify-content: center;
     min-height: 5rem;

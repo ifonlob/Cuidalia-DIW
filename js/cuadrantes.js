@@ -34,16 +34,29 @@ export const inicializarCuadrantes = () => {
       const nombreTrabajador =
         fila.querySelector(".tabla-cuadrantes__nombre")?.textContent.trim() || "";
       const trabajador = convertirEnIdentificador(nombreTrabajador);
-      const tarjetas = [...fila.querySelectorAll(".tarjeta-asignacion")].map((tarjeta) => {
-        const nombreUsuaria =
-          tarjeta.querySelector(".tarjeta-asignacion__nombre")?.textContent.trim() || "";
+      const celdas = [...fila.querySelectorAll(":scope > td")].map((celda) => {
+        const tarjeta = celda.querySelector(".tarjeta-asignacion");
+        let vacio = celda.querySelector(".tabla-cuadrantes__vacio");
 
-        tarjeta.dataset.trabajador = trabajador;
-        tarjeta.dataset.usuaria = convertirEnIdentificador(nombreUsuaria);
-        return tarjeta;
+        if (!vacio) {
+          vacio = document.createElement("p");
+          vacio.className = "tabla-cuadrantes__vacio";
+          vacio.textContent = "Sin datos";
+          celda.append(vacio);
+        }
+
+        if (tarjeta) {
+          const nombreUsuaria =
+            tarjeta.querySelector(".tarjeta-asignacion__nombre")?.textContent.trim() || "";
+
+          tarjeta.dataset.trabajador = trabajador;
+          tarjeta.dataset.usuaria = convertirEnIdentificador(nombreUsuaria);
+        }
+
+        return { tarjeta, vacio };
       });
 
-      return { fila, trabajador, nombreTrabajador, tarjetas };
+      return { trabajador, nombreTrabajador, celdas };
     },
   );
 
@@ -55,12 +68,16 @@ export const inicializarCuadrantes = () => {
     const usuariaSeleccionada = selectorUsuaria?.value || "todos";
     let asignacionesVisibles = 0;
 
-    filas.forEach(({ fila, trabajador, nombreTrabajador, tarjetas }) => {
+    filas.forEach(({ trabajador, nombreTrabajador, celdas }) => {
       const coincideTrabajador =
         trabajadorSeleccionado === "todos" || trabajadorSeleccionado === trabajador;
-      let filaVisible = false;
 
-      tarjetas.forEach((tarjeta) => {
+      celdas.forEach(({ tarjeta, vacio }) => {
+        if (!tarjeta) {
+          vacio.hidden = false;
+          return;
+        }
+
         const coincideUsuaria =
           usuariaSeleccionada === "todos" || usuariaSeleccionada === tarjeta.dataset.usuaria;
         const coincideTexto =
@@ -72,15 +89,9 @@ export const inicializarCuadrantes = () => {
           esSemanaActual && coincideTrabajador && coincideUsuaria && coincideTexto;
 
         tarjeta.hidden = !visible;
-        if (visible) {
-          filaVisible = true;
-          asignacionesVisibles += 1;
-        }
+        vacio.hidden = visible;
+        if (visible) asignacionesVisibles += 1;
       });
-
-      fila.hidden = esSemanaActual
-        ? !coincideTrabajador || !filaVisible
-        : !coincideTrabajador;
     });
 
     if (mensaje) {

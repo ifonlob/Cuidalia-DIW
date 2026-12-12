@@ -97,6 +97,10 @@ $ancho-minimo: 48.75rem;
 
   &__vacio {
     display: flex;
+
+    &[hidden] {
+      display: none;
+    }
     align-items: center;
     justify-content: center;
 
