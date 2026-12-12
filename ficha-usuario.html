@@ -144,280 +144,278 @@
         </ul>
       </nav>
     </aside>
-    <section class="resumen__cuerpo">
-      <header class="resumen__barra-superior">
-        <a class="marca" href="./index.html">
-          <img
-            class="marca__imagen"
-            src="./icons/logotipo-cuidalia.svg"
-            alt=""
-            width="78"
-            height="63"
+    <header class="resumen__barra-superior">
+      <a class="marca" href="./index.html">
+        <img
+          class="marca__imagen"
+          src="./icons/logotipo-cuidalia.svg"
+          alt=""
+          width="78"
+          height="63"
+        />
+        <span class="marca__nombre">CUIDALIA</span>
+      </a>
+      <form class="buscador" action="#" method="get" role="search">
+        <label class="buscador__etiqueta">
+          <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
+          <input
+            class="buscador__campo"
+            type="search"
+            name="busqueda"
+            aria-label="Buscar"
+            placeholder="Buscar"
           />
-          <span class="marca__nombre">CUIDALIA</span>
-        </a>
-        <form class="buscador" action="#" method="get" role="search">
-          <label class="buscador__etiqueta">
-            <span class="icono icono--lupa buscador__icono" aria-hidden="true"></span>
-            <input
-              class="buscador__campo"
-              type="search"
-              name="busqueda"
-              aria-label="Buscar"
-              placeholder="Buscar"
-            />
-          </label>
-        </form>
-        <a class="resumen__notificaciones" href="./index.html#alertas" aria-label="Ver alertas">
-          <span class="icono icono--campana" aria-hidden="true"></span>
-        </a>
+        </label>
+      </form>
+      <a class="resumen__notificaciones" href="./index.html#alertas" aria-label="Ver alertas">
+        <span class="icono icono--campana" aria-hidden="true"></span>
+      </a>
+    </header>
+
+    <main class="zona-principal zona-principal--detalle pagina-adaptable__principal">
+      <!-- ENCABEZADO DE LA FICHA -->
+      <header class="encabezado-pagina encabezado-pagina--destacado">
+        <span class="encabezado-pagina__icono icono icono--calendario" aria-hidden="true"></span>
+
+        <h1 class="encabezado-pagina__titulo">Ficha del usuario</h1>
       </header>
+      <section class="contenido-principal contenido-principal--ficha-usuario">
+        <!-- RESUMEN DEL USUARIO Y TRABAJADOR ASIGNADO -->
+        <article class="ficha-usuario__resumen">
+          <article class="tarjeta-usuario-ficha">
+            <img
+              class="tarjeta-usuario-ficha__imagen"
+              src="./icons/mariaLopezUsuario.png"
+              alt="Fotografía de María López"
+              width="42"
+              height="42"
+            />
 
-      <main class="zona-principal zona-principal--detalle pagina-adaptable__principal">
-        <!-- ENCABEZADO DE LA FICHA -->
-        <header class="encabezado-pagina encabezado-pagina--destacado">
-          <span class="encabezado-pagina__icono icono icono--calendario" aria-hidden="true"></span>
-
-          <h1 class="encabezado-pagina__titulo">Ficha del usuario</h1>
-        </header>
-        <section class="contenido-principal contenido-principal--ficha-usuario">
-          <!-- RESUMEN DEL USUARIO Y TRABAJADOR ASIGNADO -->
-          <article class="ficha-usuario__resumen">
-            <article class="tarjeta-usuario-ficha">
-              <img
-                class="tarjeta-usuario-ficha__imagen"
-                src="./icons/mariaLopezUsuario.png"
-                alt="Fotografía de María López"
-                width="42"
-                height="42"
-              />
-
-              <header class="tarjeta-usuario-ficha__informacion">
-                <h2 class="tarjeta-usuario-ficha__nombre">María López</h2>
-                <p class="tarjeta-usuario-ficha__descripcion">78 años · Dependencia moderada</p>
-              </header>
-            </article>
-            <article class="tarjeta-asignacion-ficha">
-              <h2 class="tarjeta-asignacion-ficha__titulo">Asignado/a a:</h2>
-
-              <img
-                class="tarjeta-asignacion-ficha__imagen"
-                src="./icons/anaTorresTrabajador.png"
-                alt="Fotografía de Ana Torres"
-                width="30"
-                height="30"
-              />
-              <div class="tarjeta-asignacion-ficha__datos">
-                <p class="tarjeta-asignacion-ficha__nombre">
-                  <strong>Ana Torres</strong>
-                </p>
-
-                <p class="tarjeta-asignacion-ficha__fecha">
-                  Desde
-                  <time datetime="2026-05-12">12/05/2026</time>
-                </p>
-              </div>
-            </article>
+            <header class="tarjeta-usuario-ficha__informacion">
+              <h2 class="tarjeta-usuario-ficha__nombre">María López</h2>
+              <p class="tarjeta-usuario-ficha__descripcion">78 años · Dependencia moderada</p>
+            </header>
           </article>
-          <article class="ficha-usuario__datos">
-            <article class="contacto-usuario">
-              <h2 class="contacto-usuario__titulo">Contacto</h2>
+          <article class="tarjeta-asignacion-ficha">
+            <h2 class="tarjeta-asignacion-ficha__titulo">Asignado/a a:</h2>
 
-              <ul class="contacto-usuario__lista">
-                <li class="contacto-usuario__elemento">
-                  <span
-                    class="contacto-usuario__icono icono icono--telefono"
-                    aria-hidden="true"
-                  ></span>
+            <img
+              class="tarjeta-asignacion-ficha__imagen"
+              src="./icons/anaTorresTrabajador.png"
+              alt="Fotografía de Ana Torres"
+              width="30"
+              height="30"
+            />
+            <div class="tarjeta-asignacion-ficha__datos">
+              <p class="tarjeta-asignacion-ficha__nombre">
+                <strong>Ana Torres</strong>
+              </p>
 
-                  <p class="contacto-usuario__dato">
-                    <a href="tel:+34667647818">667 647 818</a>
-                  </p>
-                </li>
-
-                <li class="contacto-usuario__elemento">
-                  <span
-                    class="contacto-usuario__icono icono icono--ubicacion"
-                    aria-hidden="true"
-                  ></span>
-
-                  <address class="contacto-usuario__dato">C/ Las Flores 12, San Fernando</address>
-                </li>
-
-                <li class="contacto-usuario__elemento">
-                  <span
-                    class="contacto-usuario__icono icono icono--familia"
-                    aria-hidden="true"
-                  ></span>
-
-                  <p class="contacto-usuario__dato">
-                    Hija: Laura López (<a href="tel:+34654213123">654 213 123</a>)
-                  </p>
-                </li>
-              </ul>
-            </article>
-            <article class="plan-cuidados">
-              <h2 class="plan-cuidados__titulo">Plan de cuidados</h2>
-              <ul class="plan-cuidados__lista">
-                <li class="plan-cuidados__elemento">
-                  <p class="plan-cuidados__etiqueta">
-                    <span
-                      class="plan-cuidados__icono icono icono--medicacion"
-                      aria-hidden="true"
-                    ></span>
-                    Movilidad reducida
-                  </p>
-                </li>
-
-                <li class="plan-cuidados__elemento">
-                  <p class="plan-cuidados__etiqueta">
-                    <span
-                      class="plan-cuidados__icono icono icono--medicacion"
-                      aria-hidden="true"
-                    ></span>
-                    Control de medicación
-                  </p>
-                </li>
-
-                <li class="plan-cuidados__elemento">
-                  <p class="plan-cuidados__etiqueta">
-                    <span class="plan-cuidados__icono icono icono--dieta" aria-hidden="true"></span>
-                    Dieta baja en sal
-                  </p>
-                </li>
-              </ul>
-            </article>
+              <p class="tarjeta-asignacion-ficha__fecha">
+                Desde
+                <time datetime="2026-05-12">12/05/2026</time>
+              </p>
+            </div>
           </article>
-          <section class="ficha-usuario__paneles">
-            <article class="proximos-turnos">
-              <h2 class="proximos-turnos__titulo">Próximos turnos</h2>
+        </article>
+        <article class="ficha-usuario__datos">
+          <article class="contacto-usuario">
+            <h2 class="contacto-usuario__titulo">Contacto</h2>
 
-              <ul class="proximos-turnos__lista">
-                <li class="proximos-turnos__elemento">
-                  <article class="tarjeta-turno tarjeta-turno--resumen">
-                    <p class="tarjeta-turno__informacion">
-                      <time datetime="2025-04-21">Lun, 21 abr</time>
-                      <span>
-                        <time datetime="2025-04-21T08:00">08:00</time>
-                        -
-                        <time datetime="2025-04-21T14:00">14:00</time>
-                      </span>
-                      <strong class="tarjeta-turno__trabajador">Ana Torres</strong>
-                    </p>
-                  </article>
-                </li>
-
-                <li class="proximos-turnos__elemento">
-                  <article class="tarjeta-turno tarjeta-turno--resumen">
-                    <p class="tarjeta-turno__informacion">
-                      <time datetime="2025-04-23">Mié, 23 abr</time>
-                      <span>
-                        <time datetime="2025-04-23T14:00">14:00</time>
-                        -
-                        <time datetime="2025-04-23T18:00">18:00</time>
-                      </span>
-                      <strong class="tarjeta-turno__trabajador">Ana Torres</strong>
-                    </p>
-                  </article>
-                </li>
-
-                <li class="proximos-turnos__elemento">
-                  <article class="tarjeta-turno tarjeta-turno--resumen">
-                    <p class="tarjeta-turno__informacion">
-                      <time datetime="2025-04-24">Jue, 24 abr</time>
-                      <span>
-                        <time datetime="2025-04-24T09:00">09:00</time>
-                        -
-                        <time datetime="2025-04-24T12:00">12:00</time>
-                      </span>
-                      <strong class="tarjeta-turno__trabajador">Luis Pérez</strong>
-                    </p>
-                  </article>
-                </li>
-              </ul>
-
-              <a class="proximos-turnos__enlace" href="cuadrantes.html">
-                Ver más
+            <ul class="contacto-usuario__lista">
+              <li class="contacto-usuario__elemento">
                 <span
-                  class="proximos-turnos__icono-enlace icono icono--flecha-derecha"
+                  class="contacto-usuario__icono icono icono--telefono"
                   aria-hidden="true"
                 ></span>
-              </a>
-            </article>
 
-            <article class="acciones-usuario">
-              <h2 class="acciones-usuario__titulo">Acciones rápidas</h2>
+                <p class="contacto-usuario__dato">
+                  <a href="tel:+34667647818">667 647 818</a>
+                </p>
+              </li>
 
-              <ul class="acciones-usuario__lista">
-                <li class="acciones-usuario__elemento">
-                  <a class="acciones-usuario__enlace" href="editar-usuario.html">
-                    <span
-                      class="acciones-usuario__icono icono icono--editar"
-                      aria-hidden="true"
-                    ></span>
-                    Editar ficha de María López
-                  </a>
-                </li>
+              <li class="contacto-usuario__elemento">
+                <span
+                  class="contacto-usuario__icono icono icono--ubicacion"
+                  aria-hidden="true"
+                ></span>
 
-                <li class="acciones-usuario__elemento">
-                  <a class="acciones-usuario__enlace" href="historial-medico.html">
-                    <span
-                      class="acciones-usuario__icono icono icono--historial-medico"
-                      aria-hidden="true"
-                    ></span>
-                    Consultar el historial médico de María López
-                  </a>
-                </li>
+                <address class="contacto-usuario__dato">C/ Las Flores 12, San Fernando</address>
+              </li>
 
-                <li class="acciones-usuario__elemento">
-                  <a class="acciones-usuario__enlace" href="nueva-incidencia.html">
-                    <span
-                      class="acciones-usuario__icono icono icono--alerta"
-                      aria-hidden="true"
-                    ></span>
-                    Registrar una incidencia de María López
-                  </a>
-                </li>
-              </ul>
-            </article>
-          </section>
+              <li class="contacto-usuario__elemento">
+                <span
+                  class="contacto-usuario__icono icono icono--familia"
+                  aria-hidden="true"
+                ></span>
+
+                <p class="contacto-usuario__dato">
+                  Hija: Laura López (<a href="tel:+34654213123">654 213 123</a>)
+                </p>
+              </li>
+            </ul>
+          </article>
+          <article class="plan-cuidados">
+            <h2 class="plan-cuidados__titulo">Plan de cuidados</h2>
+            <ul class="plan-cuidados__lista">
+              <li class="plan-cuidados__elemento">
+                <p class="plan-cuidados__etiqueta">
+                  <span
+                    class="plan-cuidados__icono icono icono--medicacion"
+                    aria-hidden="true"
+                  ></span>
+                  Movilidad reducida
+                </p>
+              </li>
+
+              <li class="plan-cuidados__elemento">
+                <p class="plan-cuidados__etiqueta">
+                  <span
+                    class="plan-cuidados__icono icono icono--medicacion"
+                    aria-hidden="true"
+                  ></span>
+                  Control de medicación
+                </p>
+              </li>
+
+              <li class="plan-cuidados__elemento">
+                <p class="plan-cuidados__etiqueta">
+                  <span class="plan-cuidados__icono icono icono--dieta" aria-hidden="true"></span>
+                  Dieta baja en sal
+                </p>
+              </li>
+            </ul>
+          </article>
+        </article>
+        <section class="ficha-usuario__paneles">
+          <article class="proximos-turnos">
+            <h2 class="proximos-turnos__titulo">Próximos turnos</h2>
+
+            <ul class="proximos-turnos__lista">
+              <li class="proximos-turnos__elemento">
+                <article class="tarjeta-turno tarjeta-turno--resumen">
+                  <p class="tarjeta-turno__informacion">
+                    <time datetime="2025-04-21">Lun, 21 abr</time>
+                    <span>
+                      <time datetime="2025-04-21T08:00">08:00</time>
+                      -
+                      <time datetime="2025-04-21T14:00">14:00</time>
+                    </span>
+                    <strong class="tarjeta-turno__trabajador">Ana Torres</strong>
+                  </p>
+                </article>
+              </li>
+
+              <li class="proximos-turnos__elemento">
+                <article class="tarjeta-turno tarjeta-turno--resumen">
+                  <p class="tarjeta-turno__informacion">
+                    <time datetime="2025-04-23">Mié, 23 abr</time>
+                    <span>
+                      <time datetime="2025-04-23T14:00">14:00</time>
+                      -
+                      <time datetime="2025-04-23T18:00">18:00</time>
+                    </span>
+                    <strong class="tarjeta-turno__trabajador">Ana Torres</strong>
+                  </p>
+                </article>
+              </li>
+
+              <li class="proximos-turnos__elemento">
+                <article class="tarjeta-turno tarjeta-turno--resumen">
+                  <p class="tarjeta-turno__informacion">
+                    <time datetime="2025-04-24">Jue, 24 abr</time>
+                    <span>
+                      <time datetime="2025-04-24T09:00">09:00</time>
+                      -
+                      <time datetime="2025-04-24T12:00">12:00</time>
+                    </span>
+                    <strong class="tarjeta-turno__trabajador">Luis Pérez</strong>
+                  </p>
+                </article>
+              </li>
+            </ul>
+
+            <a class="proximos-turnos__enlace" href="cuadrantes.html">
+              Ver más
+              <span
+                class="proximos-turnos__icono-enlace icono icono--flecha-derecha"
+                aria-hidden="true"
+              ></span>
+            </a>
+          </article>
+
+          <article class="acciones-usuario">
+            <h2 class="acciones-usuario__titulo">Acciones rápidas</h2>
+
+            <ul class="acciones-usuario__lista">
+              <li class="acciones-usuario__elemento">
+                <a class="acciones-usuario__enlace" href="editar-usuario.html">
+                  <span
+                    class="acciones-usuario__icono icono icono--editar"
+                    aria-hidden="true"
+                  ></span>
+                  Editar ficha de María López
+                </a>
+              </li>
+
+              <li class="acciones-usuario__elemento">
+                <a class="acciones-usuario__enlace" href="historial-medico.html">
+                  <span
+                    class="acciones-usuario__icono icono icono--historial-medico"
+                    aria-hidden="true"
+                  ></span>
+                  Consultar el historial médico de María López
+                </a>
+              </li>
+
+              <li class="acciones-usuario__elemento">
+                <a class="acciones-usuario__enlace" href="nueva-incidencia.html">
+                  <span
+                    class="acciones-usuario__icono icono icono--alerta"
+                    aria-hidden="true"
+                  ></span>
+                  Registrar una incidencia de María López
+                </a>
+              </li>
+            </ul>
+          </article>
         </section>
-      </main>
+      </section>
+    </main>
 
-      <nav class="resumen__navegacion-inferior" aria-label="Navegación inferior">
-        <ul class="resumen__atajos">
-          <li>
-            <a class="resumen__atajo" href="./index.html">
-              <span class="icono icono--inicio" aria-hidden="true"></span>
-              Inicio
-            </a>
-          </li>
-          <li>
-            <a class="resumen__atajo" href="./cuadrantes.html">
-              <span class="icono icono--cuadrantes" aria-hidden="true"></span>
-              Cuadrantes
-            </a>
-          </li>
-          <li>
-            <a class="resumen__atajo" href="./ficha-usuario.html" aria-current="page">
-              <span class="icono icono--usuarios" aria-hidden="true"></span>
-              Usuarios
-            </a>
-          </li>
-          <li>
-            <details class="resumen__mas">
-              <summary class="resumen__atajo">
-                <span class="icono icono--ajustes" aria-hidden="true"></span>
-                Más
-              </summary>
-              <ul class="resumen__opciones">
-                <li><a href="./index.html#alertas">Ver alertas</a></li>
-                <li><a href="./login.html">Ir a la pantalla de acceso</a></li>
-              </ul>
-            </details>
-          </li>
-        </ul>
-      </nav>
-    </section>
+    <nav class="resumen__navegacion-inferior" aria-label="Navegación inferior">
+      <ul class="resumen__atajos">
+        <li>
+          <a class="resumen__atajo" href="./index.html">
+            <span class="icono icono--inicio" aria-hidden="true"></span>
+            Inicio
+          </a>
+        </li>
+        <li>
+          <a class="resumen__atajo" href="./cuadrantes.html">
+            <span class="icono icono--cuadrantes" aria-hidden="true"></span>
+            Cuadrantes
+          </a>
+        </li>
+        <li>
+          <a class="resumen__atajo" href="./ficha-usuario.html" aria-current="page">
+            <span class="icono icono--usuarios" aria-hidden="true"></span>
+            Usuarios
+          </a>
+        </li>
+        <li>
+          <details class="resumen__mas">
+            <summary class="resumen__atajo">
+              <span class="icono icono--ajustes" aria-hidden="true"></span>
+              Más
+            </summary>
+            <ul class="resumen__opciones">
+              <li><a href="./index.html#alertas">Ver alertas</a></li>
+              <li><a href="./login.html">Ir a la pantalla de acceso</a></li>
+            </ul>
+          </details>
+        </li>
+      </ul>
+    </nav>
   </body>
 </html>
