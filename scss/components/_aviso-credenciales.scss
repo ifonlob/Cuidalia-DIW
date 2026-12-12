@@ -16,12 +16,4 @@
   font-size: var(--font-size-15);
   line-height: 1.5;
   text-align: center;
-
-  p + p {
-    margin-block-start: var(--space-16);
-  }
-
-  strong {
-    font-weight: var(--font-weight-bold);
-  }
 }
