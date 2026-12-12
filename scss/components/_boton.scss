@@ -5,7 +5,8 @@
   --boton-texto: var(--surface-on-card);
   --boton-borde: var(--border-default);
   --boton-foco: var(--action-primary);
-  --boton-fondo-hover: color-mix(in srgb, var(--boton-fondo), var(--boton-texto) 8%);
+  --boton-fondo-hover: color-mix(in srgb, var(--boton-fondo), var(--boton-texto) var(--hover-tint));
+  --boton-opacidad-desactivado: var(--opacity-disabled);
   --boton-duracion-fondo: var(--motion-color);
   --boton-ancho: 100%;
   --boton-ancho-minimo: 0;
@@ -45,7 +46,7 @@
     opacity var(--motion-color) ease
   );
 
-  &:hover:not(:disabled) {
+  &:hover:not(:disabled, [aria-disabled="true"]) {
     --boton-foco: var(--boton-foco-hover, var(--action-primary));
 
     background-color: var(--boton-fondo-hover);
@@ -58,7 +59,7 @@
   }
 
   &:is(:disabled, [aria-disabled="true"]) {
-    opacity: 0.6;
+    opacity: var(--boton-opacidad-desactivado);
     cursor: not-allowed;
   }
 
