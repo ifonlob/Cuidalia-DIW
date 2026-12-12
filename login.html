@@ -39,12 +39,15 @@
 
             <p class="acceso__texto-formulario">Acceso Al Portal Clínico Y Gestión Asistencial</p>
           </header>
-          <form class="formulario-acceso" id="formulario-login" method="post">
+          <form class="formulario-acceso" id="formulario-login" method="post" novalidate>
             <fieldset class="formulario-acceso__grupo">
               <label class="campo-formulario">
                 <span class="campo-formulario__etiqueta"> Correo / Usuario </span>
 
-                <span class="icono icono--usuarios campo-formulario__icono" aria-hidden="true"></span>
+                <span
+                  class="icono icono--usuarios campo-formulario__icono"
+                  aria-hidden="true"
+                ></span>
 
                 <input
                   class="campo-formulario__control"
@@ -58,7 +61,10 @@
               <label class="campo-formulario">
                 <span class="campo-formulario__etiqueta"> Contraseña </span>
 
-                <span class="icono icono--candado campo-formulario__icono" aria-hidden="true"></span>
+                <span
+                  class="icono icono--candado campo-formulario__icono"
+                  aria-hidden="true"
+                ></span>
 
                 <input
                   class="campo-formulario__control"
@@ -89,11 +95,11 @@
           </form>
         </article>
       </section>
-      <div class="aviso-credenciales" data-aviso-credenciales role="status" aria-live="polite" hidden>
-        <p><strong>¡SE HA NOTIFICADO AL ENCARGADO DE COORDINACIÓN!</strong></p>
-        <p><strong>Recibirás un mensaje con las credenciales a tu correo asignado.</strong></p>
-        <p><strong>Cualquier inconveniente contacte directamente con coordinación.</strong></p>
-      </div>
+      <aside class="aviso-credenciales" data-aviso-credenciales hidden>
+        <p>¡SE HA NOTIFICADO AL ENCARGADO DE COORDINACIÓN!</p>
+        <p>Recibirás un mensaje con las credenciales a tu correo asignado.</p>
+        <p>Cualquier inconveniente contacte directamente con coordinación.</p>
+      </aside>
     </main>
     <script src="./js/login.js"></script>
   </body>
