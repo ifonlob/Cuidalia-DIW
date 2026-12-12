@@ -1,6 +1,7 @@
 export const inicializarAcceso = () => {
   const formulario = document.querySelector("#formulario-login");
   const campoUsuario = formulario?.querySelector('[name="usuario"]');
+  const campoContrasena = formulario?.querySelector('[name="contrasena"]');
   const botonCredenciales = document.querySelector("[data-generar-credenciales]");
   const avisoCredenciales = document.querySelector("[data-aviso-credenciales]");
   let temporizadorAviso;
@@ -10,20 +11,33 @@ export const inicializarAcceso = () => {
   const comprobarUsuario = () => {
     const valor = campoUsuario.value.trim();
     const contieneArroba = valor.includes("@");
-    const correoValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(valor);
+    const correoValido =
+      /^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/.test(valor);
 
     campoUsuario.setCustomValidity(
-      contieneArroba && !correoValido
-        ? "Introduce un correo válido o tu nombre de usuario."
-        : "",
+      !valor
+        ? "Completa el correo o usuario."
+        : contieneArroba && !correoValido
+          ? "Introduce un correo válido o tu nombre de usuario."
+          : "",
+    );
+  };
+
+  const comprobarContrasena = () => {
+    if (!campoContrasena) return;
+
+    campoContrasena.setCustomValidity(
+      campoContrasena.value.trim() ? "" : "Completa la contraseña.",
     );
   };
 
   campoUsuario.addEventListener("input", comprobarUsuario);
+  campoContrasena?.addEventListener("input", comprobarContrasena);
 
   formulario.addEventListener("submit", (evento) => {
     evento.preventDefault();
     comprobarUsuario();
+    comprobarContrasena();
 
     if (!formulario.reportValidity()) return;
 
