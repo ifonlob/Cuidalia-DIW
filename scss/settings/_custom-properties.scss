@@ -20,6 +20,10 @@
     --#{$name}: #{$value};
   }
 
+  @each $name, $value in t.$interaction {
+    --#{$name}: #{$value};
+  }
+
   @each $name, $value in t.$spacing {
     --#{$name}: #{$value};
   }
