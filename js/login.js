@@ -32,7 +32,9 @@ export const inicializarAcceso = () => {
   };
 
   campoUsuario.addEventListener("input", comprobarUsuario);
+  campoUsuario.addEventListener("blur", comprobarUsuario);
   campoContrasena?.addEventListener("input", comprobarContrasena);
+  campoContrasena?.addEventListener("blur", comprobarContrasena);
 
   formulario.addEventListener("submit", (evento) => {
     evento.preventDefault();
