@@ -290,6 +290,7 @@
     width: 95%;
   }
   .contenido-principal--cuadrantes {
+    justify-content: flex-start;
     gap: var(--space-24);
   }
   .paneles-resumen {
@@ -1229,6 +1230,7 @@
   }
   .tabla-cuadrantes__region {
     container: cuadrantes/inline-size;
+    margin-block: auto;
   }
   .tabla-cuadrantes__aviso {
     display: none;

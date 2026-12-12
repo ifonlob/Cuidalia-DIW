@@ -16,6 +16,7 @@ $ancho-minimo: 48.75rem;
 
   &__region {
     container: cuadrantes / inline-size;
+    margin-block: auto;
   }
 
   &__aviso {
