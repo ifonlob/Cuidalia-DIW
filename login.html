@@ -11,6 +11,7 @@
     />
 
     <title>Iniciar sesión · CUIDALIA</title>
+    <link rel="icon" type="image/svg+xml" href="./icons/logotipo-cuidalia.svg" />
 
     <link rel="stylesheet" href="./css/main.css" />
   </head>
@@ -49,6 +50,7 @@
                   class="campo-formulario__control"
                   name="usuario"
                   type="text"
+                  autocomplete="username"
                   placeholder="Correo / Usuario"
                   required
                 />
@@ -62,6 +64,7 @@
                   class="campo-formulario__control"
                   name="contrasena"
                   type="password"
+                  autocomplete="current-password"
                   placeholder="Introduce tu contraseña"
                   required
                 />
@@ -79,13 +82,19 @@
               <span>o</span>
             </p>
 
-            <button class="boton boton--secundario" type="button">
+            <button class="boton boton--secundario" type="button" data-generar-credenciales>
               <span class="icono icono--llave" aria-hidden="true"></span>
               Pedir generación de credenciales
             </button>
           </form>
         </article>
       </section>
+      <div class="aviso-credenciales" data-aviso-credenciales role="status" aria-live="polite" hidden>
+        <p><strong>¡SE HA NOTIFICADO AL ENCARGADO DE COORDINACIÓN!</strong></p>
+        <p><strong>Recibirás un mensaje con las credenciales a tu correo asignado.</strong></p>
+        <p><strong>Cualquier inconveniente contacte directamente con coordinación.</strong></p>
+      </div>
     </main>
+    <script type="module" src="./js/main.js"></script>
   </body>
 </html>

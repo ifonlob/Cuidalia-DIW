@@ -465,6 +465,28 @@
   .alerta--informativa {
     --alerta-color-icono: var(--status-info);
   }
+  .aviso-credenciales {
+    position: fixed;
+    inset-block-start: 50%;
+    inset-inline-start: 50%;
+    z-index: 10;
+    width: min(100% - var(--space-32), 28rem);
+    padding: var(--space-32);
+    transform: translate(-50%, -50%);
+    color: var(--status-on-status);
+    background-color: var(--status-success);
+    border-radius: var(--radius-major);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-15);
+    line-height: 1.5;
+    text-align: center;
+  }
+  .aviso-credenciales p + p {
+    margin-block-start: var(--space-16);
+  }
+  .aviso-credenciales strong {
+    font-weight: var(--font-weight-bold);
+  }
   .indicadores {
     width: 100%;
   }
@@ -1135,6 +1157,12 @@
     gap: calc(var(--space-32) + var(--space-24));
     width: 100%;
   }
+  .filtros-cuadrantes__mensaje {
+    color: var(--text-secondary);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-14);
+    line-height: 1.5;
+  }
   .filtros-cuadrantes__etiqueta {
     display: flex;
     flex-direction: column;
@@ -1270,6 +1298,11 @@
   }
   .tarjeta-asignacion {
     display: flex;
+  }
+  .tarjeta-asignacion[hidden] {
+    display: none;
+  }
+  .tarjeta-asignacion {
     flex-direction: column;
     align-items: stretch;
     gap: var(--space-8);
@@ -1319,6 +1352,17 @@
   }
   .asignar-turno__cancelar {
     align-self: flex-end;
+  }
+  .asignar-turno__confirmar {
+    align-self: flex-end;
+  }
+  .asignar-turno__mensaje {
+    color: var(--text-primary);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.5;
+    text-align: end;
   }
   .usuario-seleccionado {
     display: flex;
@@ -1395,6 +1439,10 @@
   }
   .tabla-trabajadores__boton {
     max-width: 8.75rem;
+  }
+  .tabla-trabajadores__fila:has(> td > .tabla-trabajadores__boton[aria-pressed=true]) > th,
+  .tabla-trabajadores__fila:has(> td > .tabla-trabajadores__boton[aria-pressed=true]) > td {
+    background-color: var(--accent-decorative);
   }
   @container trabajadores (width < 26.25rem) {
     .tabla-trabajadores {
@@ -2327,6 +2375,12 @@
     justify-content: space-between;
     gap: var(--resumen-separacion);
     padding: var(--resumen-margen);
+  }
+  .resumen__sin-resultados {
+    color: var(--text-secondary);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-14);
+    line-height: 1.5;
   }
   .resumen__vista {
     display: flex;

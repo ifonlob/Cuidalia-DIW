@@ -8,4 +8,17 @@
   &__cancelar {
     align-self: flex-end;
   }
+
+  &__confirmar {
+    align-self: flex-end;
+  }
+
+  &__mensaje {
+    color: var(--text-primary);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.5;
+    text-align: end;
+  }
 }

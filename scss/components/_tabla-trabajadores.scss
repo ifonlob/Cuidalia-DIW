@@ -87,6 +87,13 @@ $-ancho-minimo: 26.25rem;
     max-width: 8.75rem;
   }
 
+  &__fila:has(> td > .tabla-trabajadores__boton[aria-pressed="true"]) {
+    > th,
+    > td {
+      background-color: var(--accent-decorative);
+    }
+  }
+
   @container trabajadores (width < #{$-ancho-minimo}) {
     min-width: 0;
     min-height: 0;
