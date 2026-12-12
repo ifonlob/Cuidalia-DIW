@@ -62,6 +62,22 @@ export const inicializarCuadrantes = () => {
 
   let textoBusqueda = "";
 
+  const actualizarAlturasOriginales = () => {
+    filas.forEach(({ fila, celdas }) => {
+      fila.hidden = false;
+      fila.style.height = "";
+
+      celdas.forEach(({ tarjeta, vacio }) => {
+        if (tarjeta) tarjeta.hidden = false;
+        vacio.hidden = Boolean(tarjeta);
+      });
+    });
+
+    filas.forEach(({ fila }) => {
+      fila.style.height = `${fila.getBoundingClientRect().height}px`;
+    });
+  };
+
   const aplicarFiltros = () => {
     const esSemanaActual = selectorSemana?.value === "actual";
     const trabajadorSeleccionado = selectorTrabajador?.value || "todos";
@@ -113,5 +129,15 @@ export const inicializarCuadrantes = () => {
     aplicarFiltros();
   });
 
+  let temporizadorRedimensionado;
+  window.addEventListener("resize", () => {
+    clearTimeout(temporizadorRedimensionado);
+    temporizadorRedimensionado = setTimeout(() => {
+      actualizarAlturasOriginales();
+      aplicarFiltros();
+    }, 150);
+  });
+
+  actualizarAlturasOriginales();
   aplicarFiltros();
 };

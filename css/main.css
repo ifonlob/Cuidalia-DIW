@@ -1220,7 +1220,6 @@
   .tabla-cuadrantes {
     width: 100%;
     min-width: 48.75rem;
-    min-height: 40rem;
     border-collapse: separate;
     border-spacing: var(--space-4);
     background-color: var(--surface-card);
@@ -1294,6 +1293,7 @@
   .tabla-cuadrantes__vacio {
     align-items: center;
     justify-content: center;
+    height: 100%;
     min-height: 5rem;
     padding: var(--space-8);
     font-family: var(--font-primary-monospace);
