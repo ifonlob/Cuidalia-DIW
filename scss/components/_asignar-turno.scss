@@ -5,12 +5,11 @@
   gap: calc(var(--space-32) * 2);
   width: 84%;
 
-  &__cancelar {
-    align-self: flex-end;
-  }
-
-  &__confirmar {
-    align-self: flex-end;
+  &__acciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: var(--space-16);
   }
 
   &__mensaje {

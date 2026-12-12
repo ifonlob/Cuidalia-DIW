@@ -1357,11 +1357,11 @@
     gap: calc(var(--space-32) * 2);
     width: 84%;
   }
-  .asignar-turno__cancelar {
-    align-self: flex-end;
-  }
-  .asignar-turno__confirmar {
-    align-self: flex-end;
+  .asignar-turno__acciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: var(--space-16);
   }
   .asignar-turno__mensaje {
     color: var(--text-primary);
