@@ -56,7 +56,7 @@ export const inicializarCuadrantes = () => {
         return { tarjeta, vacio };
       });
 
-      return { trabajador, nombreTrabajador, celdas };
+      return { fila, trabajador, nombreTrabajador, celdas };
     },
   );
 
@@ -68,7 +68,7 @@ export const inicializarCuadrantes = () => {
     const usuariaSeleccionada = selectorUsuaria?.value || "todos";
     let asignacionesVisibles = 0;
 
-    filas.forEach(({ trabajador, nombreTrabajador, celdas }) => {
+    filas.forEach(({ fila, trabajador, nombreTrabajador, celdas }) => {
       const coincideTrabajador =
         trabajadorSeleccionado === "todos" || trabajadorSeleccionado === trabajador;
 
@@ -92,6 +92,8 @@ export const inicializarCuadrantes = () => {
         vacio.hidden = visible;
         if (visible) asignacionesVisibles += 1;
       });
+
+      fila.hidden = trabajadorSeleccionado !== "todos" && !coincideTrabajador;
     });
 
     if (mensaje) {
