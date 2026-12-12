@@ -10,6 +10,7 @@
     />
 
     <title>Asignar turno - Coordinador | CUIDALIA</title>
+    <link rel="icon" type="image/svg+xml" href="./icons/logotipo-cuidalia.svg" />
 
     <link rel="stylesheet" href="./css/main.css" />
   </head>
@@ -298,7 +299,7 @@
                   <data class="tabla-trabajadores__valor-distancia" value="800">800 m</data>
                 </td>
                 <td class="tabla-trabajadores__accion">
-                  <button class="boton boton--primario tabla-trabajadores__boton" type="button">
+                  <button class="boton boton--primario tabla-trabajadores__boton" type="button" aria-pressed="false">
                     ASIGNAR
                   </button>
                 </td>
@@ -321,7 +322,7 @@
                   <data class="tabla-trabajadores__valor-distancia" value="1200">1.2 km</data>
                 </td>
                 <td class="tabla-trabajadores__accion">
-                  <button class="boton boton--primario tabla-trabajadores__boton" type="button">
+                  <button class="boton boton--primario tabla-trabajadores__boton" type="button" aria-pressed="false">
                     ASIGNAR
                   </button>
                 </td>
@@ -344,7 +345,7 @@
                   <data class="tabla-trabajadores__valor-distancia" value="2300">2.3 km</data>
                 </td>
                 <td class="tabla-trabajadores__accion">
-                  <button class="boton boton--primario tabla-trabajadores__boton" type="button">
+                  <button class="boton boton--primario tabla-trabajadores__boton" type="button" aria-pressed="false">
                     ASIGNAR
                   </button>
                 </td>
@@ -352,12 +353,24 @@
             </tbody>
           </table>
         </section>
-        <a
-          class="boton boton--secundario boton--compacto boton--accion asignar-turno__cancelar"
-          href="./cuadrantes.html"
-        >
-          Cancelar
-        </a>
+        <p class="asignar-turno__mensaje" data-mensaje-asignacion aria-live="polite" hidden></p>
+        <footer class="asignar-turno__acciones">
+          <button
+            class="boton boton--primario boton--accion asignar-turno__confirmar"
+            type="button"
+            data-confirmar-asignacion
+            disabled
+          >
+            Confirmar asignación
+          </button>
+          <a
+            class="boton boton--secundario boton--compacto boton--accion asignar-turno__cancelar"
+            data-volver-cuadrantes
+            href="./cuadrantes.html"
+          >
+            Cancelar
+          </a>
+        </footer>
       </section>
     </main>
 
@@ -395,5 +408,6 @@
         </li>
       </ul>
     </nav>
+    <script type="module" src="./js/main.js"></script>
   </body>
 </html>

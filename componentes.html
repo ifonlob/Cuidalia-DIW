@@ -9,6 +9,7 @@
       content="Componentes reutilizables y estados de la interfaz de Cuidalia."
     />
     <title>Componentes | CUIDALIA</title>
+    <link rel="icon" type="image/svg+xml" href="./icons/logotipo-cuidalia.svg" />
     <link rel="stylesheet" href="./css/main.css" />
   </head>
   <body>
@@ -74,40 +75,46 @@
             <li>
               <label class="campo-formulario">
                 <span class="campo-formulario__etiqueta">Correo o usuario</span>
-                <span
-                  class="icono icono--usuarios campo-formulario__icono"
-                  aria-hidden="true"
-                ></span>
-                <input
-                  class="campo-formulario__control"
-                  type="text"
-                  placeholder="Correo / Usuario"
-                />
+                <span class="campo-formulario__entrada">
+                  <span
+                    class="icono icono--usuarios campo-formulario__icono"
+                    aria-hidden="true"
+                  ></span>
+                  <input
+                    class="campo-formulario__control"
+                    type="text"
+                    placeholder="Correo / Usuario"
+                  />
+                </span>
               </label>
             </li>
             <li>
               <label class="campo-formulario">
                 <span class="campo-formulario__etiqueta">Correo electrónico (valor no válido)</span>
-                <span
-                  class="icono icono--usuarios campo-formulario__icono"
-                  aria-hidden="true"
-                ></span>
-                <input class="campo-formulario__control" type="email" value="correo" />
+                <span class="campo-formulario__entrada">
+                  <span
+                    class="icono icono--usuarios campo-formulario__icono"
+                    aria-hidden="true"
+                  ></span>
+                  <input class="campo-formulario__control" type="email" value="correo" />
+                </span>
               </label>
             </li>
             <li>
               <label class="campo-formulario">
                 <span class="campo-formulario__etiqueta">Contraseña (campo desactivado)</span>
-                <span
-                  class="icono icono--candado campo-formulario__icono"
-                  aria-hidden="true"
-                ></span>
-                <input
-                  class="campo-formulario__control"
-                  type="password"
-                  placeholder="Introduce tu contraseña"
-                  disabled
-                />
+                <span class="campo-formulario__entrada">
+                  <span
+                    class="icono icono--candado campo-formulario__icono"
+                    aria-hidden="true"
+                  ></span>
+                  <input
+                    class="campo-formulario__control"
+                    type="password"
+                    placeholder="Introduce tu contraseña"
+                    disabled
+                  />
+                </span>
               </label>
             </li>
           </ul>
@@ -642,5 +649,6 @@
         </div>
       </section>
     </main>
+    <script type="module" src="./js/main.js"></script>
   </body>
 </html>

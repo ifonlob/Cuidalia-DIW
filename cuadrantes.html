@@ -11,6 +11,7 @@
     />
 
     <title>Cuadrantes - Coordinador | CUIDALIA</title>
+    <link rel="icon" type="image/svg+xml" href="./icons/logotipo-cuidalia.svg" />
 
     <link rel="stylesheet" href="./css/main.css" />
   </head>
@@ -189,10 +190,12 @@
     </header>
 
     <main class="zona-principal pagina-adaptable__principal">
-      <section class="contenido-principal">
+      <section class="contenido-principal contenido-principal--cuadrantes">
         <header class="encabezado-pagina">
           <h1 class="encabezado-pagina__titulo">Cuadrantes</h1>
         </header>
+
+        <p class="filtros-cuadrantes__mensaje" data-mensaje-cuadrantes aria-live="polite" hidden></p>
 
         <form class="filtros-cuadrantes">
           <label class="filtros-cuadrantes__etiqueta">
@@ -768,5 +771,6 @@
         </li>
       </ul>
     </nav>
+    <script type="module" src="./js/main.js"></script>
   </body>
 </html>

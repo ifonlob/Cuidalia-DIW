@@ -11,6 +11,7 @@
   }
 
   &--cuadrantes {
+    justify-content: flex-start;
     gap: var(--space-24);
   }
 }

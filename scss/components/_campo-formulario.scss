@@ -21,10 +21,16 @@
     color: var(--text-primary);
   }
 
+  &__entrada {
+    position: relative;
+    display: block;
+  }
+
   &__icono {
     position: absolute;
-    bottom: var(--space-12);
+    top: 50%;
     left: var(--space-12);
+    transform: translateY(-50%);
 
     z-index: 1;
 
@@ -85,5 +91,13 @@
       box-shadow: none;
       cursor: not-allowed;
     }
+  }
+
+  &__error {
+    color: var(--status-error);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-12);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.4;
   }
 }

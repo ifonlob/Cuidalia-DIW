@@ -1,0 +1,23 @@
+.aviso-credenciales {
+  position: fixed;
+  inset-block-start: 50%;
+  inset-inline-start: 50%;
+  z-index: 10;
+
+  width: min(calc(100% - var(--space-32)), 28rem);
+  padding: var(--space-32);
+  transform: translate(-50%, -50%);
+
+  color: var(--status-on-status);
+  background-color: var(--status-success);
+  border-radius: var(--radius-major);
+
+  font-family: var(--font-primary);
+  font-size: var(--font-size-15);
+  line-height: 1.5;
+  text-align: center;
+
+  &__titulo{
+    font-weight: var(--font-weight-semibold);
+  }
+}

@@ -14,6 +14,18 @@ El objetivo es reunir la información importante en un mismo lugar y ayudar a qu
 
 [Catálogo de componentes](./componentes.html)
 
+## Interactividad con JavaScript
+
+La maqueta incluye una capa sencilla de JavaScript vanilla (`js/`) para poder recorrer el flujo principal de Coordinación:
+
+- En **Iniciar sesión**, el botón de credenciales muestra un aviso durante 3 segundos. Es una simulación: no se envía ningún mensaje real.
+- En **Resumen general**, la fecha se genera con el dispositivo y el buscador filtra los turnos visibles.
+- En **Cuadrantes**, se pueden combinar semana, trabajador, usuaria y texto. Las semanas anterior y siguiente muestran un estado vacío porque solo hay datos ficticios para la semana actual.
+- En **Asignar turno**, se selecciona un candidato, se confirma la asignación simulada y el resultado se muestra una vez al volver a Cuadrantes. Esta acción no actualiza realmente el cuadrante.
+- El menú móvil «Más» se puede cerrar con `Escape`.
+
+Para comprobarlo, compila Sass con `npm run saasC`, abre la aplicación publicada o sirve el repositorio con cualquier servidor estático y recorre: acceso → resumen → cuadrantes → asignar turno → cuadrantes.
+
 ## Evidencias del proyecto — FigJam
 
 En el siguiente tablero se recoge la investigación y el trabajo realizado durante la Órbita 1.

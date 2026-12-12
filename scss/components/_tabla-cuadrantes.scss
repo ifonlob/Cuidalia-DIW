@@ -3,7 +3,6 @@ $ancho-minimo: 48.75rem;
 .tabla-cuadrantes {
   width: 100%;
   min-width: $ancho-minimo;
-  min-height: 40rem;
 
   border-collapse: separate;
   border-spacing: var(--space-4);
@@ -17,6 +16,7 @@ $ancho-minimo: 48.75rem;
 
   &__region {
     container: cuadrantes / inline-size;
+    margin-block: auto;
   }
 
   &__aviso {
@@ -97,9 +97,14 @@ $ancho-minimo: 48.75rem;
 
   &__vacio {
     display: flex;
+
+    &[hidden] {
+      display: none;
+    }
     align-items: center;
     justify-content: center;
 
+    height: 100%;
     min-height: 5rem;
 
     padding: var(--space-8);

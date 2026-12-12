@@ -7,6 +7,7 @@
     <meta name="description" content="Panel principal de coordinación de CUIDALIA." />
 
     <title>Home - Coordinador | CUIDALIA</title>
+    <link rel="icon" type="image/svg+xml" href="./icons/logotipo-cuidalia.svg" />
 
     <link rel="stylesheet" href="./css/main.css" />
   </head>
@@ -269,6 +270,9 @@
                 </article>
               </li>
             </ul>
+            <p class="resumen__sin-resultados" data-sin-resultados aria-live="polite" hidden>
+              No se han encontrado turnos para tu búsqueda.
+            </p>
           </article>
 
           <article class="panel-alertas" id="alertas">
@@ -363,5 +367,6 @@
         </li>
       </ul>
     </nav>
+    <script type="module" src="./js/main.js"></script>
   </body>
 </html>
